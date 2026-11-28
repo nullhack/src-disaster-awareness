@@ -1,36 +1,35 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-11-27",
-  "generated_at": "2026-11-28T08:59:41Z",
+  "generated_at": "2026-11-28T21:06:51Z",
   "as_of": "2026-11-27",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 22,
+    "reportable_total": 20,
     "new_today": 5,
     "critical": 6,
     "high": 6,
-    "medium": 4,
-    "low": 6,
-    "disease_outbreaks": 3,
-    "countries_affected": 14,
-    "news_total": 4359,
+    "medium": 3,
+    "low": 5,
+    "disease_outbreaks": 2,
+    "countries_affected": 12,
+    "news_total": 4339,
     "max_magnitude": 6.9,
     "by_severity": {
       "CRITICAL": 6,
       "HIGH": 6,
-      "MEDIUM": 4,
-      "LOW": 6
+      "MEDIUM": 3,
+      "LOW": 5
     },
     "by_type": {
-      "Disease": 3,
+      "Disease": 2,
       "Drought": 2,
       "Forest Fire": 1,
       "El Niño": 1,
       "Earthquake": 7,
       "Severe Weather": 1,
       "Conflict": 1,
-      "Monsoon": 1,
       "Tropical Cyclone": 1,
       "": 3,
       "Flood": 1
@@ -39,23 +38,14 @@
       "Global": 1,
       "Americas": 2,
       "Europe": 2,
-      "Asia": 6,
+      "Asia": 5,
       "South-Eastern Asia": 1,
       "Oceania": 2,
       "Unknown": 3,
-      "Africa": 5
+      "Africa": 4
     }
   },
   "by_country": [
-    {
-      "country": "Malaysia",
-      "count": 1,
-      "max_sev_rank": 1,
-      "iso2": "MY",
-      "region": "Asia",
-      "country_group": "A",
-      "max_severity": "LOW"
-    },
     {
       "country": "South Sudan",
       "count": 1,
@@ -82,15 +72,6 @@
       "region": "Africa",
       "country_group": "C",
       "max_severity": "LOW"
-    },
-    {
-      "country": "Burkina Faso",
-      "count": 1,
-      "max_sev_rank": 2,
-      "iso2": "BF",
-      "region": "Africa",
-      "country_group": "C",
-      "max_severity": "MEDIUM"
     },
     {
       "country": "Switzerland",
@@ -216,7 +197,7 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 243
+        "news": 244
       },
       "source_links": [
         {
@@ -1225,6 +1206,10 @@
           "published_date": "2026-11-24T10:22:28+00:00"
         },
         {
+          "headline": "Dengue toll rises to 530 as three more die",
+          "published_date": "2026-11-25T20:36:55+00:00"
+        },
+        {
           "headline": "Dengue toll rises to 527 as one more dies",
           "published_date": "2026-11-25T21:57:25+00:00"
         },
@@ -1237,7 +1222,7 @@
           "published_date": "2026-11-27"
         }
       ],
-      "news_total": 243,
+      "news_total": 244,
       "logs": [
         {
           "log_date": "2026-07-08",
@@ -6727,7 +6712,7 @@
       "disease_name": null,
       "event_date": "2026-07-27",
       "first_reported_date": "2026-07-27",
-      "last_updated_date": "2026-11-23",
+      "last_updated_date": "2026-11-27",
       "days_since_event": 124,
       "source_count": 8,
       "should_report": true,
@@ -6741,7 +6726,7 @@
         "gdacs": 1,
         "ercc": 7,
         "healthmap": 0,
-        "news": 1194
+        "news": 1195
       },
       "source_links": [
         {
@@ -11613,9 +11598,13 @@
         {
           "headline": "Little Ridge Fire burns 350 acres in Highland County",
           "published_date": "2026-11-23"
+        },
+        {
+          "headline": "Ecuador suffers nearly 5,000 forest fires in 2026; the EU invests 2.4 million in ecological restoration - Noticias Ambientales",
+          "published_date": "2026-11-27"
         }
       ],
-      "news_total": 1194,
+      "news_total": 1195,
       "logs": [
         {
           "log_date": "2026-07-27",
@@ -27862,222 +27851,6 @@
       "logs_total": 31
     },
     {
-      "incident_id": "20261023-MY-MS",
-      "tree_id": "85a1b2c3d4e5f60718293a4b5c6d7e8f",
-      "canonical_name": "Northeast Monsoon — Malaysia",
-      "summary": "A total of 572 flood-prone areas across Pahang are being monitored as part of preparations for the monsoon season, according to Menteri Besar Datuk Seri Wan Rosdy Wan Ismail. The monitoring in Kuantan and elsewhere in the state is described as part of broader monsoon readiness.",
-      "country": "Malaysia",
-      "iso2": "MY",
-      "lat": 4.2,
-      "lon": 109.7,
-      "country_group": "A",
-      "region": "Asia",
-      "incident_type": "Monsoon",
-      "incident_category": "Natural",
-      "is_disease": false,
-      "severity": "LOW",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": null,
-      "event_status": "monitoring",
-      "extended_monitoring": true,
-      "scope": "country",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "monitoring",
-      "tracking_window_days": 365,
-      "disease_name": null,
-      "event_date": "2026-10-23",
-      "first_reported_date": "2026-10-23",
-      "last_updated_date": "2026-11-27",
-      "days_since_event": 36,
-      "source_count": 1,
-      "should_report": false,
-      "search_keys": [
-        "Malaysia Monsoon latest 2026",
-        "Malaysia Monsoon 2026"
-      ],
-      "sources": {
-        "who_don": 0,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 8
-      },
-      "source_links": [],
-      "key_links": [
-        {
-          "kind": "news",
-          "label": "274 SPM Candidates In N. Sembilan At Risk Of Disaster Amid Northeast Monsoon",
-          "url": "https://www.bernama.com/en/general/news.php?id=2638225",
-          "source": "BERNAMA",
-          "date": "2026-11-23",
-          "reason": "Related article"
-        },
-        {
-          "kind": "news",
-          "label": "Monsoon Risks: JAKOA Advises NGOs Against Visiting Orang Asli Villages",
-          "url": "https://www.bernama.com/en/general/news.php?id=2638776",
-          "source": "BERNAMA",
-          "date": "2026-11-24",
-          "reason": "Related article"
-        },
-        {
-          "kind": "news",
-          "label": "572 flood hotspots under close watch in Pahang, says MB",
-          "url": "https://www.thestar.com.my/news/2026/11/27/572-flood-hotspots-under-close-watch-in-pahang-says-mb",
-          "source": "The Star",
-          "date": "2026-11-27",
-          "reason": "Latest log"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Start of Northeast Monsoon expected on Oct 27, MetMalaysia says",
-          "published_date": "2026-10-23"
-        },
-        {
-          "headline": "274 SPM Candidates In N. Sembilan At Risk Of Disaster Amid Northeast Monsoon",
-          "published_date": "2026-11-23"
-        },
-        {
-          "headline": "Monsoon Risks: JAKOA Advises NGOs Against Visiting Orang Asli Villages",
-          "published_date": "2026-11-24"
-        },
-        {
-          "headline": "JBPM Steps Up Monitoring At Four Locations Ahead Of Nov 26-27 High Tide",
-          "published_date": "2026-11-24T23:03:13+00:00"
-        },
-        {
-          "headline": "UniSZA Activates Flood Operations Room To Assist Affected Students, Staff",
-          "published_date": "2026-11-24T23:03:13+00:00"
-        },
-        {
-          "headline": "UMK Proposes Underground Water Retention System To Curb Recurring Floods In Taman Bendahara",
-          "published_date": "2026-11-25"
-        },
-        {
-          "headline": "PBT diminta bersihkan longkang kerap sepanjang monsun, 1,445 lokasi panas banjir dikenal pasti",
-          "published_date": "2026-11-26"
-        },
-        {
-          "headline": "572 flood hotspots under close watch in Pahang, says MB",
-          "published_date": "2026-11-27"
-        }
-      ],
-      "news_total": 8,
-      "logs": [
-        {
-          "log_date": "2026-10-23",
-          "summary": "Malaysia's 2026/2027 Northeast Monsoon season is expected to begin on 27 October 2026, with elevated flood risk through the season.",
-          "news": [
-            {
-              "news_id": "bf841ee6e9475189a3d73a2b5a73775e",
-              "url": "https://www.thestar.com.my/news/nation/2026/10/23/start-of-northeast-monsoon-expected-on-oct-27-metmalaysia-says",
-              "headline": "Start of Northeast Monsoon expected on Oct 27, MetMalaysia says",
-              "body": "PETALING JAYA: The 2026/2027 Northeast Monsoon season is expected to start next Tuesday (Oct 27), says the Malaysian Meteorological Department (MetMalaysia).",
-              "published_date": "2026-10-23",
-              "outlet": "MANUAL",
-              "image": ""
-            }
-          ]
-        },
-        {
-          "log_date": "2026-11-24",
-          "summary": "In Negeri Sembilan, 274 SPM 2026 candidates have been identified as at risk of disaster amid the Northeast Monsoon. Separately, JAKOA has advised NGOs against visiting Orang Asli villages during the monsoon, citing hazards including landslides and water surges.\nThe Kelantan Fire and Rescue Department has stepped up monitoring at Pengkalan Chepa, Kota Bharu, Tumpat and Pasir Puteh ahead of a high tide phenomenon forecast for 26–27 November. Meanwhile, Universiti Sultan Zainal Abidin activated its Flood Operations Room to coordinate flood monitoring and welfare assistance for students and staff affected by heavy rain.",
-          "news": [
-            {
-              "news_id": "99ae5685aa3b58c5a30aa938921ce368",
-              "url": "https://www.bernama.com/en/news.php?id=2638767",
-              "headline": "JBPM Steps Up Monitoring At Four Locations Ahead Of Nov 26-27 High Tide",
-              "body": "The Kelantan Fire and Rescue Department (JBPM) has stepped up monitoring in Pengkalan Chepa, Kota Bharu, Tumpat and Pasir Puteh, following forecasts of a high tide phenomenon on Nov 26 and 27, which ...",
-              "published_date": "2026-11-24T23:03:13+00:00",
-              "outlet": "BERNAMA",
-              "image": ""
-            },
-            {
-              "news_id": "68f6c33f85ac54bb8ea33e616b326a09",
-              "url": "https://www.bernama.com/en/general/news.php?id=2638225",
-              "headline": "274 SPM Candidates In N. Sembilan At Risk Of Disaster Amid Northeast Monsoon",
-              "body": "SPM 2026, candidates, Northeast Monsoon, disaster",
-              "published_date": "2026-11-23",
-              "outlet": "BERNAMA",
-              "image": ""
-            },
-            {
-              "news_id": "3bcd887396825c6d98a515ecfd00b886",
-              "url": "https://www.bernama.com/en/general/news.php?id=2638776",
-              "headline": "Monsoon Risks: JAKOA Advises NGOs Against Visiting Orang Asli Villages",
-              "body": "JAKOA, monsoon, MTL, landslides, water surge, disa",
-              "published_date": "2026-11-24",
-              "outlet": "BERNAMA",
-              "image": "https://www.bing.com/th?id=ONUT.q4o79dEK5dfXi6ScWE4b3w"
-            },
-            {
-              "news_id": "5d68e942d5bb50f2bf77554564b20523",
-              "url": "https://www.bernama.com/en/news.php?id=2638827",
-              "headline": "UniSZA Activates Flood Operations Room To Assist Affected Students, Staff",
-              "body": "Universiti Sultan Zainal Abidin (UniSZA) has activated its Flood Operations Room to coordinate flood monitoring and provide welfare assistance to members of its university community affected by heavy ...",
-              "published_date": "2026-11-24T23:03:13+00:00",
-              "outlet": "BERNAMA",
-              "image": ""
-            }
-          ]
-        },
-        {
-          "log_date": "2026-11-26",
-          "summary": "UMK has proposed an underground water retention system to address recurring floods in Taman Bendahara. Local authorities were also instructed to clean drains, rubbish traps and retention ponds throughout the monsoon, with 1,445 flood hotspot locations identified.",
-          "news": [
-            {
-              "news_id": "92bb0d3556e35aff82924efaa2b01ce8",
-              "url": "https://www.bernama.com/tv/news.php?id=2639056",
-              "headline": "UMK Proposes Underground Water Retention System To Curb Recurring Floods In Taman Bendahara",
-              "body": "umk, retention pond, floods",
-              "published_date": "2026-11-25",
-              "outlet": "BERNAMA",
-              "image": "https://www.bing.com/th?id=ONUT.tgnWJw_a-FyfNGKxsMU5oA"
-            },
-            {
-              "news_id": "97bb7bf2d3bf563cbe95e75f5ad79ab0",
-              "url": "https://www.wilayahku.com.my/pbt-diminta-bersihkan-longkang-kerap-musim-monsun-1445-lokasi-panas-banjir/",
-              "headline": "PBT diminta bersihkan longkang kerap sepanjang monsun, 1,445 lokasi panas banjir dikenal pasti",
-              "body": "Fadillah Yusof minta semua PBT bersihkan longkang, perangkap sampah dan kolam takungan sepanjang monsun. Garis panduan kenderaan terbiar mula Februari. Ada senarai semak.",
-              "published_date": "2026-11-26",
-              "outlet": "WilayahKu",
-              "image": ""
-            }
-          ]
-        },
-        {
-          "log_date": "2026-11-27",
-          "summary": "A total of 572 flood-prone areas across Pahang are being monitored as part of preparations for the monsoon season, according to Menteri Besar Datuk Seri Wan Rosdy Wan Ismail. The monitoring in Kuantan and elsewhere in the state is described as part of broader monsoon readiness.",
-          "news": [
-            {
-              "news_id": "6e85aa6c7f9158d0b565caef5cb0e9c4",
-              "url": "https://www.thestar.com.my/news/2026/11/27/572-flood-hotspots-under-close-watch-in-pahang-says-mb",
-              "headline": "572 flood hotspots under close watch in Pahang, says MB",
-              "body": "KUANTAN: A total of 572 flood-prone areas, or hotspots, across Pahang are being monitored as part of preparations for the monsoon season, says Datuk Seri Wan Rosdy Wan Ismail.",
-              "published_date": "2026-11-27",
-              "outlet": "The Star",
-              "image": "https://www.bing.com/th?id=ONUT.XgyiJN4KmNvKyfaAUrYQYg"
-            }
-          ]
-        }
-      ],
-      "logs_total": 4
-    },
-    {
       "incident_id": "20261025-VU-EQ",
       "tree_id": "5c5b3622df3541e784482cd59b57f92a",
       "canonical_name": "Earthquake M6.2 Port-Olry, Vanuatu 2026-10-25",
@@ -29691,286 +29464,6 @@
         }
       ],
       "logs_total": 7
-    },
-    {
-      "incident_id": "20261106-BF-DI",
-      "tree_id": "c7c537cf25114dbf8531a4aec164b085",
-      "canonical_name": "Yellow fever Burkina Faso 2026-11-06",
-      "summary": "India has released draft regulations that would tighten quarantine protocols for travellers arriving from countries affected by yellow fever, with unvaccinated at-risk arrivals potentially facing a six-day quarantine under the proposed airport rules. The remaining coverage in this batch consists of repeated syndicated articles about the CDC's Level 2 travel alert urging vaccination at least 10 days before departure, which restates previously reported information.",
-      "country": "Burkina Faso",
-      "iso2": "BF",
-      "lat": 12.2,
-      "lon": -1.6,
-      "country_group": "C",
-      "region": "Africa",
-      "incident_type": "Disease",
-      "incident_category": "Biological",
-      "is_disease": true,
-      "severity": "MEDIUM",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": "MEDIUM",
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "country",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": "Yellow Fever",
-      "event_date": "2026-11-06",
-      "first_reported_date": "2026-11-06",
-      "last_updated_date": "2026-11-25",
-      "days_since_event": 22,
-      "source_count": 1,
-      "should_report": false,
-      "search_keys": [
-        "Yellow fever update 2026"
-      ],
-      "sources": {
-        "who_don": 1,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 14
-      },
-      "source_links": [
-        {
-          "type": "WHO",
-          "label": "Yellow fever Burkina Faso 2026-11-06",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624",
-          "meta": "",
-          "date": "2026-11-06"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "Yellow fever Burkina Faso 2026-11-06",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624",
-          "source": "WHO",
-          "date": "2026-11-06",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "Unvaccinated yellow fever-risk travellers may face six-day quarantine; new airport rules propose changes",
-          "url": "https://www.msn.com/en-in/news/other/unvaccinated-yellow-fever-risk-travellers-may-face-six-day-quarantine-new-airport-rules-propose-changes/ar-AA2hGhpR?ocid=BingNewsVerp",
-          "source": "The Times of India on MSN",
-          "date": "2026-11-18",
-          "reason": "Latest log"
-        },
-        {
-          "kind": "news",
-          "label": "CDC Travel Health Notices: Key Outbreak Alerts for Clinicians",
-          "url": "https://www.emjreviews.com/microbiology-infectious-diseases/news/cdc-travel-health-notices-key-outbreak-alerts-for-clinicians/",
-          "source": "European Medical Journal",
-          "date": "2026-11-14",
-          "reason": "Related article"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "CDC Travel Health Notices: Key Outbreak Alerts for Clinicians",
-          "published_date": "2026-11-14"
-        },
-        {
-          "headline": "Unvaccinated yellow fever-risk travellers may face six-day quarantine; new airport rules propose changes",
-          "published_date": "2026-11-18"
-        },
-        {
-          "headline": "Public Health Technical Officers urge vigilance against yellow fever, meningitis as dry season sets in",
-          "published_date": "2026-11-25"
-        }
-      ],
-      "news_total": 14,
-      "logs": [
-        {
-          "log_date": "2026-11-15",
-          "summary": "The CDC issued a Level 2 travel alert in response to a yellow fever outbreak, urging travelers to obtain the yellow fever vaccine at least 10 days before departure. Yellow fever is listed among the active CDC Travel Health Notices, indicating ongoing public health attention.",
-          "news": [
-            {
-              "news_id": "ac73b34d1e595b68a4cc0d2f210e1aa9",
-              "url": "https://travel.yahoo.com/advice/safety/articles/infection-outbreak-triggers-level-2-040300625.html;_ylt=A2RRrziUWPlq6AIAbaDQtDMD;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzEEdnRpZAMEc2VjA3Ny",
-              "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-              "body": "The federal agency is urging passengers to secure targeted vaccinations 10 days before departure.",
-              "published_date": "2026-11-12",
-              "outlet": "Travel Host · via Yahoo News",
-              "image": "https://s.yimg.com/fz/api/res/1.2/5gJRPuVigfICRGN0EuHVqw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/travel_host_634/c483e94d9c88c6d48a6e8505739716d8.jpg"
-            },
-            {
-              "news_id": "0b45044f7d3b59a284cc4941e31e40cd",
-              "url": "https://www.emjreviews.com/microbiology-infectious-diseases/news/cdc-travel-health-notices-key-outbreak-alerts-for-clinicians/",
-              "headline": "CDC Travel Health Notices: Key Outbreak Alerts for Clinicians",
-              "body": "Review active CDC Travel Health Notices for Ebola, yellow fever, polio, and dengue to guide U.S. patient consultations. Read more.",
-              "published_date": "2026-11-14",
-              "outlet": "European Medical Journal",
-              "image": "https://www.bing.com/th?id=ONUT.NRJIyprWyaec237eRKzJFQ"
-            },
-            {
-              "news_id": "a12610c62d335d42a0eda670ad017f65",
-              "url": "https://travel.yahoo.com/advice/safety/articles/infection-outbreak-triggers-level-2-040300625.html;_ylt=A2RRDsn7W_lq6QIAlcPQtDMD;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzEEdnRpZAMEc2VjA3Ny",
-              "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-              "body": "The federal agency is urging passengers to secure targeted vaccinations 10 days before departure.",
-              "published_date": "2026-11-12",
-              "outlet": "Travel Host · via Yahoo News",
-              "image": "https://s.yimg.com/fz/api/res/1.2/5gJRPuVigfICRGN0EuHVqw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/travel_host_634/c483e94d9c88c6d48a6e8505739716d8.jpg"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-11-18",
-          "summary": "India has released draft regulations that would tighten quarantine protocols for travellers arriving from countries affected by yellow fever, with unvaccinated at-risk arrivals potentially facing a six-day quarantine under the proposed airport rules. The remaining coverage in this batch consists of repeated syndicated articles about the CDC's Level 2 travel alert urging vaccination at least 10 days before departure, which restates previously reported information.",
-          "news": [
-            {
-              "news_id": "4b6427e570365e2dbf19a853951f6aac",
-              "url": "https://travel.yahoo.com/advice/safety/articles/infection-outbreak-triggers-level-2-040300625.html;_ylt=A2RRL5AFxPxq8gIAC9vQtDMD;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzMEdnRpZAMEc2VjA3Ny",
-              "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-              "body": "The federal agency is urging passengers to secure targeted vaccinations 10 days before departure.",
-              "published_date": "2026-11-12",
-              "outlet": "Travel Host · via Yahoo News",
-              "image": "https://s.yimg.com/fz/api/res/1.2/5gJRPuVigfICRGN0EuHVqw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/travel_host_634/c483e94d9c88c6d48a6e8505739716d8.jpg"
-            },
-            {
-              "news_id": "0f2c236d262a536d9afa771f4e4dcb13",
-              "url": "https://travel.yahoo.com/advice/safety/articles/infection-outbreak-triggers-level-2-040300625.html;_ylt=A2RQfYiMhPtq.QIAm8PQtDMD;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3Ny",
-              "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-              "body": "The federal agency is urging passengers to secure targeted vaccinations 10 days before departure.",
-              "published_date": "2026-11-12",
-              "outlet": "Travel Host · via Yahoo News",
-              "image": "https://s.yimg.com/fz/api/res/1.2/5gJRPuVigfICRGN0EuHVqw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/travel_host_634/c483e94d9c88c6d48a6e8505739716d8.jpg"
-            },
-            {
-              "news_id": "6aec7c2ad5d65c6092283c283c63fe83",
-              "url": "https://travel.yahoo.com/advice/safety/articles/infection-outbreak-triggers-level-2-040300625.html;_ylt=A2RQKflCEP5qpgIAj5zQtDMD;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3Ny",
-              "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-              "body": "The federal agency is urging passengers to secure targeted vaccinations 10 days before departure.",
-              "published_date": "2026-11-12",
-              "outlet": "Travel Host · via Yahoo News",
-              "image": "https://s.yimg.com/fz/api/res/1.2/5gJRPuVigfICRGN0EuHVqw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/travel_host_634/c483e94d9c88c6d48a6e8505739716d8.jpg"
-            },
-            {
-              "news_id": "245fcd6291a351958c98132445e8e510",
-              "url": "https://www.msn.com/en-in/news/other/unvaccinated-yellow-fever-risk-travellers-may-face-six-day-quarantine-new-airport-rules-propose-changes/ar-AA2hGhpR?ocid=BingNewsVerp",
-              "headline": "Unvaccinated yellow fever-risk travellers may face six-day quarantine; new airport rules propose changes",
-              "body": "India has unveiled draft regulations enhancing quarantine protocols for travelers from yellow fever-affected nations.",
-              "published_date": "2026-11-18",
-              "outlet": "The Times of India on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.d91e4a305fad9027ae6cef9580387e3f"
-            },
-            {
-              "news_id": "e1b8c5cad5865827b20d864ae91478a1",
-              "url": "https://travel.yahoo.com/advice/safety/articles/infection-outbreak-triggers-level-2-040300625.html;_ylt=A2RQWU1riftqpQIAvWnQtDMD;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3Ny",
-              "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-              "body": "The federal agency is urging passengers to secure targeted vaccinations 10 days before departure.",
-              "published_date": "2026-11-12",
-              "outlet": "Travel Host · via Yahoo News",
-              "image": "https://s.yimg.com/fz/api/res/1.2/5gJRPuVigfICRGN0EuHVqw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/travel_host_634/c483e94d9c88c6d48a6e8505739716d8.jpg"
-            },
-            {
-              "news_id": "62aa7864436d5994a09ca6873d252c6d",
-              "url": "https://travel.yahoo.com/advice/safety/articles/infection-outbreak-triggers-level-2-040300625.html;_ylt=A2RRBbW4x_xqEQMAdXXQtDMD;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzEEdnRpZAMEc2VjA3Ny",
-              "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-              "body": "The federal agency is urging passengers to secure targeted vaccinations 10 days before departure.",
-              "published_date": "2026-11-12",
-              "outlet": "Travel Host · via Yahoo News",
-              "image": "https://s.yimg.com/fz/api/res/1.2/5gJRPuVigfICRGN0EuHVqw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/travel_host_634/c483e94d9c88c6d48a6e8505739716d8.jpg"
-            },
-            {
-              "news_id": "fcfb54aed23151a2974defa90932a9e9",
-              "url": "https://travel.yahoo.com/advice/safety/articles/infection-outbreak-triggers-level-2-040300625.html;_ylt=A2RQoLV7DvxqjAIAe3XQtDMD;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3Ny",
-              "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-              "body": "The federal agency is urging passengers to secure targeted vaccinations 10 days before departure.",
-              "published_date": "2026-11-12",
-              "outlet": "Travel Host · via Yahoo News",
-              "image": "https://s.yimg.com/fz/api/res/1.2/5gJRPuVigfICRGN0EuHVqw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/travel_host_634/c483e94d9c88c6d48a6e8505739716d8.jpg"
-            },
-            {
-              "news_id": "c1b5109fa56751f5b0eb4cbc4b31ec5a",
-              "url": "https://travel.yahoo.com/advice/safety/articles/infection-outbreak-triggers-level-2-040300625.html;_ylt=A2RQlhQvEvxqyQIAvebQtDMD;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3Ny",
-              "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-              "body": "The federal agency is urging passengers to secure targeted vaccinations 10 days before departure.",
-              "published_date": "2026-11-12",
-              "outlet": "Travel Host · via Yahoo News",
-              "image": "https://s.yimg.com/fz/api/res/1.2/5gJRPuVigfICRGN0EuHVqw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/travel_host_634/c483e94d9c88c6d48a6e8505739716d8.jpg"
-            },
-            {
-              "news_id": "652a93e2b97b5776932f1088da41c2fa",
-              "url": "https://travel.yahoo.com/advice/safety/articles/infection-outbreak-triggers-level-2-040300625.html;_ylt=A2RQqyAUWv1q3QIAp.rQtDMD;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3Ny",
-              "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-              "body": "The federal agency is urging passengers to secure targeted vaccinations 10 days before departure.",
-              "published_date": "2026-11-12",
-              "outlet": "Travel Host · via Yahoo News",
-              "image": "https://s.yimg.com/fz/api/res/1.2/5gJRPuVigfICRGN0EuHVqw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/travel_host_634/c483e94d9c88c6d48a6e8505739716d8.jpg"
-            },
-            {
-              "news_id": "6a203fea994f5c5aabc2c511e02cb59c",
-              "url": "https://travel.yahoo.com/advice/safety/articles/infection-outbreak-triggers-level-2-040300625.html;_ylt=A2RQU_TmFP5qjgIA_ojQtDMD;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3Ny",
-              "headline": "Infection Outbreak Triggers Level 2 CDC Travel Alert",
-              "body": "The federal agency is urging passengers to secure targeted vaccinations 10 days before departure.",
-              "published_date": "2026-11-12",
-              "outlet": "Travel Host · via Yahoo News",
-              "image": "https://s.yimg.com/fz/api/res/1.2/5gJRPuVigfICRGN0EuHVqw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/travel_host_634/c483e94d9c88c6d48a6e8505739716d8.jpg"
-            }
-          ]
-        }
-      ],
-      "logs_total": 2
     },
     {
       "incident_id": "20261113-PE-EQ",

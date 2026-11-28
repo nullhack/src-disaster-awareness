@@ -1,24 +1,24 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-11-28",
-  "generated_at": "2026-11-28T08:59:41Z",
+  "generated_at": "2026-11-28T21:06:51Z",
   "as_of": "2026-11-28",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 31,
-    "new_today": 10,
+    "reportable_total": 32,
+    "new_today": 13,
     "critical": 10,
-    "high": 8,
+    "high": 9,
     "medium": 7,
     "low": 6,
     "disease_outbreaks": 6,
-    "countries_affected": 21,
-    "news_total": 14430,
+    "countries_affected": 22,
+    "news_total": 14483,
     "max_magnitude": 6.9,
     "by_severity": {
       "CRITICAL": 10,
-      "HIGH": 8,
+      "HIGH": 9,
       "MEDIUM": 7,
       "LOW": 6
     },
@@ -29,7 +29,7 @@
       "Forest Fire": 1,
       "Flood": 3,
       "El Niño": 1,
-      "Earthquake": 8,
+      "Earthquake": 9,
       "Severe Weather": 1,
       "Monsoon": 1,
       "Tropical Cyclone": 1,
@@ -38,12 +38,12 @@
     "by_region": {
       "Global": 2,
       "Africa": 6,
-      "Unknown": 3,
+      "Asia": 10,
       "Americas": 4,
-      "Europe": 4,
-      "Asia": 9,
+      "Europe": 5,
       "South-Eastern Asia": 1,
-      "Oceania": 2
+      "Oceania": 2,
+      "Unknown": 2
     }
   },
   "by_country": [
@@ -174,6 +174,15 @@
       "max_severity": "HIGH"
     },
     {
+      "country": "Russia",
+      "count": 1,
+      "max_sev_rank": 3,
+      "iso2": "RU",
+      "region": "Europe",
+      "country_group": "C",
+      "max_severity": "HIGH"
+    },
+    {
       "country": "Ukraine",
       "count": 1,
       "max_sev_rank": 4,
@@ -279,7 +288,7 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 243
+        "news": 244
       },
       "source_links": [
         {
@@ -1288,6 +1297,10 @@
           "published_date": "2026-11-24T10:22:28+00:00"
         },
         {
+          "headline": "Dengue toll rises to 530 as three more die",
+          "published_date": "2026-11-25T20:36:55+00:00"
+        },
+        {
           "headline": "Dengue toll rises to 527 as one more dies",
           "published_date": "2026-11-25T21:57:25+00:00"
         },
@@ -1300,7 +1313,7 @@
           "published_date": "2026-11-27"
         }
       ],
-      "news_total": 243,
+      "news_total": 244,
       "logs": [
         {
           "log_date": "2026-07-08",
@@ -3018,7 +3031,7 @@
       "incident_id": "20250905-CD-DI",
       "tree_id": "5c179437a46a56aca2f8b70aeceda07a",
       "canonical_name": "Ebola Kinshasa, DR Congo 2025-09-05",
-      "summary": "The WHO called for urgent acceleration of Ebola vaccine trials as the Bundibugyo outbreak in the Democratic Republic of Congo passed 12,000 confirmed cases and about 5,900 deaths, with insecurity continuing to hamper the response. Escalating fighting between rebels and the army in eastern Congo forced Ebola responders to evacuate and blocked roads needed to reach patients. Separately, Uganda launched a Phase I mRNA vaccine trial targeting the Bundibugyo virus, aiming to recruit roughly 224 volunteers aged 1 to 65, including children.",
+      "summary": "Uganda launched Africa’s first Phase I mRNA vaccine trial against the Bundibugyo Ebola strain, enrolling about 224 volunteers aged 1 to 65 in Entebbe in collaboration with Moderna. Reports also said Congo’s Ebola cases have topped 12,000, while a WHO warning cited 11,613 cases and 5,678 deaths, with insecurity continuing to disrupt containment. A global NGO reportedly purchased 1.5 million doses of an experimental vaccine.",
       "country": "DR Congo",
       "iso2": "CD",
       "lat": -4.0,
@@ -3056,7 +3069,7 @@
         "gdacs": 0,
         "ercc": 4,
         "healthmap": 0,
-        "news": 1267
+        "news": 1273
       },
       "source_links": [
         {
@@ -3236,14 +3249,14 @@
           "url": "https://english.news.cn/20261126/123ee4cbd47844b28316bebd73b2b8d7/c.html",
           "source": "Xinhua",
           "date": "2026-11-26",
-          "reason": "Latest log"
+          "reason": "Related article"
         },
         {
           "kind": "news",
-          "label": "Ebola cases in Congo surpass 12,000 in fastest-growing outbreak - AOL",
-          "url": "https://www.aol.co.uk/articles/ebola-cases-congo-surpass-12-095425000.html",
-          "source": "AOL.co.uk",
-          "date": "2026-11-26",
+          "label": "Ebola Cases Top 12,000 in Congo as Deadly Outbreak Grows",
+          "url": "https://www.medindia.net/news/ebola-cases-top-12000-in-congo-as-deadly-outbreak-grows-226069-1.htm",
+          "source": "Medindia",
+          "date": "2026-11-28",
           "reason": "Latest log"
         }
       ],
@@ -8307,11 +8320,31 @@
           "published_date": "2026-11-28"
         },
         {
+          "headline": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+          "published_date": "2026-11-28"
+        },
+        {
           "headline": "Uganda Starts First mRNA Ebola Vaccine Trial — CASRAI",
           "published_date": "2026-11-28"
         },
         {
           "headline": "Uganda tester eksperimentel vaccine mod ebola",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Uganda launches first African trial of mRNA Bundibugyo Ebola vaccine",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "The perfect storm behind Congo’s deadliest Ebola outbreak",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Congo Ebola Cases Top 12,000",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Uganda launches Africa's first mRNA vaccine trial against Bundibugyo Ebola",
           "published_date": "2026-11-28"
         },
         {
@@ -8323,11 +8356,15 @@
           "published_date": "2026-11-28"
         },
         {
+          "headline": "Uganda launches first African trial of mRNA Bundibugyo Ebola vaccine",
+          "published_date": "2026-11-28"
+        },
+        {
           "headline": "NCDC Sensitises FCT Religious Leaders On Ebola, Cholera",
           "published_date": "2026-11-28T08:18:01+00:00"
         }
       ],
-      "news_total": 1267,
+      "news_total": 1273,
       "logs": [
         {
           "log_date": "2026-07-10",
@@ -8705,111 +8742,6 @@
           ]
         },
         {
-          "log_date": "2026-11-25",
-          "summary": "A UNICEF survey in Ebola-hit Ituri found that visits to safe spaces for women and girls rose by about 200% between January–March and July–September, with nearly 6 in 10 reporting new or worsening violence. Separately, the WHO chief said an Ebola team was evacuated from a DR Congo hospital and temporarily relocated until the situation calms after fierce fighting.\nIntensified fighting in Ituri Province forced the WHO to temporarily relocate its Ebola response team from a hospital in Akwe, after health workers were forced to shelter for more than three days. Reports link the paralysis of the Ebola response in the area to the offensive by Thomas Lubanga's rebellion, with clashes blocking roads needed to reach patients. Coverage also highlights that local customs, rites, and community suspicion remain major obstacles for health workers in eastern DR Congo.",
-          "news": [
-            {
-              "news_id": "9602488887f950aeba95cb8d6bf7bb5f",
-              "url": "https://www.devdiscourse.com/article/health/4011834-nearly-6-in-10-women-and-girls-surveyed-in-ituri-report-new-or-worsening-violence",
-              "headline": "Nearly 6 in 10 Women and Girls Surveyed in Ituri Report New or Worsening Violence | Health",
-              "body": "At eight safe spaces that SOFEPADI kept open in Ituri, visits rose from 1,183 between January and March to 3,548 between July and September, an increase of about 200%.",
-              "published_date": "2026-11-25",
-              "outlet": "Devdiscourse",
-              "image": "https://www.bing.com/th?id=ONUT.7Bydi7a_xIxPAMPFZBsc4g"
-            },
-            {
-              "news_id": "efbb670b4b9457b09f78f69f6d1d4f35",
-              "url": "https://hornobserver.com/articles/3812/UNICEF-Nearly-6-in-10-women-and-adolescent-girls-surveyed-in-Ebola-hit-Ituri-report-increase-in-violence-and-abuse",
-              "headline": "UNICEF: Nearly 6 in 10 women and adolescent girls surveyed in Ebola-hit Ituri report increase in violence and abuse",
-              "body": "Findings show a worsening parallel crisis for women and girls, including emotional and psychological abuse, controlling ...",
-              "published_date": "2026-11-25T09:05:31+00:00",
-              "outlet": "Horn Observer",
-              "image": "https://www.bing.com/th?id=ONUT.u878_raa9jyc61X8UiZFnA"
-            },
-            {
-              "news_id": "e5375df2009a58bca998c6b672ecb8fd",
-              "url": "https://tribuneonlineng.com/who-relocates-ebola-response-team-fighting-dr-congo/",
-              "headline": "WHO evacuates staff from hospital in DR Congo",
-              "body": "The World Health Organization (WHO) has temporarily relocated its Ebola response team from a hospital in Akwe, Ituri Province, in the Democratic Republic of Congo (DR Congo), following intensified fighting that forced health workers to take shelter for more than three days.",
-              "published_date": "2026-11-25",
-              "outlet": "Tribune Online",
-              "image": "https://www.bing.com/th?id=ONUT.OjCuv6BRL91gFK1FJjDEog"
-            },
-            {
-              "news_id": "df0544cc1ccb5f8a8b840e4688fe68e5",
-              "url": "https://www.msn.com/en-us/news/other/the-drc-s-ebola-crisis-revives-an-old-ethical-question-what-do-health-workers-owe-patients/ar-AA2i84sT?ocid=BingNewsVerp",
-              "headline": "The DRC’s Ebola crisis revives an old ethical question: What do health workers owe patients?",
-              "body": "The World Health Organization declared the Bundibugyo Ebola outbreak on May 15, 2026. As of Nov. 18, there have been 11,712 ...",
-              "published_date": "2026-11-25",
-              "outlet": "The Conversation on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.Xgn1mR8MKLaXVas7ATh-4A"
-            },
-            {
-              "news_id": "b96b582af5b65c8f980f43713923f494",
-              "url": "https://maliactu.net/rdc-en-ituri-loffensive-de-la-rebellion-de-thomas-lubanga-paralyse-la-riposte-contre-lepidemie-debola/",
-              "headline": "RDC : En Ituri, l’offensive de la rébellion de Thomas Lubanga paralyse la riposte contre l’épidémie d’Ebola – Mali Actu",
-              "body": "RDC : En Ituri, l'offensive de la rébellion de Thomas Lubanga paralyse la riposte contre l'épidémie d'Ebola L'est de la République démocratique du Congo fait",
-              "published_date": "2026-11-25",
-              "outlet": "Maliactu",
-              "image": "https://www.bing.com/th?id=ONUT.bluf8YQ3JUeq0hCpplz2bg"
-            },
-            {
-              "news_id": "d133d0ff49ee5db5bd05e4ae8870735b",
-              "url": "https://www.usnews.com/news/world/articles/2026-11-25/fighting-in-eastern-congo-forces-ebola-workers-to-evacuate-threatening-outbreak-response",
-              "headline": "Fighting in Eastern Congo Forces Ebola Workers to Evacuate, Threatening Outbreak Response",
-              "body": "Escalating fighting in eastern Congo has forced health workers to evacuate and blocked roads needed to reach Ebola patients ...",
-              "published_date": "2026-11-25T21:59:15+00:00",
-              "outlet": "U.S. News & World Report",
-              "image": "https://www.bing.com/th?id=ONUT.KvYLnmae3dvajMlKn-REaQ"
-            },
-            {
-              "news_id": "a4ca5317d8905f9e9d2aa38a06dc5f73",
-              "url": "https://www.afro.who.int/countries/kenya/publication/who-kenya-newsletter-october-2026",
-              "headline": "WHO Kenya Newsletter | October 2026",
-              "body": "Join us for our July to October 2026 newsletter as Kenya acts swiftly on its first cases of Bundibugyo Ebola, all 47 counties gain a clearer picture of their health workforce, a new roadmap aims to ...",
-              "published_date": "2026-11-25T21:58:53+00:00",
-              "outlet": "afro.who.int",
-              "image": ""
-            },
-            {
-              "news_id": "b21c2dfab21057c5bdf632cda9dc53dd",
-              "url": "https://www.msn.com/en-xl/africa/top-stories/nearly-6-in-10-women-and-adolescent-girls-surveyed-in-ebola-hit-ituri-report-increase-in-violence-and-abuse-unicef/ar-AA2iaM8A?ocid=BingNewsVerp",
-              "headline": "Nearly 6 in 10 women and adolescent girls surveyed in Ebola-hit Ituri report increase in violence and abuse - UNICEF",
-              "body": "Findings show a worsening parallel crisis for women and girls, including emotional and psychological abuse, controlling behaviour, and physical and sexual violenceNearly 6 in 10 women and adolescent ...",
-              "published_date": "2026-11-25",
-              "outlet": "AllAfrica on MSN",
-              "image": ""
-            },
-            {
-              "news_id": "8c08d387914a5568893ead4a4db250b1",
-              "url": "https://lequotidienrdc.com/rdc-des-combats-pres-dun-hopital-de-lituri-perturbent-la-riposte-contre-ebola/",
-              "headline": "RDC : des combats près d’un hôpital de l’Ituri perturbent la riposte contre Ebola",
-              "body": "D’intenses combats près d’un hôpital de la province de l’Ituri, en République démocratique du Congo, ont perturbé les opérations de lutte contre Ebola et contraint des équipes de riposte et les partenaires humanitaires à se réfugier dans un service de maternité depuis plus de 24 heures, a alerté l'Organisation mondiale de la Santé (OMS). L'agence onusienne a lancé dimanche un appel à la paix en Ituri où ces violences menacent les soignants. « De violents combats se poursuivent depuis hier (samedi) dans les environs d’un hôpital en Ituri - dans une zone proche de l’endroit où la flambée d’Ebola est apparue pour la première fois », a déclaré sur le réseau social X le Directeur général de l’OMS, Tedros Adhanom Ghebreyesus. Il a indiqué que cette situation a perturbé le fonctionnement de l’hôpital ainsi que l’ensemble de la riposte à Ebola, « exposant gravement les patients, les familles et les agents de santé ». L’OMS travaille avec des partenaires humanitaires afin d’assurer une sortie en toute sécurité au personnel piégé dans l’établissement médical et a appelé à la protection des personnels hospitaliers, des patients et des établissements de santé, a souligné le Dr Tedros, rappelant que « le meilleur des remèdes, c’est la paix». L’Ituri demeure l’épicentre de l’épidémie L’épidémie d’Ebola dans l’est de la République démocratique du Congo reste hors de contrôle plus de six mois après sa déclaration initiale, le nombre de cas et de décès augmentant à un rythme record. Le dernier décompte du 20 novembre fait état 11 762 cas confirmés, dont 5 775 décès dans 68 zones sanitaires réparties dans huit provinces, dans ce qui est devenu la pire épidémie d’Ebola jamais enregistrée dans le vaste pays d’Afrique centrale, selon l’OMS. La province de l’Ituri demeure l’épicentre de l’épidémie, avec un total cumulé de 8028 cas confirmés et 3 791 décès, soit un taux de létalité de 47 %. La province concentre plus des deux tiers des cas confirmés cumulés et près de 60 % des nouveaux cas notifiés. Sur les 39 nouveaux cas confirmés notifiés lors du dernier rapport épidémiologique, l’Ituri recense plus de la moitié avec 23 nouveaux cas. « L’insécurité reste l’un des principaux obstacles » Les attaques se multiplient dans l’est de la RDC depuis la fin octobre, « ce qui affecte gravement la lutte contre Ebola », a déploré le Dr Tedros. Lors de son point de presse hebdomadaire, la semaine dernière, il a souligné que « l’insécurité reste l’un des principaux obstacles » à la riposte contre le virus Bundibugyo. L’attaque brutale menée début novembre contre la ville de Cantine-Aloya en illustre les conséquences. Elle a non seulement coûté la vie à 66 civils, dont trois professionnels de santé, mais aussi gravement compromis le suivi des contacts : les équipes de riposte ont perdu de vue plus de 1 000 personnes contacts de cas d’Ebola. Dans la province de Tshopo, une autre attaque survenue en novembre a tué une infirmière et grièvement blessé un autre professionnel de santé alors qu’ils répondaient à une alerte Ebola. Selon l’OMS, cette attaque a empêché l’ouverture d’un centre de traitement et favorisé la propagation du virus. « De telles attaques dissuadent également les personnes de se faire soigner dans un centre de traitement d’Ebola », a averti le Dr Tedros.",
-              "published_date": "2026-11-25",
-              "outlet": "Lequodienrdc",
-              "image": ""
-            },
-            {
-              "news_id": "ffcef2f5b6bd57478e9d4b71bf54be42",
-              "url": "https://www.channelstv.com/2026/11/25/ebola-fight-runs-up-against-customs-rites-in-remote-dr-congo/",
-              "headline": "Ebola Fight Runs Up Against Customs, Rites In Remote DR Congo",
-              "body": "For health workers in eastern DRC, tackling local suspicions is as big a problem as combating the Ebola virus that has plagued it for six months.",
-              "published_date": "2026-11-25",
-              "outlet": "Channels Television",
-              "image": "https://www.bing.com/th?id=ONUT.nSqoAgXK_RdaHII2ciYrig"
-            },
-            {
-              "news_id": "2d35264f339a558387e69530b3689755",
-              "url": "https://www.lemonde.fr/en/international/article/2026/11/25/who-chief-says-staff-evacuated-from-dr-congo-hospital_6787750_4.html",
-              "headline": "WHO chief says staff evacuated from DR Congo hospital",
-              "body": "WHO chief Tedros Adhanom Ghebreyesus said an Ebola team was temporarily relocated 'until the situation calms' after 'fierce ...",
-              "published_date": "2026-11-25",
-              "outlet": "Le Monde",
-              "image": "https://www.bing.com/th?id=ONUT.SQSeKT6pF3H9xLU9btscrA"
-            }
-          ]
-        },
-        {
           "log_date": "2026-11-26",
           "summary": "Government data reported on Nov. 26 showed confirmed Ebola cases in the Democratic Republic of Congo have surpassed 12,000 as responders continue to struggle to contain the outbreak. A Reuters investigation described hidden deaths and the broader scale of the disaster through accounts from graveyards, while Gavi signed an advance purchase agreement with the Serum Institute of India for up to 1.5 million doses of the ChAdOx1 BDBV candidate vaccine. Reports also said fighting in eastern Congo disrupted monitoring and forced Ebola workers to evacuate, leaving some treatment centers understaffed.\nEbola cases in the Democratic Republic of the Congo have surpassed 12,000, with deaths rising to 5,900, while fighting in eastern Congo forced Ebola responders to evacuate and disrupted containment efforts. The batch also reports that a Kenyan court found the government breached the constitution in building a U.S.-backed Ebola quarantine site, that the CDC extended Ebola-related entry suspensions affecting green-card holders, and that the outbreak is increasing vulnerability to gender-based violence.",
           "news": [
@@ -9045,21 +8977,162 @@
               "image": ""
             }
           ]
+        },
+        {
+          "log_date": "2026-11-28",
+          "summary": "Uganda launched Africa’s first Phase I mRNA vaccine trial against the Bundibugyo Ebola strain, enrolling about 224 volunteers aged 1 to 65 in Entebbe in collaboration with Moderna. Reports also said Congo’s Ebola cases have topped 12,000, while a WHO warning cited 11,613 cases and 5,678 deaths, with insecurity continuing to disrupt containment. A global NGO reportedly purchased 1.5 million doses of an experimental vaccine.",
+          "news": [
+            {
+              "news_id": "9fd4e4f2a3305805a7acfda0255f206c",
+              "url": "https://www.msn.com/el-gr/news/other/ουγκάντα-η-χώρα-ξεκινά-την-πρώτη-δοκιμή-εμβολίου-mrna-κατά-του-στελέχους-bundibugyo-του-ιού-έμπολ/ar-AA2inBH4?ocid=BingNewsVerp",
+              "headline": "Ουγκάντα: Η χώρα ??ξεκινά την πρώτη δοκιμή εμβολίου mRNA κατά του στελέχους Bundibugyo του ιού Έμπολ",
+              "body": "Η Ουγκάντα ??ανακοίνωσε σήμερα, Παρασκευή (27/11) ότι ξεκίνησε την πρώτη κλινική δοκιμή στην Αφρική ενός εμβολίου mRNA κατά ...",
+              "published_date": "2026-11-28",
+              "outlet": "capital.gr on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.uADEAB_nT0xM7k0c7iR1lQ"
+            },
+            {
+              "news_id": "178393114032554c9bbdb4d6be8643f8",
+              "url": "https://www.msn.com/en-us/news/other/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa/ar-AA2ipBs6?ocid=BingNewsVerp",
+              "headline": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+              "body": "The trial targets the less common Bundibugyo strain behind the Ebola outbreak in neighbouring DRC.",
+              "published_date": "2026-11-28",
+              "outlet": "Al Jazeera on MSN",
+              "image": ""
+            },
+            {
+              "news_id": "77a9578b96285481957c2eca2f042b40",
+              "url": "https://www.tvcnews.tv/ncdc-sensitises-fct-religious-leaders-on-ebola-cholera/",
+              "headline": "NCDC Sensitises FCT Religious Leaders On Ebola, Cholera",
+              "body": "TVC News Nigeria is a 24-hour Nigeria-centric news, current affairs and documentary channel. The channel provides real-time, reliable and accurate news to ...",
+              "published_date": "2026-11-28T08:18:01+00:00",
+              "outlet": "TVC News",
+              "image": ""
+            },
+            {
+              "news_id": "e1f1ccf353cd5780948b9b664a190c26",
+              "url": "https://casrai.org/news/uganda-first-mrna-bundibugyo-ebola-vaccine-trial-moderna-2026",
+              "headline": "Uganda Starts First mRNA Ebola Vaccine Trial — CASRAI",
+              "body": "Uganda's UVRI began Africa's first mRNA Bundibugyo Ebola vaccine trial with Moderna on 27 November 2026, enrolling about 224 people aged 1 to 65.",
+              "published_date": "2026-11-28",
+              "outlet": "casrai.org",
+              "image": "https://www.bing.com/th?id=ONUT.SLCu5eTx2k_J8DdNmFmQTg"
+            },
+            {
+              "news_id": "d9385a997d1d58b294fcfd0afa16914e",
+              "url": "https://www.riotimesonline.com/lomera-mine-landslide-kills-10-in-south-kivu/",
+              "headline": "At Least 10 Die in Congo Gold Mine Landslide",
+              "body": "At least ten people died in a landslide at the Lomera gold-mining site in South Kivu on 25 November 2026, the diggers’ leader says.",
+              "published_date": "2026-11-27",
+              "outlet": "The Rio Times",
+              "image": "https://www.bing.com/th?id=ONUT.P95A3q5ag8eeHdpC4TnoxQ"
+            },
+            {
+              "news_id": "6e6a55b467d55d81833aec6ea4420759",
+              "url": "https://politiken.dk/internationalt/art11078452/Uganda-tester-eksperimentel-vaccine-mod-ebola",
+              "headline": "Uganda tester eksperimentel vaccine mod ebola",
+              "body": "Uganda har fredag påbegyndt forsøg med eksperimentel ebolavaccine. I DR Congo gør man snart det samme.",
+              "published_date": "2026-11-28",
+              "outlet": "Politiken",
+              "image": "https://www.bing.com/th?id=ONUT.o4ivJS2iYYOWD-vpD69R5w"
+            },
+            {
+              "news_id": "2ad6d497e7825819b52b72a069369894",
+              "url": "https://www.msn.com/en-za/science/general/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine/ar-AA2ioSxM?ocid=BingNewsVerp",
+              "headline": "Uganda launches first African trial of mRNA Bundibugyo Ebola vaccine",
+              "body": "The Uganda Virus Research Institute says it is being conducted in collaboration with Moderna that manufactures the ...",
+              "published_date": "2026-11-28",
+              "outlet": "Africanews on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.N5mPTneav-3xezBdQiKSfg"
+            },
+            {
+              "news_id": "7a50a71eafdf5191a05af898c72151a4",
+              "url": "https://www.medindia.net/news/bundibugyo-ebola-outbreak-who-warns-as-deaths-rise-226064-1.htm",
+              "headline": "Bundibugyo Ebola Outbreak: WHO Warns as Deaths Rise",
+              "body": "Bundibugyo Ebola outbreak remains a WHO global health emergency, with 11,613 cases and 5,678 deaths in Congo. Learn about symptoms, testing and vaccines.",
+              "published_date": "2026-11-27",
+              "outlet": "Medindia",
+              "image": "https://www.bing.com/th?id=ONUT.8AbWBCp1LIiAoXIE1WAKWw"
+            },
+            {
+              "news_id": "d4f52866df9252c2a9210f7dba74704d",
+              "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak",
+              "headline": "The perfect storm behind Congo’s deadliest Ebola outbreak",
+              "body": "Patients and health workers pay a staggering cost as war and a failing health system collide with a deadly virus.",
+              "published_date": "2026-11-28",
+              "outlet": "Al Jazeera",
+              "image": "https://www.bing.com/th?id=ONUT.sG6big5440-Qahb_LKN00w"
+            },
+            {
+              "news_id": "b223ede6709a5fa5bf0777a5d1ba1d0b",
+              "url": "https://www.southshorepress.com/world/congo-ebola-cases-top-12-000-65284dc3",
+              "headline": "Congo Ebola Cases Top 12,000",
+              "body": "The Bundibugyo strain has no licensed vaccine, and nearly half of those infected have died",
+              "published_date": "2026-11-28",
+              "outlet": "southshorepress",
+              "image": "https://www.bing.com/th?id=ONUT.uONZlep1UWdCn51k_wfn4Q"
+            },
+            {
+              "news_id": "2ef149fa3b9d5c6f82de8f4d94db71ed",
+              "url": "https://3news.com/news/health/uganda-mrna-vaccine-trial-bundibugyo-ebola",
+              "headline": "Uganda launches Africa's first mRNA vaccine trial against Bundibugyo Ebola",
+              "body": "Uganda has launched Africa's first Phase I trial of Moderna's mRNA vaccine against Bundibugyo Ebola, enrolling 224 volunteers aged one to 65 in Entebbe.",
+              "published_date": "2026-11-28",
+              "outlet": "3News",
+              "image": "https://www.bing.com/th?id=ONUT.byGSXPb_1T0bHXDZ_dmsiw"
+            },
+            {
+              "news_id": "d5b4144077be5beb9befdb85e7d24b2b",
+              "url": "https://www.kiprinform.com/en/news/uganda-starts-africas-first-clinical-trial-of-a-bundibugyo-ebola-vaccine-including-children/",
+              "headline": "Uganda starts Africa’s first clinical trial of a Bundibugyo Ebola vaccine, including children – Cyprus Inform",
+              "body": "Uganda starts Africa’s first clinical trial of a Bundibugyo Ebola vaccine, including children. The state institute UVRI is working with Moderna and aims to enrol 224 volunteers, testing the vaccine for the first time in children aged one year and…",
+              "published_date": "2026-11-27",
+              "outlet": "kiprinform",
+              "image": "https://www.bing.com/th?id=ONUT.SiM7oUN2AcxH9aPpvhvWHA"
+            },
+            {
+              "news_id": "5a4fbe0994e15ed0be935733df3a6a36",
+              "url": "https://www.msn.com/en-us/news/other/mrna-ebola-vaccine-trial-launched-in-uganda/ar-AA2injj1?ocid=BingNewsVerp",
+              "headline": "mRNA Ebola vaccine trial launched in Uganda",
+              "body": "Trials of an experimental Ebola vaccine launched in Uganda on Friday, while a global NGO said it had bought 1.5 million doses ...",
+              "published_date": "2026-11-28",
+              "outlet": "AFP on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.3i7EtYtJVCeCEht8d192Gw"
+            },
+            {
+              "news_id": "6eeef53b77bd517aacdb2612ae997516",
+              "url": "https://www.medindia.net/news/ebola-cases-top-12000-in-congo-as-deadly-outbreak-grows-226069-1.htm",
+              "headline": "Ebola Cases Top 12,000 in Congo as Deadly Outbreak Grows",
+              "body": "The second-largest Ebola outbreak on record highlights growing health concerns as insecurity disrupts containment efforts in the Democratic Republic of Congo.",
+              "published_date": "2026-11-28",
+              "outlet": "Medindia",
+              "image": "https://www.bing.com/th?id=ONUT.qb_kCyUVnRgB7WwXxeNMoQ"
+            },
+            {
+              "news_id": "1dbd95dd118d5c7f99ad2334cfb276c7",
+              "url": "https://www.msn.com/en-xl/news/other/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine/vi-AA2iprUe?ocid=BingNewsVerp",
+              "headline": "Uganda launches first African trial of mRNA Bundibugyo Ebola vaccine",
+              "body": "Clinical trials aiming to stop the Ebola Bundibugyo virus, Ituri, DR Congo, 1 October 2026.",
+              "published_date": "2026-11-28",
+              "outlet": "Africanews on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.eR-lVWCU_MaJBp6anXbcjQ"
+            }
+          ]
         }
       ],
-      "logs_total": 106
+      "logs_total": 107
     },
     {
       "incident_id": "20260421-XX-DR",
       "tree_id": "e3e6066ac5db4c95a652c8970b5fa6c3",
       "canonical_name": "Drought Green",
-      "summary": "Arkansas’ prolonged drought is raising concerns about winter forage for livestock operations. New research says working donkeys in East Africa are routinely overlooked in drought planning, veterinary services, and emergency relief despite their role in transporting essential supplies. Cape Town’s falling dam levels and delayed water projects are also prompting scrutiny of the city’s long-term water security plans.",
+      "summary": "Arkansas’ prolonged drought is raising concerns about winter forage for livestock operations. New research says working donkeys in East Africa are routinely overlooked in drought planning, veterinary services, and emergency relief despite their role in transporting essential supplies. Cape Town’s falling dam levels and delayed water projects are also prompting scrutiny of the city’s long-term water security plans.\nEl Niño-driven dryness is inflicting measurable agricultural losses in the Philippines' Negros Island Region, where rice fields have cracked and P48.3 million in farm losses have been recorded across rice and corn. In the UK, the hot, dry summer has produced noticeably smaller Brussels sprouts for the festive season. Reporting also covered concern that this year's weak monsoon could stress farm loans held by Indian public-sector banks, while an article on Telangana's ₹10,000 crore drought and climate resilience plan repeated an initiative previously reported.",
       "country": "",
       "iso2": "XX",
       "lat": null,
       "lon": null,
       "country_group": "C",
-      "region": "Unknown",
+      "region": "Asia",
       "incident_type": "Drought",
       "incident_category": "Natural",
       "is_disease": false,
@@ -9091,7 +9164,7 @@
         "gdacs": 1,
         "ercc": 0,
         "healthmap": 0,
-        "news": 102
+        "news": 106
       },
       "source_links": [
         {
@@ -9142,6 +9215,10 @@
         {
           "headline": "Drought could drive up food prices, FCOSS warns",
           "published_date": "2025-06-09"
+        },
+        {
+          "headline": "Drought leaves P48.3M farm losses in NIR",
+          "published_date": "2026-11-01"
         },
         {
           "headline": "Maharashtra Orders District-Wide Drought Assessment; 4 More Talukas Declared Drought-Hit",
@@ -9544,11 +9621,23 @@
           "published_date": "2026-11-27"
         },
         {
+          "headline": "Telangana unveils ₹10,000 crore drought mitigation and climate resilience plan",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Stunted sprouts: heatwaves and drought take toll on festive vegetable",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Threat looms over public sector banks; farm loans become a cause for concern",
+          "published_date": "2026-11-28"
+        },
+        {
           "headline": "Cape Town's water security plans face growing scrutiny",
           "published_date": "2026-11-28"
         }
       ],
-      "news_total": 102,
+      "news_total": 106,
       "logs": [
         {
           "log_date": "2026-11-18",
@@ -9966,8 +10055,35 @@
         },
         {
           "log_date": "2026-11-28",
-          "summary": "Arkansas’ prolonged drought is raising concerns about winter forage for livestock operations. New research says working donkeys in East Africa are routinely overlooked in drought planning, veterinary services, and emergency relief despite their role in transporting essential supplies. Cape Town’s falling dam levels and delayed water projects are also prompting scrutiny of the city’s long-term water security plans.",
+          "summary": "Arkansas’ prolonged drought is raising concerns about winter forage for livestock operations. New research says working donkeys in East Africa are routinely overlooked in drought planning, veterinary services, and emergency relief despite their role in transporting essential supplies. Cape Town’s falling dam levels and delayed water projects are also prompting scrutiny of the city’s long-term water security plans.\nEl Niño-driven dryness is inflicting measurable agricultural losses in the Philippines' Negros Island Region, where rice fields have cracked and P48.3 million in farm losses have been recorded across rice and corn. In the UK, the hot, dry summer has produced noticeably smaller Brussels sprouts for the festive season. Reporting also covered concern that this year's weak monsoon could stress farm loans held by Indian public-sector banks, while an article on Telangana's ₹10,000 crore drought and climate resilience plan repeated an initiative previously reported.",
           "news": [
+            {
+              "news_id": "410eee1ae10d52429dae2a5ea30cc679",
+              "url": "https://www.msn.com/en-in/news/other/telangana-unveils-10000-crore-drought-mitigation-and-climate-resilience-plan/ar-AA2iocHd?ocid=BingNewsVerp",
+              "headline": "Telangana unveils ₹10,000 crore drought mitigation and climate resilience plan",
+              "body": "The Telangana government is set to launch a massive ₹10,000 crore initiative to combat drought and climate change, featuring ...",
+              "published_date": "2026-11-28",
+              "outlet": "Mirror Now on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.CaQKbLyiN6bmqb3Iqi8USw"
+            },
+            {
+              "news_id": "c571ac39ecef551e82f0b163e9c4a5cf",
+              "url": "https://www.manilatimes.net/2026/11/29/regions/drought-leaves-p483m-farm-losses-in-nir/2479427",
+              "headline": "Drought leaves P48.3M farm losses in NIR",
+              "body": "BACOLOD CITY — With their rice fields cracking, thousands of farmers across Negros Island Region are facing severe crop stress, notably rice and corn, as El Niño prolongs a destructive dry spell.",
+              "published_date": "2026-11-01",
+              "outlet": "The Manila Times",
+              "image": "https://www.bing.com/th?id=ONUT.SwOGYNMyw1Hc86fBkLijOg"
+            },
+            {
+              "news_id": "0b89819e6ef95c68a4d5fe935c2ba2b9",
+              "url": "https://www.theguardian.com/business/2026/nov/28/sprouts-smaller-than-usual-heatwaves-drought-festive-vegetable",
+              "headline": "Stunted sprouts: heatwaves and drought take toll on festive vegetable",
+              "body": "The Christmas staple is smaller this year after a hot, dry summer hit the water-loving – but versatile – brassica",
+              "published_date": "2026-11-28",
+              "outlet": "The Guardian",
+              "image": ""
+            },
             {
               "news_id": "78638653f2b252db9465c91ffee2f89c",
               "url": "https://arkadelphian.com/2026/11/27/extended-drought-raising-questions-about-winter-forage-in-arkansas/",
@@ -9976,6 +10092,15 @@
               "published_date": "2026-11-27",
               "outlet": "Arkadelphian",
               "image": "https://www.bing.com/th?id=ONUT.G914JStfHrzu2WKe6LIR_A"
+            },
+            {
+              "news_id": "356b58c501a258c585b22579fc8d0162",
+              "url": "https://www.msn.com/en-in/news/other/threat-looms-over-public-sector-banks-farm-loans-become-a-cause-for-concern/ar-AA2ipS66?ocid=BingNewsVerp",
+              "headline": "Threat looms over public sector banks; farm loans become a cause for concern",
+              "body": "The monsoon this year has brought significantly less rainfall, an issue that could impact not only crops and farmers but also ...",
+              "published_date": "2026-11-28",
+              "outlet": "Newspoint on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.nDPdjFYFnZO1Phfhtwok8Q"
             },
             {
               "news_id": "54c142e1e2355c3ea8cf2096991c012e",
@@ -15311,7 +15436,7 @@
       "incident_id": "20260715-UA-CF",
       "tree_id": "f22292f8c3ff448a920c3b1fe41d3aa0",
       "canonical_name": "Conflict Ukraine 2026-07-15",
-      "summary": "President Trump said he asked Vladimir Putin to “pull back” military aggression throughout Europe and claimed Putin wants a peace agreement, while Ukrainian President Volodymyr Zelenskyy called Trump’s reference to Putin as a “friend” strange and urged Washington to pressure Moscow. The White House said Melania Trump helped reunite nine Ukrainian children with relatives on Thanksgiving. Reports also said damage to the Crimean Bridge has forced Russian tourists to take a 390-mile route through occupied southern Ukraine.",
+      "summary": "President Trump said he asked Vladimir Putin to “pull back” military aggression throughout Europe and claimed Putin wants a peace agreement, while Ukrainian President Volodymyr Zelenskyy called Trump’s reference to Putin as a “friend” strange and urged Washington to pressure Moscow. The White House said Melania Trump helped reunite nine Ukrainian children with relatives on Thanksgiving. Reports also said damage to the Crimean Bridge has forced Russian tourists to take a 390-mile route through occupied southern Ukraine.\nA new poll found that 63% of Ukrainians say they will endure the war as long as necessary, up from 48% in April, and 61% reject handing Russia the rest of the Donbas in exchange for security guarantees. Reporting also alleged that Russia used Nvidia computer modules to pilot autonomous drones that killed civilians in Ukraine.",
       "country": "Ukraine",
       "iso2": "UA",
       "lat": 48.9,
@@ -15349,7 +15474,7 @@
         "gdacs": 0,
         "ercc": 7,
         "healthmap": 0,
-        "news": 2349
+        "news": 2359
       },
       "source_links": [
         {
@@ -24708,6 +24833,10 @@
           "published_date": "2026-11-25T09:16:16+00:00"
         },
         {
+          "headline": "Pape: Major Iran War Escalation Risk Rising",
+          "published_date": "2026-11-25T20:35:33+00:00"
+        },
+        {
           "headline": "Trump Takes His Warning to Putin Beyond Ukraine - AOL",
           "published_date": "2026-11-26"
         },
@@ -24761,6 +24890,10 @@
         },
         {
           "headline": "Alleged Russia-directed sabotage in Europe risks mass-casualty event, think tank warns",
+          "published_date": "2026-11-26"
+        },
+        {
+          "headline": "Russia allegedly used Nvidia hardware in drone that killed civilians in Ukraine. What we know",
           "published_date": "2026-11-26"
         },
         {
@@ -24828,15 +24961,47 @@
           "published_date": "2026-11-27T08:05:49+00:00"
         },
         {
+          "headline": "Zelenskyy urges the US to pressure Putin, calling Trump’s 'my friend' remark str...",
+          "published_date": "2026-11-27T20:38:42+00:00"
+        },
+        {
           "headline": "Trump says he asked Putin to ‘pull back’ military aggression throughout Europe",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "The Iran war has companies stockpiling like the Pentagon, and just-in-time is losing its grip",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Aviation losses to deepen in FY27 over elevated ATF prices, weaker traffic: Report",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Ukraine war polls: who is ready to give up?",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Trump says he urged Putin to pull back military aggression across EuropePublished on: November 28, 2026 9:40 AM",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Pape: Major Iran War Escalation Risk Rising",
           "published_date": "2026-11-28"
         },
         {
           "headline": "Melania Trump Helps Reunite 9 Ukrainian Children With Their Families on Thanksgiving",
           "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Costlier tickets, fewer flyers: Fuel surcharges and West Asia conflict hit air travel in India - CNBC TV18",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+          "published_date": "2026-11-28"
         }
       ],
-      "news_total": 2349,
+      "news_total": 2359,
       "logs": [
         {
           "log_date": "2026-07-24",
@@ -25416,7 +25581,7 @@
         },
         {
           "log_date": "2026-11-28",
-          "summary": "President Trump said he asked Vladimir Putin to “pull back” military aggression throughout Europe and claimed Putin wants a peace agreement, while Ukrainian President Volodymyr Zelenskyy called Trump’s reference to Putin as a “friend” strange and urged Washington to pressure Moscow. The White House said Melania Trump helped reunite nine Ukrainian children with relatives on Thanksgiving. Reports also said damage to the Crimean Bridge has forced Russian tourists to take a 390-mile route through occupied southern Ukraine.",
+          "summary": "President Trump said he asked Vladimir Putin to “pull back” military aggression throughout Europe and claimed Putin wants a peace agreement, while Ukrainian President Volodymyr Zelenskyy called Trump’s reference to Putin as a “friend” strange and urged Washington to pressure Moscow. The White House said Melania Trump helped reunite nine Ukrainian children with relatives on Thanksgiving. Reports also said damage to the Crimean Bridge has forced Russian tourists to take a 390-mile route through occupied southern Ukraine.\nA new poll found that 63% of Ukrainians say they will endure the war as long as necessary, up from 48% in April, and 61% reject handing Russia the rest of the Donbas in exchange for security guarantees. Reporting also alleged that Russia used Nvidia computer modules to pilot autonomous drones that killed civilians in Ukraine.",
           "news": [
             {
               "news_id": "749acc5e1b28530da78e85abacb8e59b",
@@ -25426,6 +25591,33 @@
               "published_date": "2026-11-28",
               "outlet": "Daily Maverick on MSN",
               "image": "https://www.bing.com/th?id=ONUT.xItdLbmv_RwUQFhkP5zh6g"
+            },
+            {
+              "news_id": "8a66930b32845461942a07a2d780bf6b",
+              "url": "https://www.newsmax.com/newsfront/pape-iran-war/2026/11/28/id/1277777/",
+              "headline": "Pape: Major Iran War Escalation Risk Rising",
+              "body": "University of Chicago political scientist Robert Pape is warning that the risk of a major military escalation in the war with ...",
+              "published_date": "2026-11-25T20:35:33+00:00",
+              "outlet": "Newsmax",
+              "image": "https://www.bing.com/th?id=ONUT.hkQg-w8oN1QDdOgefDil2g"
+            },
+            {
+              "news_id": "72ae7a207b685dfb8ef8086dfefd3214",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/iran-war-companies-stockpiling-pentagon-114700611.html",
+              "headline": "The Iran war has companies stockpiling like the Pentagon, and just-in-time is losing its grip",
+              "body": "Swiss packaging maker SIG built €80 million in extra inventory in the first half, and 81% of businesses in a BSI survey are stockpiling or about to. The Pentagon’s plan runs on the same logic.",
+              "published_date": "2026-11-28",
+              "outlet": "Fortune · via Yahoo Finance",
+              "image": "https://media.zenfs.com/en/fortune_175/5a2309c998b70350443f0320fd7d53b1.jpg"
+            },
+            {
+              "news_id": "12dd136832be51eb986dcba4a64d9ad5",
+              "url": "https://www.msn.com/en-in/news/other/aviation-losses-to-deepen-in-fy27-over-elevated-atf-prices-weaker-traffic-report/ar-AA2ip6NJ?ocid=BingNewsVerp",
+              "headline": "Aviation losses to deepen in FY27 over elevated ATF prices, weaker traffic: Report",
+              "body": "New Delhi: Elevated aviation turbine fuel (ATF) prices, disruptions linked to the West Asia conflict and weaker passenger ...",
+              "published_date": "2026-11-28",
+              "outlet": "Newspoint on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.2SXLW5qcZV4o4yVQ25zR8A"
             },
             {
               "news_id": "9df3d08d060c5f578727a3fd6b913e09",
@@ -25446,6 +25638,15 @@
               "image": "https://s.yimg.com/bo/1e5deaf7-7602-5852-86e6-4a4945767e13_1795780025082.jpg"
             },
             {
+              "news_id": "9570d4fdbf725727a61013c509870755",
+              "url": "https://www.yahoo.com/news/world/articles/ukraine-war-polls-ready-170622262.html",
+              "headline": "Ukraine war polls: who is ready to give up?",
+              "body": "IntelliNews summary: Some 63% of Ukrainians say they will endure the war for as long as necessary, up from 48% in April, and 61% reject handing Russia the rest of the Donbas for security guarantees. K...",
+              "published_date": "2026-11-28",
+              "outlet": "IntelliNews · via Yahoo News",
+              "image": "https://media.zenfs.com/en/intellinews_516/d9815ae762965c41bd9ee0d59a546226.png_up.jpg.cf.jpg"
+            },
+            {
               "news_id": "d926c89106915d70b9c5ea2ce47e530a",
               "url": "https://www.msn.com/en-in/news/other/pull-back-all-military-aggression-in-europe-trump-to-putin-amid-russia-ukraine-war/ar-AA2ijOBs?ocid=BingNewsVerp",
               "headline": "Pull back all military aggression in Europe: Trump to Putin amid Russia-Ukraine war",
@@ -25455,6 +25656,15 @@
               "image": "https://www.bing.com/th?id=ORMS.c55137dd35dbd00cafb3b1845b97ab02"
             },
             {
+              "news_id": "4aef99eba0fc5184b7e5a8279f7b1900",
+              "url": "https://www.yahoo.com/news/world/articles/russia-allegedly-used-nvidia-hardware-000700863.html",
+              "headline": "Russia allegedly used Nvidia hardware in drone that killed civilians in Ukraine. What we know",
+              "body": "The New York Times reported in August that Russia was using computer modules from the U.S. technology company Nvidia to pilot autonomous drones.",
+              "published_date": "2026-11-26",
+              "outlet": "Snopes · via Yahoo News",
+              "image": "https://media.zenfs.com/en/snopes_632/3c6a4062d9f7411ad8ea84f4b9a9fbfb.jpg_up.jpg"
+            },
+            {
               "news_id": "afb3c7979b13524bba0df2782fc4c42e",
               "url": "https://www.ibtimes.sg/putins-crimea-bridge-crisis-russian-tourists-face-dangerous-390-mile-journey-through-war-zone-96736",
               "headline": "Putin's Crimea Bridge Crisis: Russian Tourists Face Dangerous 390-Mile Journey Through War Zone",
@@ -25462,6 +25672,24 @@
               "published_date": "2026-11-27",
               "outlet": "International Business Times Singapore",
               "image": "https://www.bing.com/th?id=ONUT.jdzaSzoEEAPtviCXYL9JrA"
+            },
+            {
+              "news_id": "1f147029067c5036b4e6618ea15bd01a",
+              "url": "https://www.msn.com/en-xl/asia/pakistan/trump-says-he-urged-putin-to-pull-back-military-aggression-across-europepublished-on-november-28-2026-940-am/ar-AA2ipj3O?ocid=BingNewsVerp",
+              "headline": "Trump says he urged Putin to pull back military aggression across EuropePublished on: November 28, 2026 9:40 AM",
+              "body": "Pakistan, Nov. 28 -- United States President Donald Trump announced on Thursday that he recently urged Russian President ...",
+              "published_date": "2026-11-28",
+              "outlet": "Daily Times on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.pvFRay49bJESjb9-ztoT1Q"
+            },
+            {
+              "news_id": "a1ac2b2d5d9652af954c4323e70a932b",
+              "url": "https://www.yahoo.com/news/politics/articles/pape-major-iran-war-escalation-172340126.html",
+              "headline": "Pape: Major Iran War Escalation Risk Rising",
+              "body": "Pape: Major Iran War Escalation Risk Rising",
+              "published_date": "2026-11-28",
+              "outlet": "Newsmax · via Yahoo News",
+              "image": "https://media.zenfs.com/en/newsmax_809/ec5789581193a0e8ef0ff6791e4c0af9.jpg_up.jpg"
             },
             {
               "news_id": "84b92c1efc795f27a8509d86ed6ae7dd",
@@ -25500,6 +25728,15 @@
               "image": "https://media.zenfs.com/en/nbc_news_122/72ce8e54cc4c94be19d838d0866076c0.jpg"
             },
             {
+              "news_id": "cc980e0f60fc5af2ade8815c1427f404",
+              "url": "https://www.cnbctv18.com/business/aviation/costlier-tickets-fewer-flyers-fuel-surcharges-and-west-asia-conflict-hit-air-travel-in-india-20043604.htm",
+              "headline": "Costlier tickets, fewer flyers: Fuel surcharges and West Asia conflict hit air travel in India - CNBC TV18",
+              "body": "Indian airlines have introduced fuel surcharges of ₹375 to ₹1,200 on domestic tickets amid a 46.5% surge in jet fuel prices and West Asia airspace closures, leading to a dip in air travel demand, according to a new ICRA report.",
+              "published_date": "2026-11-28",
+              "outlet": "CNBCTV18",
+              "image": "https://www.bing.com/th?id=ONUT.uRF-EmeMSxVBs8ibTfUgiw"
+            },
+            {
               "news_id": "1351d30c380059ed8e28278092928ced",
               "url": "https://whdh.com/news/zelenskyy-urges-the-us-to-pressure-putin-calling-trumps-my-friend-remark-strange/",
               "headline": "Zelenskyy urges the US to pressure Putin, calling Trump’s ‘my friend’ remark strange - Boston News, Weather, Sports | WHDH 7News",
@@ -25507,6 +25744,24 @@
               "published_date": "2026-11-27",
               "outlet": "7 News Boston",
               "image": "https://s.yimg.com/bo/ab405354-7ac1-5af4-b0d9-d03a66209572_1793906330458.jpg"
+            },
+            {
+              "news_id": "83cea7b16c8b5018a6b4f481345ad893",
+              "url": "https://www.msn.com/en-us/news/world/iran-points-to-europe-s-war-role-after-italians-killed-in-kuwait-strike/ar-AA2iqnhk?ocid=BingNewsVerp",
+              "headline": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+              "body": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
+              "published_date": "2026-11-28",
+              "outlet": "Al Jazeera on MSN",
+              "image": "https://www.bing.com/th?id=ORMS.ea82b97bee35390ae89eb4a9ff398d9f"
+            },
+            {
+              "news_id": "829c275f97bb55afabc8e1950a683f77",
+              "url": "https://apnews.com/article/russia-ukraine-war-zelenskyy-trump-putin-d891149b4cbd6521b83096a32bd5e53d",
+              "headline": "Zelenskyy urges the US to pressure Putin, calling Trump’s 'my friend' remark str...",
+              "body": "Ukrainian President Volodymyr Zelenskyy is expressing frustration with the U.S. approach to Russian...",
+              "published_date": "2026-11-27T20:38:42+00:00",
+              "outlet": "Associated Press",
+              "image": "https://s.yimg.com/bo/907d40a1-5452-577b-a954-e04f7ac05fb6_1795870750036.jpg"
             }
           ]
         }
@@ -25517,7 +25772,7 @@
       "incident_id": "20260726-IR-CF",
       "tree_id": "13763def03ab448898154124734fe728",
       "canonical_name": "Iran/US war",
-      "summary": "Iranian state media circulated an AI-generated video depicting simulated drone attacks on Amazon, Microsoft and SpaceX, while U.S. Central Command said its aircraft disabled a Palau-flagged ship that tried to breach the blockade of Iranian ports. Iran’s IRGC chief said Tehran is more prepared than ever and its navy chief warned of coming operations, claiming the U.S. Fifth Fleet is crippled, as President Trump warned of possible large-scale military action after 2027. Reporting also showed imagery of a mystery site near Pickaxe Mountain and estimated over $400 million in damage to the U.S. naval base in Bahrain.",
+      "summary": "Iranian state media circulated an AI-generated video depicting simulated drone attacks on Amazon, Microsoft and SpaceX, while U.S. Central Command said its aircraft disabled a Palau-flagged ship that tried to breach the blockade of Iranian ports. Iran’s IRGC chief said Tehran is more prepared than ever and its navy chief warned of coming operations, claiming the U.S. Fifth Fleet is crippled, as President Trump warned of possible large-scale military action after 2027. Reporting also showed imagery of a mystery site near Pickaxe Mountain and estimated over $400 million in damage to the U.S. naval base in Bahrain.\nCentcom denied a claim by Iran's navy chief that Iranian forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war, pushing back on Tehran's account of the conflict's opening. Iran's ambassador to Pakistan said Tehran and Washington are exchanging messages through Qatar and Pakistan, while Iranian army chief Amir Hatami reiterated that the Strait of Hormuz will not be reopened until Iran's conditions are met and the army reported downing a drone. An analysis also described Iran paying a mounting domestic price — shortages, damaged energy infrastructure, political infighting and economic strain — while escalating tensions in the strait.",
       "country": "Iran",
       "iso2": "IR",
       "lat": 32.4,
@@ -25556,7 +25811,7 @@
         "gdacs": 0,
         "ercc": 1,
         "healthmap": 0,
-        "news": 3805
+        "news": 3809
       },
       "source_links": [
         {
@@ -40785,6 +41040,10 @@
           "published_date": "2026-11-28"
         },
         {
+          "headline": "Iran’s pressure campaign is taking a growing toll at home",
+          "published_date": "2026-11-28"
+        },
+        {
           "headline": "2026, a year of ruins: How war ravaged the world's cultural heritage",
           "published_date": "2026-11-28"
         },
@@ -40813,7 +41072,15 @@
           "published_date": "2026-11-28"
         },
         {
+          "headline": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+          "published_date": "2026-11-28"
+        },
+        {
           "headline": "Trump: Iran war will be over ‘sort of whenever I want it to be’",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Iranian army says drone shot down, vows Hormuz to remain closed",
           "published_date": "2026-11-28"
         },
         {
@@ -40821,11 +41088,15 @@
           "published_date": "2026-11-28"
         },
         {
+          "headline": "Iran exchanging messages with US through Qatar and Pakistan, ambassador says",
+          "published_date": "2026-11-28"
+        },
+        {
           "headline": "US military says it disabled another ship that tried to breach naval blockade on Iranian ports",
           "published_date": "2026-11-28T08:25:52+00:00"
         }
       ],
-      "news_total": 3805,
+      "news_total": 3809,
       "logs": [
         {
           "log_date": "2026-07-27",
@@ -41558,7 +41829,7 @@
         },
         {
           "log_date": "2026-11-28",
-          "summary": "Iranian state media circulated an AI-generated video depicting simulated drone attacks on Amazon, Microsoft and SpaceX, while U.S. Central Command said its aircraft disabled a Palau-flagged ship that tried to breach the blockade of Iranian ports. Iran’s IRGC chief said Tehran is more prepared than ever and its navy chief warned of coming operations, claiming the U.S. Fifth Fleet is crippled, as President Trump warned of possible large-scale military action after 2027. Reporting also showed imagery of a mystery site near Pickaxe Mountain and estimated over $400 million in damage to the U.S. naval base in Bahrain.",
+          "summary": "Iranian state media circulated an AI-generated video depicting simulated drone attacks on Amazon, Microsoft and SpaceX, while U.S. Central Command said its aircraft disabled a Palau-flagged ship that tried to breach the blockade of Iranian ports. Iran’s IRGC chief said Tehran is more prepared than ever and its navy chief warned of coming operations, claiming the U.S. Fifth Fleet is crippled, as President Trump warned of possible large-scale military action after 2027. Reporting also showed imagery of a mystery site near Pickaxe Mountain and estimated over $400 million in damage to the U.S. naval base in Bahrain.\nCentcom denied a claim by Iran's navy chief that Iranian forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war, pushing back on Tehran's account of the conflict's opening. Iran's ambassador to Pakistan said Tehran and Washington are exchanging messages through Qatar and Pakistan, while Iranian army chief Amir Hatami reiterated that the Strait of Hormuz will not be reopened until Iran's conditions are met and the army reported downing a drone. An analysis also described Iran paying a mounting domestic price — shortages, damaged energy infrastructure, political infighting and economic strain — while escalating tensions in the strait.",
           "news": [
             {
               "news_id": "00bef6309a045bddaa86ce141eb65a26",
@@ -41577,6 +41848,15 @@
               "published_date": "2026-11-28",
               "outlet": "CBS News · via Yahoo News",
               "image": "https://media.zenfs.com/en/cbs_news_897/e50df19f2a2bfd645d6e5501f5009d35.jpg"
+            },
+            {
+              "news_id": "93ddefe015d05ed188fcffc63ed0de4b",
+              "url": "https://www.jns.org/analysis/irans-pressure-campaign-is-taking-a-growing-toll-at-home",
+              "headline": "Iran’s pressure campaign is taking a growing toll at home",
+              "body": "Tehran is escalating tensions in the Strait of Hormuz, but shortages, damaged energy infrastructure, political infighting and mounting economic strain suggest that Iran is paying an increasingly heavy price without securing clear strategic gains.",
+              "published_date": "2026-11-28",
+              "outlet": "Jewish News Syndicate",
+              "image": "https://www.bing.com/th?id=ONUT.hWKX2hvSPmVYDpqyFuTaPg"
             },
             {
               "news_id": "2d9d391266895306a8a59121e1e57c74",
@@ -41669,6 +41949,15 @@
               "image": "https://www.bing.com/th?id=ONUT.vOU-CsRibbQ9b9A3dPmNaA"
             },
             {
+              "news_id": "7b8b7e978cf35e3384f8bd9f6c749229",
+              "url": "https://www.msn.com/en-us/money/markets/us-denies-iran-claims-over-uss-abraham-lincoln-strike-and-hormuz-tolls/ar-AA2iquIJ?ocid=BingNewsVerp",
+              "headline": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+              "body": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
+              "published_date": "2026-11-28",
+              "outlet": "CNBC on MSN",
+              "image": ""
+            },
+            {
               "news_id": "66846f1db8fe54839dd9a4a7da48aa4d",
               "url": "https://www.usatoday.com/story/news/world/2026/11/27/after-heavy-strikes-by-iran-us-naval-base-bahrain-faces-uncertain-future/92978739007/",
               "headline": "After heavy strikes by Iran, U.S. naval base in Bahrain faces uncertain future",
@@ -41696,6 +41985,15 @@
               "image": "https://s.yimg.com/bo/ba753531-12e6-5b9b-828a-66b52bbcb631_1795793977061.jpg"
             },
             {
+              "news_id": "ec547cdcaad05665a4eec3a20d9f987e",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran",
+              "headline": "Iranian army says drone shot down, vows Hormuz to remain closed",
+              "body": "Army chief Amir Hatami says the Strait of Hormuz will not be opened until Iran's conditions are met.",
+              "published_date": "2026-11-28",
+              "outlet": "Al Jazeera",
+              "image": "https://www.bing.com/th?id=ONUT.EYx14bGOVTX__Hq1gaQqZw"
+            },
+            {
               "news_id": "3168fbd9619856ab910860cb55a52938",
               "url": "https://www.msn.com/en-us/news/other/images-show-mystery-site-near-pickaxe-mountain-as-trump-makes-iran-threat/ar-AA2inNa0?ocid=BingNewsVerp",
               "headline": "Images show mystery site near Pickaxe Mountain as Trump makes Iran threat",
@@ -41712,6 +42010,15 @@
               "published_date": "2026-11-27",
               "outlet": "Middle East Eye",
               "image": "https://www.bing.com/th?id=ONUT.qSkbEeEXH7kybf3Lv9WG4A"
+            },
+            {
+              "news_id": "bc030026e6935039969526b8e1a632d3",
+              "url": "https://www.iranintl.com/en/202611282380",
+              "headline": "Iran exchanging messages with US through Qatar and Pakistan, ambassador says",
+              "body": "Iran and the United States are exchanging messages through Qatar and Pakistan, Iran’s ambassador to Pakistan Reza ...",
+              "published_date": "2026-11-28",
+              "outlet": "Iran International",
+              "image": "https://www.bing.com/th?id=ONUT.arLNaObq0DMY7FtK4qbdUw"
             },
             {
               "news_id": "79300fa062f35d278e0c50fd6630c10a",
@@ -41764,7 +42071,7 @@
       "disease_name": null,
       "event_date": "2026-07-27",
       "first_reported_date": "2026-07-27",
-      "last_updated_date": "2026-11-23",
+      "last_updated_date": "2026-11-27",
       "days_since_event": 124,
       "source_count": 8,
       "should_report": true,
@@ -41778,7 +42085,7 @@
         "gdacs": 1,
         "ercc": 7,
         "healthmap": 0,
-        "news": 1194
+        "news": 1195
       },
       "source_links": [
         {
@@ -46650,9 +46957,13 @@
         {
           "headline": "Little Ridge Fire burns 350 acres in Highland County",
           "published_date": "2026-11-23"
+        },
+        {
+          "headline": "Ecuador suffers nearly 5,000 forest fires in 2026; the EU invests 2.4 million in ecological restoration - Noticias Ambientales",
+          "published_date": "2026-11-27"
         }
       ],
-      "news_total": 1194,
+      "news_total": 1195,
       "logs": [
         {
           "log_date": "2026-07-27",
@@ -57018,7 +57329,7 @@
         "gdacs": 1,
         "ercc": 2,
         "healthmap": 0,
-        "news": 1279
+        "news": 1281
       },
       "source_links": [
         {
@@ -62193,11 +62504,19 @@
           "published_date": "2026-11-27"
         },
         {
+          "headline": "Three Months After the Floods, Nepal’s Children Struggle to Rebuild Their Lives",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "After the flood, Nepal feared a visitor drought. Turns out the pull of the mountains is stronger than the fear of their fury",
+          "published_date": "2026-11-28"
+        },
+        {
           "headline": "After the flood, Nepal feared a visitor drought. The pull of the mountains is stronger than the fear of their fury | CNN",
           "published_date": "2026-11-28"
         }
       ],
-      "news_total": 1279,
+      "news_total": 1281,
       "logs": [
         {
           "log_date": "2026-08-28",
@@ -72826,7 +73145,7 @@
       "incident_id": "20261023-MY-MS",
       "tree_id": "85a1b2c3d4e5f60718293a4b5c6d7e8f",
       "canonical_name": "Northeast Monsoon — Malaysia",
-      "summary": "A total of 572 flood-prone areas across Pahang are being monitored as part of preparations for the monsoon season, according to Menteri Besar Datuk Seri Wan Rosdy Wan Ismail. The monitoring in Kuantan and elsewhere in the state is described as part of broader monsoon readiness.",
+      "summary": "Malaysian authorities warned the public not to wait for chest-deep floodwaters before evacuating, noting that flash floods can occur suddenly even in areas with little prior flooding during the Northeast Monsoon. Separately, LKIM said the country’s fish supply remains adequate despite the monsoon and high tides, with fishermen continuing to go out to sea.",
       "country": "Malaysia",
       "iso2": "MY",
       "lat": 4.2,
@@ -72850,7 +73169,7 @@
       "disease_name": null,
       "event_date": "2026-10-23",
       "first_reported_date": "2026-10-23",
-      "last_updated_date": "2026-11-27",
+      "last_updated_date": "2026-11-28",
       "days_since_event": 36,
       "source_count": 1,
       "should_report": false,
@@ -72864,25 +73183,25 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 8
+        "news": 11
       },
       "source_links": [],
       "key_links": [
         {
           "kind": "news",
-          "label": "274 SPM Candidates In N. Sembilan At Risk Of Disaster Amid Northeast Monsoon",
-          "url": "https://www.bernama.com/en/general/news.php?id=2638225",
-          "source": "BERNAMA",
-          "date": "2026-11-23",
-          "reason": "Related article"
+          "label": "Enough fish supply despite northeast monsoon, high tides — LKIM",
+          "url": "https://www.klsescreener.com/v2/news/view/1837423/enough-fish-supply-despite-northeast-monsoon-high-tides-lkim",
+          "source": "KLSE Screener",
+          "date": "2026-11-28",
+          "reason": "Latest log"
         },
         {
           "kind": "news",
-          "label": "Monsoon Risks: JAKOA Advises NGOs Against Visiting Orang Asli Villages",
-          "url": "https://www.bernama.com/en/general/news.php?id=2638776",
+          "label": "Fish Supply Remains Adequate Despite Northeast Monsoon, High Tides - LKIM",
+          "url": "https://www.bernama.com/en/region/news.php?id=2640776",
           "source": "BERNAMA",
-          "date": "2026-11-24",
-          "reason": "Related article"
+          "date": "2026-11-28",
+          "reason": "Latest log"
         },
         {
           "kind": "news",
@@ -72890,7 +73209,7 @@
           "url": "https://www.thestar.com.my/news/2026/11/27/572-flood-hotspots-under-close-watch-in-pahang-says-mb",
           "source": "The Star",
           "date": "2026-11-27",
-          "reason": "Latest log"
+          "reason": "Related article"
         }
       ],
       "physical": {
@@ -72935,9 +73254,21 @@
         {
           "headline": "572 flood hotspots under close watch in Pahang, says MB",
           "published_date": "2026-11-27"
+        },
+        {
+          "headline": "Don't wait for chest-deep floodwaters to evacuate, APM warns public",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Fish Supply Remains Adequate Despite Northeast Monsoon, High Tides - LKIM",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Enough fish supply despite northeast monsoon, high tides — LKIM",
+          "published_date": "2026-11-28"
         }
       ],
-      "news_total": 8,
+      "news_total": 11,
       "logs": [
         {
           "log_date": "2026-10-23",
@@ -72950,48 +73281,6 @@
               "body": "PETALING JAYA: The 2026/2027 Northeast Monsoon season is expected to start next Tuesday (Oct 27), says the Malaysian Meteorological Department (MetMalaysia).",
               "published_date": "2026-10-23",
               "outlet": "MANUAL",
-              "image": ""
-            }
-          ]
-        },
-        {
-          "log_date": "2026-11-24",
-          "summary": "In Negeri Sembilan, 274 SPM 2026 candidates have been identified as at risk of disaster amid the Northeast Monsoon. Separately, JAKOA has advised NGOs against visiting Orang Asli villages during the monsoon, citing hazards including landslides and water surges.\nThe Kelantan Fire and Rescue Department has stepped up monitoring at Pengkalan Chepa, Kota Bharu, Tumpat and Pasir Puteh ahead of a high tide phenomenon forecast for 26–27 November. Meanwhile, Universiti Sultan Zainal Abidin activated its Flood Operations Room to coordinate flood monitoring and welfare assistance for students and staff affected by heavy rain.",
-          "news": [
-            {
-              "news_id": "99ae5685aa3b58c5a30aa938921ce368",
-              "url": "https://www.bernama.com/en/news.php?id=2638767",
-              "headline": "JBPM Steps Up Monitoring At Four Locations Ahead Of Nov 26-27 High Tide",
-              "body": "The Kelantan Fire and Rescue Department (JBPM) has stepped up monitoring in Pengkalan Chepa, Kota Bharu, Tumpat and Pasir Puteh, following forecasts of a high tide phenomenon on Nov 26 and 27, which ...",
-              "published_date": "2026-11-24T23:03:13+00:00",
-              "outlet": "BERNAMA",
-              "image": ""
-            },
-            {
-              "news_id": "68f6c33f85ac54bb8ea33e616b326a09",
-              "url": "https://www.bernama.com/en/general/news.php?id=2638225",
-              "headline": "274 SPM Candidates In N. Sembilan At Risk Of Disaster Amid Northeast Monsoon",
-              "body": "SPM 2026, candidates, Northeast Monsoon, disaster",
-              "published_date": "2026-11-23",
-              "outlet": "BERNAMA",
-              "image": ""
-            },
-            {
-              "news_id": "3bcd887396825c6d98a515ecfd00b886",
-              "url": "https://www.bernama.com/en/general/news.php?id=2638776",
-              "headline": "Monsoon Risks: JAKOA Advises NGOs Against Visiting Orang Asli Villages",
-              "body": "JAKOA, monsoon, MTL, landslides, water surge, disa",
-              "published_date": "2026-11-24",
-              "outlet": "BERNAMA",
-              "image": "https://www.bing.com/th?id=ONUT.q4o79dEK5dfXi6ScWE4b3w"
-            },
-            {
-              "news_id": "5d68e942d5bb50f2bf77554564b20523",
-              "url": "https://www.bernama.com/en/news.php?id=2638827",
-              "headline": "UniSZA Activates Flood Operations Room To Assist Affected Students, Staff",
-              "body": "Universiti Sultan Zainal Abidin (UniSZA) has activated its Flood Operations Room to coordinate flood monitoring and provide welfare assistance to members of its university community affected by heavy ...",
-              "published_date": "2026-11-24T23:03:13+00:00",
-              "outlet": "BERNAMA",
               "image": ""
             }
           ]
@@ -73034,9 +73323,42 @@
               "image": "https://www.bing.com/th?id=ONUT.XgyiJN4KmNvKyfaAUrYQYg"
             }
           ]
+        },
+        {
+          "log_date": "2026-11-28",
+          "summary": "Malaysian authorities warned the public not to wait for chest-deep floodwaters before evacuating, noting that flash floods can occur suddenly even in areas with little prior flooding during the Northeast Monsoon. Separately, LKIM said the country’s fish supply remains adequate despite the monsoon and high tides, with fishermen continuing to go out to sea.",
+          "news": [
+            {
+              "news_id": "bcfa7afb983e514483c99ebf324ec004",
+              "url": "https://www.thevibes.com/articles/news/130106/dont-wait-for-chest-deep-floodwaters-to-evacuate-apm-warns-public",
+              "headline": "Don't wait for chest-deep floodwaters to evacuate, APM warns public",
+              "body": "Residents are urged to heed evacuation orders immediately as flash floods can strike without warning, even in areas with little history of flooding during the N...",
+              "published_date": "2026-11-28",
+              "outlet": "The Vibes",
+              "image": "https://www.bing.com/th?id=ONUT.V-g1ImcvctPFwyJe1bCNPQ"
+            },
+            {
+              "news_id": "57c25d45e85d5e3783b562db025db81e",
+              "url": "https://www.bernama.com/en/region/news.php?id=2640776",
+              "headline": "Fish Supply Remains Adequate Despite Northeast Monsoon, High Tides - LKIM",
+              "body": "LKIM, fish supply, extreme weather, fishermen, ass",
+              "published_date": "2026-11-28",
+              "outlet": "BERNAMA",
+              "image": ""
+            },
+            {
+              "news_id": "f3d1692fdea05adeba914e8e634b4a74",
+              "url": "https://www.klsescreener.com/v2/news/view/1837423/enough-fish-supply-despite-northeast-monsoon-high-tides-lkim",
+              "headline": "Enough fish supply despite northeast monsoon, high tides — LKIM",
+              "body": "The country's fish supply remains adequate, with fishermen continuing to venture out to sea despite the northeast monsoon and high tides affecting several areas.",
+              "published_date": "2026-11-28",
+              "outlet": "KLSE Screener",
+              "image": "https://www.bing.com/th?id=ONUT.pxr1fQeIAnZwsELGXRIj3A"
+            }
+          ]
         }
       ],
-      "logs_total": 4
+      "logs_total": 5
     },
     {
       "incident_id": "20261025-VU-EQ",
@@ -74966,7 +75288,7 @@
       "incident_id": "20261106-EC-FL",
       "tree_id": "050df730595f49208172897815968707",
       "canonical_name": "Flood Ecuador 2026-11-06",
-      "summary": "Babahoyo declared a 90-day flood emergency on 23 November after 13 rivers overflowed in Los Ríos province, prompting schools to move online as more rain was forecast. Church sources reported that more than 106,000 people across Ecuador have been affected by the ongoing heavy rainfall and flooding, with the local Church delivering aid following the bishops' ad limina visit to Rome. Video reporting from the Galápagos showed residents fleeing inundated areas and being evacuated by boat as they tried to salvage belongings.",
+      "summary": "Heavy rains linked to an exceptionally strong El Niño caused major flooding in cities across Peru and Ecuador. Reports say the Ecuador floods killed 34 people and affected about 47,000, while flooding in Peru’s Piura area affected around 2,000 families. One report gives conflicting figures of 30 deaths and 121,000 people affected in Ecuador.",
       "country": "Ecuador",
       "iso2": "EC",
       "lat": -1.8,
@@ -75004,7 +75326,7 @@
         "gdacs": 0,
         "ercc": 2,
         "healthmap": 0,
-        "news": 16
+        "news": 22
       },
       "source_links": [
         {
@@ -75033,19 +75355,19 @@
         },
         {
           "kind": "news",
-          "label": "Ecuador’s Babahoyo Declares Flood Emergency",
-          "url": "https://www.riotimesonline.com/ecuador-babahoyo-declares-90-day-flood-emergency/",
-          "source": "The Rio Times",
-          "date": "2026-11-24",
+          "label": "El Niño deluges flood cities across Peru and Ecuador",
+          "url": "https://novanews.co.za/ei-nino-deluges-flood-cities-across-peru-and-ecuador/",
+          "source": "novanews",
+          "date": "2026-11-28",
           "reason": "Latest log"
         },
         {
           "kind": "news",
-          "label": "Ecuador Sets Flood Plan for Voting Day",
-          "url": "https://www.riotimesonline.com/ecuador-election-flood-evacuation-protocol-polling-sites/",
-          "source": "The Rio Times",
-          "date": "2026-11-22",
-          "reason": "Related article"
+          "label": "Floods in Ecuador claim 34 lives — Der Spiegel",
+          "url": "https://ua.news/en/dovkolo-svitu/poveni-v-ekvadori-zabrali-34-zhittia-der-spiegel",
+          "source": "UA.NEWS",
+          "date": "2026-11-28",
+          "reason": "Latest log"
         }
       ],
       "physical": {
@@ -75059,6 +75381,10 @@
         "gdacs_population": null
       },
       "news": [
+        {
+          "headline": "El Niño-linked flooding swamps cities in Peru",
+          "published_date": "2026-11-01"
+        },
         {
           "headline": "Extreme weather alerts are in effect for the Pichincha and Galapagos regions of Ecuador through November 21; monitor local media. - SafeAbroad",
           "published_date": "2026-11-18"
@@ -75122,9 +75448,29 @@
         {
           "headline": "El Nino-linked deluges flood cities in Peru, Ecuador",
           "published_date": "2026-11-28"
+        },
+        {
+          "headline": "El Niño deluges flood cities across Peru and Ecuador",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Floods in Ecuador claim 34 lives — Der Spiegel",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "El Nino-linked rains flood cities in Peru and Ecuador - kuwaitTimes",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region - Newsday",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "El Niño-Linked Floods Hit Cities in Peru, Ecuador",
+          "published_date": "2026-11-28"
         }
       ],
-      "news_total": 16,
+      "news_total": 22,
       "logs": [
         {
           "log_date": "2026-11-20",
@@ -75156,48 +75502,6 @@
               "published_date": "2026-11-18",
               "outlet": "safeabroad",
               "image": "https://www.bing.com/th?id=ONUT.m8gYgqRXUkeSjLMNCkegbA"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-11-21",
-          "summary": "A landslide partly dammed a river near Alausí on 18 November; the risk agency says it is draining the blockage, no one was hurt, and a road is restricted. In Milagro, a resident was transported on a makeshift raft through a flooded street on 19 November after heavy rains linked to El Niño. A commodity report also notes that Ecuador has logged 851 floods since late August.",
-          "news": [
-            {
-              "news_id": "7c76694451bd5da4b544311a1730aebe",
-              "url": "https://www.riotimesonline.com/ecuador-alausi-landslide-blocks-river-flood-alert/",
-              "headline": "Landslide Dams River Near Ecuador’s Alausí",
-              "body": "A landslide partly dammed a river near Alausí, Ecuador, on 18 November. The risk agency says it is draining and no one is hurt; a road is restricted.",
-              "published_date": "2026-11-21",
-              "outlet": "The Rio Times",
-              "image": "https://www.bing.com/th?id=ONUT.THnY1xndIfbz7kzlvQ9Q_g"
-            },
-            {
-              "news_id": "d30235908b025f95a4d1b9e6e435d644",
-              "url": "https://www.goshennews.com/news/national_news/ecuador-el-ni-o-floods/image_36a26c6b-bfdf-549e-9c09-884e5ac51004.html",
-              "headline": "Ecuador El Niño Floods",
-              "body": "A resident is transported on a makeshift raft through a flooded street after heavy rains linked to the El Niño weather phenomenon in Milagro, Ecuador, Thursday, Nov. 19, 2026. (AP",
-              "published_date": "2026-11-19",
-              "outlet": "Goshen News",
-              "image": "https://www.bing.com/th?id=ONUT.w1SDYIMTJvNlkzNLtNQEPg"
-            },
-            {
-              "news_id": "29d31187db945b74b29576d1e533c415",
-              "url": "https://finance.yahoo.com/markets/commodities/articles/grocers-sell-bananas-66-cents-080600812.html",
-              "headline": "Grocers sell bananas at 66 cents a pound to lure you in. What could be the strongest El Niño on record is testing that",
-              "body": "Costa Rica wants growers paid nearly 10% more per box next year, and Ecuador has logged 851 floods since late August.",
-              "published_date": "2026-11-20",
-              "outlet": "Fortune · via Yahoo Finance",
-              "image": "https://media.zenfs.com/en/fortune_175/6522562c74f37875630e3d4e77758898.jpg"
-            },
-            {
-              "news_id": "8058d0659e9f5f729d930b950ad42645",
-              "url": "https://www.msn.com/en-us/news/other/grocers-sell-bananas-at-66-cents-a-pound-to-lure-you-in-what-could-be-the-strongest-el-niño-on-record-is-testing-that/ar-AA2hQweS?ocid=BingNewsVerp",
-              "headline": "Grocers sell bananas at 66 cents a pound to lure you in. What could be the strongest El Niño on record is testing that",
-              "body": "Costa Rica wants growers paid nearly 10% more per box next year, and Ecuador has logged 851 floods since late August.",
-              "published_date": "2026-11-21",
-              "outlet": "Fortune on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.kBKtylDBT9m4BV_BiKn5UQ"
             }
           ]
         },
@@ -75275,15 +75579,93 @@
               "image": "https://www.bing.com/th?id=ONUT.gUPTOxFoZZ0543ztDahxPA"
             }
           ]
+        },
+        {
+          "log_date": "2026-11-28",
+          "summary": "Heavy rains linked to an exceptionally strong El Niño caused major flooding in cities across Peru and Ecuador. Reports say the Ecuador floods killed 34 people and affected about 47,000, while flooding in Peru’s Piura area affected around 2,000 families. One report gives conflicting figures of 30 deaths and 121,000 people affected in Ecuador.",
+          "news": [
+            {
+              "news_id": "005dbbb588335a4f8f4bafae43157209",
+              "url": "https://www.msn.com/en-us/news/other/el-nino-linked-deluges-flood-cities-in-peru-ecuador/ar-AA2ioTZW?ocid=BingNewsVerp",
+              "headline": "El Nino-linked deluges flood cities in Peru, Ecuador",
+              "body": "Heavy rains affect 2,000 families in Peru’s Piura and 47,000 people in Ecuador, where 34 deaths have been reported.",
+              "published_date": "2026-11-28",
+              "outlet": "Al Jazeera on MSN",
+              "image": "https://www.bing.com/th?id=ORMS.b8a99efedce5e3c65ed0577520ed4412"
+            },
+            {
+              "news_id": "ae261b8345d453d4a89da8c46564d55e",
+              "url": "https://wow.tribunnews.com/news/416892/banjir-dipicu-el-nino-rendam-ekuador-30-orang-tewas-dan-121-ribu-warga-terdampak",
+              "headline": "Banjir Dipicu El Nino Rendam Ekuador, 30 Orang Tewas dan 121 Ribu Warga Terdampak",
+              "body": "Download aplikasi berita TribunX di Play Store atau App Store untuk dapatkan pengalaman baru. TRIBUN-VIDEO.COM – Banjir ...",
+              "published_date": "2026-11-27T09:02:32+00:00",
+              "outlet": "Tribun Wow",
+              "image": "https://www.bing.com/th?id=ONUT.vRaUmOPYcq6ZAqoalmggUw"
+            },
+            {
+              "news_id": "dbc550f011295a2bb4ea0a1240c73bfa",
+              "url": "https://www.manilatimes.net/2026/11/29/world/americas-emea/el-nio-linked-flooding-swamps-cities-in-peru/2479433",
+              "headline": "El Niño-linked flooding swamps cities in Peru",
+              "body": "PIURA, Peru — Several cities in Peru and Ecuador faced major flooding on Friday after downpours in the region linked to the exceptionally strong El Nino climate phenomenon.",
+              "published_date": "2026-11-01",
+              "outlet": "The Manila Times",
+              "image": "https://www.bing.com/th?id=ONUT.ge4wPbm0csMjTN3A8zHnwA"
+            },
+            {
+              "news_id": "87aaa05baf4e5fbdb3b043630bb6ed9f",
+              "url": "https://novanews.co.za/ei-nino-deluges-flood-cities-across-peru-and-ecuador/",
+              "headline": "El Niño deluges flood cities across Peru and Ecuador",
+              "body": "Peru and Ecuador faced major flooding on Friday after downpours in the region linked to the exceptionally strong El Niño climate phenomenon.",
+              "published_date": "2026-11-28",
+              "outlet": "novanews",
+              "image": "https://www.bing.com/th?id=ONUT.qvHsC9CnL1UiQFzynalybQ"
+            },
+            {
+              "news_id": "04a1f71e9c605becbdd021a5a110f747",
+              "url": "https://ua.news/en/dovkolo-svitu/poveni-v-ekvadori-zabrali-34-zhittia-der-spiegel",
+              "headline": "Floods in Ecuador claim 34 lives — Der Spiegel",
+              "body": "Heavy rains and floods in Ecuador have killed 34 people and affected 47,000. Flooding also hit Peru, where about 2,000 families were affected in Piura.",
+              "published_date": "2026-11-28",
+              "outlet": "UA.NEWS",
+              "image": "https://www.bing.com/th?id=ONUT.knXWlT9gocpeRD6W6jwi7A"
+            },
+            {
+              "news_id": "c1446f12d4cc5a58bcd719324d6d5a32",
+              "url": "https://kuwaittimes.com/article/54503/world/el-nino-linked-rains-flood-cities-in-peru-and-ecuador/",
+              "headline": "El Nino-linked rains flood cities in Peru and Ecuador - kuwaitTimes",
+              "body": "PIURA, Peru: Heavy rain linked to an exceptionally strong El Nino weather pattern flooded several cities in Peru and Ecuador on Friday. Ecuadorean authorities r...",
+              "published_date": "2026-11-28",
+              "outlet": "Kuwait Times",
+              "image": "https://www.bing.com/th?id=ONUT.5WHsCkQ2XFDcnl8Lc_U_6g"
+            },
+            {
+              "news_id": "80400dfa467d5c41beb56aaf54048d73",
+              "url": "https://www.newsday.com/news/nation/el-nino-peru-ecuador-floods-weather-storms-c49852",
+              "headline": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region - Newsday",
+              "body": "Rivers are overflowing across northern Peru and coastal Ecuador.",
+              "published_date": "2026-11-28",
+              "outlet": "Newsday",
+              "image": "https://www.bing.com/th?id=ONUT.1Pd3KtdBp8K3hNJZPXgIYA"
+            },
+            {
+              "news_id": "873960930db554fb9001909b87a8abdc",
+              "url": "https://newscentraltv.com/el-nino-linked-floods-hit-cities-in-peru-ecuador/",
+              "headline": "El Niño-Linked Floods Hit Cities in Peru, Ecuador",
+              "body": "Flooding caused by heavy rains linked to the El Niño climate phenomenon has affected several cities in Peru and Ecuador.",
+              "published_date": "2026-11-28",
+              "outlet": "newscentraltv.com",
+              "image": "https://www.bing.com/th?id=ONUT.6C0DMP00273PVuUplLWSXA"
+            }
+          ]
         }
       ],
-      "logs_total": 4
+      "logs_total": 5
     },
     {
       "incident_id": "20261106-BF-DI",
       "tree_id": "c7c537cf25114dbf8531a4aec164b085",
       "canonical_name": "Yellow fever Burkina Faso 2026-11-06",
-      "summary": "India has released draft regulations that would tighten quarantine protocols for travellers arriving from countries affected by yellow fever, with unvaccinated at-risk arrivals potentially facing a six-day quarantine under the proposed airport rules. The remaining coverage in this batch consists of repeated syndicated articles about the CDC's Level 2 travel alert urging vaccination at least 10 days before departure, which restates previously reported information.",
+      "summary": "Ghana's Association of Public Health Technical Officers urged the public to remain vigilant against yellow fever and cerebrospinal meningitis as the country enters the dry season. Separately, WHO's SAGE issued updated vaccine recommendations covering five diseases, including yellow fever. A local Indian report noted that yellow fever vaccine would be available at a Gurugram hospital (JIMS).",
       "country": "Burkina Faso",
       "iso2": "BF",
       "lat": 12.2,
@@ -75307,7 +75689,7 @@
       "disease_name": "Yellow Fever",
       "event_date": "2026-11-06",
       "first_reported_date": "2026-11-06",
-      "last_updated_date": "2026-11-25",
+      "last_updated_date": "2026-11-28",
       "days_since_event": 22,
       "source_count": 1,
       "should_report": false,
@@ -75320,7 +75702,7 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 14
+        "news": 16
       },
       "source_links": [
         {
@@ -75342,18 +75724,18 @@
         },
         {
           "kind": "news",
-          "label": "Unvaccinated yellow fever-risk travellers may face six-day quarantine; new airport rules propose changes",
-          "url": "https://www.msn.com/en-in/news/other/unvaccinated-yellow-fever-risk-travellers-may-face-six-day-quarantine-new-airport-rules-propose-changes/ar-AA2hGhpR?ocid=BingNewsVerp",
-          "source": "The Times of India on MSN",
-          "date": "2026-11-18",
+          "label": "Public Health Technical Officers urge vigilance against yellow fever, meningitis as dry season sets in",
+          "url": "https://3news.com/news/public-health-technical-officers-urge-vigilance-against",
+          "source": "3News",
+          "date": "2026-11-25",
           "reason": "Latest log"
         },
         {
           "kind": "news",
-          "label": "CDC Travel Health Notices: Key Outbreak Alerts for Clinicians",
-          "url": "https://www.emjreviews.com/microbiology-infectious-diseases/news/cdc-travel-health-notices-key-outbreak-alerts-for-clinicians/",
-          "source": "European Medical Journal",
-          "date": "2026-11-14",
+          "label": "Unvaccinated yellow fever-risk travellers may face six-day quarantine; new airport rules propose changes",
+          "url": "https://www.msn.com/en-in/news/other/unvaccinated-yellow-fever-risk-travellers-may-face-six-day-quarantine-new-airport-rules-propose-changes/ar-AA2hGhpR?ocid=BingNewsVerp",
+          "source": "The Times of India on MSN",
+          "date": "2026-11-18",
           "reason": "Related article"
         }
       ],
@@ -75423,9 +75805,17 @@
         {
           "headline": "Public Health Technical Officers urge vigilance against yellow fever, meningitis as dry season sets in",
           "published_date": "2026-11-25"
+        },
+        {
+          "headline": "Gurugram News: अब जिम्स में ही लगेगा यलो फीवर का टीका",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "WHO Advisory Group Updates Vaccine Recommendations Across 5 Diseases",
+          "published_date": "2026-11-28T20:31:42+00:00"
         }
       ],
-      "news_total": 14,
+      "news_total": 16,
       "logs": [
         {
           "log_date": "2026-11-15",
@@ -75555,9 +75945,42 @@
               "image": "https://s.yimg.com/fz/api/res/1.2/5gJRPuVigfICRGN0EuHVqw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/travel_host_634/c483e94d9c88c6d48a6e8505739716d8.jpg"
             }
           ]
+        },
+        {
+          "log_date": "2026-11-28",
+          "summary": "Ghana's Association of Public Health Technical Officers urged the public to remain vigilant against yellow fever and cerebrospinal meningitis as the country enters the dry season. Separately, WHO's SAGE issued updated vaccine recommendations covering five diseases, including yellow fever. A local Indian report noted that yellow fever vaccine would be available at a Gurugram hospital (JIMS).",
+          "news": [
+            {
+              "news_id": "4f54541e3597588f8837c0d66f59e33b",
+              "url": "https://www.amarujala.com/delhi-ncr/gurgaon/yellow-fever-vaccine-will-now-be-available-at-jims-itself-gurgaon-news-c-23-1-lko1064-113358-2026-11-28",
+              "headline": "Gurugram News: अब जिम्स में ही लगेगा यलो फीवर का टीका",
+              "body": "Yellow fever vaccine will now be available at JIMS itself.",
+              "published_date": "2026-11-28",
+              "outlet": "अमर उजाला",
+              "image": "https://www.bing.com/th?id=ONUT.9jHkM_fPro52x_TxMYCxvA"
+            },
+            {
+              "news_id": "2d4a5bdc62205cd1834cf7a9b587ab5f",
+              "url": "https://www.idse.net/Immunology-Vaccination/Article/11-26/WHO-Advisory-Group-Updates-Vaccine-Recommendations-Across-5-Diseases/82283",
+              "headline": "WHO Advisory Group Updates Vaccine Recommendations Across 5 Diseases",
+              "body": "The WHO’s SAGE has issued updated recommendations on vaccines for HPV, diphtheria, yellow fever, mpox, and polio, while ...",
+              "published_date": "2026-11-28T20:31:42+00:00",
+              "outlet": "Infectious Disease Special Edition (IDSE)",
+              "image": "https://www.bing.com/th?id=ONUT.Tp43Uz23fAB0b1FlsfcNZQ"
+            },
+            {
+              "news_id": "cb340d2eaa5c51be8f239b196ab75e2c",
+              "url": "https://3news.com/news/public-health-technical-officers-urge-vigilance-against",
+              "headline": "Public Health Technical Officers urge vigilance against yellow fever, meningitis as dry season sets in",
+              "body": "The Ghana Association of Public Health Technical Officers (GAPHTO) has urged the public to remain vigilant against yellow fever and cerebrospinal meningitis as Ghana enters the dry season.",
+              "published_date": "2026-11-25",
+              "outlet": "3News",
+              "image": "https://www.bing.com/th?id=ONUT.KXqzphtU0m2kl9NKIpdzsA"
+            }
+          ]
         }
       ],
-      "logs_total": 2
+      "logs_total": 3
     },
     {
       "incident_id": "20261113-PE-EQ",
@@ -77601,6 +78024,290 @@
       "news_total": 1,
       "logs": [],
       "logs_total": 0
+    },
+    {
+      "incident_id": "20261128-RU-EQ",
+      "tree_id": "8f9eea08c69f47559a54d000e39dbb3d",
+      "canonical_name": "Earthquake M6.7 Yelizovo, Russia 2026-11-28",
+      "summary": "Multiple reports say a magnitude 6.7 earthquake struck Russia’s Kamchatka region on the evening of November 28, with the epicenter about 62 km north-northwest of Yelizovo. Reports described an intermediate-to-deep quake at roughly 188 km, with some citing up to 205 km, and no immediate reports of damage or casualties; one report noted low damage risk and a tsunami check, while another said no tsunami warning was issued.",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 53.7048,
+      "lon": 157.9928,
+      "country_group": "C",
+      "region": "Europe",
+      "incident_type": "Earthquake",
+      "incident_category": "Natural",
+      "is_disease": false,
+      "severity": "HIGH",
+      "priority": "MEDIUM",
+      "priority_rank": 2,
+      "pandemic_potential": null,
+      "event_status": null,
+      "extended_monitoring": false,
+      "scope": "country",
+      "region_code": "",
+      "region_name": "",
+      "monitoring_status": "",
+      "tracking_window_days": 0,
+      "disease_name": null,
+      "event_date": "2026-11-28",
+      "first_reported_date": "2026-11-28",
+      "last_updated_date": "2026-11-28",
+      "days_since_event": 0,
+      "source_count": 1,
+      "should_report": true,
+      "search_keys": [
+        "Russia Earthquake latest 2026",
+        "Russia Earthquake 2026"
+      ],
+      "sources": {
+        "who_don": 0,
+        "usgs": 1,
+        "gdacs": 0,
+        "ercc": 0,
+        "healthmap": 0,
+        "news": 14
+      },
+      "source_links": [
+        {
+          "type": "USGS",
+          "label": "M 6.7 - 62 km NNW of Yelizovo, Russia",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
+          "meta": "191 km depth",
+          "date": "2026-11-28"
+        }
+      ],
+      "key_links": [
+        {
+          "kind": "official",
+          "label": "M 6.7 - 62 km NNW of Yelizovo, Russia",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
+          "source": "USGS",
+          "date": "2026-11-28",
+          "reason": "Newest official"
+        },
+        {
+          "kind": "news",
+          "label": "Earthquake Today: Magnitude 6.7 Quake Strikes Near Yelizovo, Russia, at 188 km Depth, Low Damage Risk",
+          "url": "https://aroundprague.cz/en/news/world/earthquake-today-magnitude-6-7-quake-strikes-near-yelizovo-russia-at-188-km",
+          "source": "Around Prague",
+          "date": "2026-11-28T14:46:00+00:00",
+          "reason": "Latest log"
+        },
+        {
+          "kind": "news",
+          "label": "Magnitude 6.7 earthquake strikes Russia's Kamchatka Peninsula, tremors recorded near Yelizovo",
+          "url": "https://www.msn.com/en-in/news/other/magnitude-6-7-earthquake-strikes-russia-s-kamchatka-peninsula-tremors-recorded-near-yelizovo/ar-AA2iqnN7",
+          "source": "Times Now",
+          "date": "2026-11-28",
+          "reason": "Latest log"
+        }
+      ],
+      "physical": {
+        "max_magnitude": 6.7,
+        "max_depth_km": 191.0,
+        "place": "62 km NNW of Yelizovo, Russia",
+        "felt": null,
+        "sig": 691,
+        "tsunami": true,
+        "gdacs_alertlevel": null,
+        "gdacs_population": null
+      },
+      "news": [
+        {
+          "headline": "Magnitude 6.7 earthquake strikes Russia's Kamchatka Peninsula, tremors recorded near Yelizovo",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Magnitude 6.7 earthquake strikes Russia's Kamchatka region; no immediate reports of damage- Moneycontrol.com",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Magnitude 6.7 Earthquake Strikes Russia's Kamchatka Peninsula, Tremors Recorded Near Yelizovo",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Magnitude 6.7 earthquake strikes Russia's Kamchatka region",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Strong magnitude 6.7 earthquake strikes far-east Russia along active Pacific Ring of Fire",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Russia earthquake: 6.7 magnitude temblor hits Russia's Kamchatka Peninsula, no tsunami warning; what we know so far - News24 World",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Magnitude 6.7 earthquake strikes Russia’s Far East west of Alaska",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Strong Earthquake Hits Russias Kamchatka Region",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "अभी-अभी आया 6.7 तीव्रता का भूकंप, घर-ऑफिस से निकल भागे लोग, रिंग ऑफ फायर में मची हलचल",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Magnitude 6.7 earthquake strikes Russia's Kamchatka region",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "रूस के कामचटका में भूकंप के तेज झटके, रिक्टर स्केल पर 6.7 रही तीव्रता",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "Fuerte sismo de magnitud 6.7 sacude la península de Kamchatka, en el extremo oriente de Rusia",
+          "published_date": "2026-11-28"
+        },
+        {
+          "headline": "6.7-magnitude quake jolts Russia",
+          "published_date": "2026-11-28T07:32:00+00:00"
+        },
+        {
+          "headline": "Earthquake Today: Magnitude 6.7 Quake Strikes Near Yelizovo, Russia, at 188 km Depth, Low Damage Risk",
+          "published_date": "2026-11-28T14:46:00+00:00"
+        }
+      ],
+      "news_total": 14,
+      "logs": [
+        {
+          "log_date": "2026-11-28",
+          "summary": "Multiple reports say a magnitude 6.7 earthquake struck Russia’s Kamchatka region on the evening of November 28, with the epicenter about 62 km north-northwest of Yelizovo. Reports described an intermediate-to-deep quake at roughly 188 km, with some citing up to 205 km, and no immediate reports of damage or casualties; one report noted low damage risk and a tsunami check, while another said no tsunami warning was issued.",
+          "news": [
+            {
+              "news_id": "9f4c3872a8cc5a3896e5d695831a19cf",
+              "url": "https://www.msn.com/en-in/news/other/magnitude-6-7-earthquake-strikes-russia-s-kamchatka-peninsula-tremors-recorded-near-yelizovo/ar-AA2iqnN7",
+              "headline": "Magnitude 6.7 earthquake strikes Russia's Kamchatka Peninsula, tremors recorded near Yelizovo",
+              "body": "A magnitude 6.7 earthquake struck Russia's Kamchatka region on Saturday evening, with the epicentre located around 62 km north-northwest of Yelizovo, according to the US Geological Survey.",
+              "published_date": "2026-11-28",
+              "outlet": "Times Now",
+              "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iqEyC.img?w=1280&h=720&m=4&q=100"
+            },
+            {
+              "news_id": "5d958c1e6b605baa8e8552fd789deeb0",
+              "url": "https://www.moneycontrol.com/world/magnitude-6-7-earthquake-strikes-russia-s-kamchatka-region-no-immediate-reports-of-damage-article-14090934.html",
+              "headline": "Magnitude 6.7 earthquake strikes Russia's Kamchatka region; no immediate reports of damage- Moneycontrol.com",
+              "body": "A magnitude 6.7 earthquake struck Russia's Kamchatka region at an intermediate depth on November 28. No immediate reports of damage or casualties emerged.",
+              "published_date": "2026-11-28",
+              "outlet": "Moneycontrol",
+              "image": "https://images.moneycontrol.com/static-mcnews/2026/10/20261022151754_earthquake-1.jpg"
+            },
+            {
+              "news_id": "1d446284933156bf829a34a6765d3a0f",
+              "url": "https://www.msn.com/en-in/news/other/magnitude-67-earthquake-strikes-russias-kamchatka-peninsula-tremors-recorded-near-yelizovo/ar-AA2iqnN7?ocid=BingNewsVerp",
+              "headline": "Magnitude 6.7 Earthquake Strikes Russia's Kamchatka Peninsula, Tremors Recorded Near Yelizovo",
+              "body": "A magnitude 6.7 earthquake struck Russia's Kamchatka region on Saturday evening, with the epicentre located around 62 km ...",
+              "published_date": "2026-11-28",
+              "outlet": "Times Now on MSN",
+              "image": "https://www.bing.com/th?id=ORMS.75fa6d661155ab715703596875bd3973"
+            },
+            {
+              "news_id": "59adc607bee65d6285a685bb0711938d",
+              "url": "https://www.msn.com/en-in/news/other/magnitude-67-earthquake-strikes-russias-kamchatka-region/ar-AA2iqljQ",
+              "headline": "Magnitude 6.7 earthquake strikes Russia's Kamchatka region",
+              "body": "Moscow [Russia], November 28 (ANI): An earthquake measuring 6.7 on the Richter scale jolted Russia's Kamchatka region on Saturday evening at approximately 6.45 pm IST, according to India's National Centre for Seismology (NCS),",
+              "published_date": "2026-11-28",
+              "outlet": "News18",
+              "image": "https://img.republicworld.com/all_images/2026/11/54-magnitude-earthquake-rocks-nepal-tremors-felt-across-parts-of-bihar-1795487551450-1280x720.webp"
+            },
+            {
+              "news_id": "525612d6cab05cbba54b198c8a3e06f4",
+              "url": "https://www.msn.com/en-us/news/other/strong-magnitude-67-earthquake-strikes-far-east-russia-along-active-pacific-ring-of-fire/ar-AA2iqEAm",
+              "headline": "Strong magnitude 6.7 earthquake strikes far-east Russia along active Pacific Ring of Fire",
+              "body": "A magnitude 6.7 earthquake rattled far-eastern Russia, near the Aleutian Islands and Alaska in the Pacific Ring of Fire.",
+              "published_date": "2026-11-28",
+              "outlet": "Fox Weather",
+              "image": "https://s.yimg.com/lo/mysterio/api/b1f657c75ad523fef34266affd9060848cc2da8179fb8aedfe6a461b712fba4a/lightyear_networkapi/resizefill_w1200;quality_80;format_jpg/https://media.zenfs.com/en/fox_weather_articles_483/f9594f248bb2ec8ecc5ae779bd9e7b42.jpg"
+            },
+            {
+              "news_id": "58244f0652a05e549510b7157fd3c78d",
+              "url": "https://www.observerbd.com/news/609562",
+              "headline": "6.7-magnitude quake jolts Russia",
+              "body": "A magnitude 6.7 earthquake jolted Russia's eastern Kamchatka region on Saturday (November 28), with its epicentre located about 62 kilometres",
+              "published_date": "2026-11-28T07:32:00+00:00",
+              "outlet": "The Daily Observer",
+              "image": "https://observerbd.com/2026/11/28/ob_82.1795879975.JPG"
+            },
+            {
+              "news_id": "78316928d06055d7ad48f0d579502fd3",
+              "url": "https://news24online.com/world/russia-earthquake-6-7-magnitude-temblor-hits-russia-kamchatka-earthquake-no-tsunami-warning-what-we-know-so-far/957863/",
+              "headline": "Russia earthquake: 6.7 magnitude temblor hits Russia's Kamchatka Peninsula, no tsunami warning; what we know so far - News24 World",
+              "body": "Russia's Kamchatka Peninsula, which lies on what is called the Pacific Ring of Fire, is one of the most earthquake-prone zones in the world.",
+              "published_date": "2026-11-28",
+              "outlet": "News24",
+              "image": "https://news24online.com/wp-content/uploads/2025/12/BREAKING-NEWS-NEW-IMAGE.jpg"
+            },
+            {
+              "news_id": "ed6ab074d5ff52dfab186d30064a0e64",
+              "url": "https://www.fox35orlando.com/news/magnitude-6-7-earthquake-strikes-russias-far-east-west-alaska",
+              "headline": "Magnitude 6.7 earthquake strikes Russia’s Far East west of Alaska",
+              "body": "A magnitude 6.7 earthquake rattled far-eastern Russia, near the Aleutian Islands and Alaska in the Pacific Ring of Fire.",
+              "published_date": "2026-11-28",
+              "outlet": "FOX 35 Orlando",
+              "image": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/11/1200/630/gettyimages-2233739398-scaled.jpg?ve=1&tl=1"
+            },
+            {
+              "news_id": "a15fa0f3def5596e92af5d464b93f5fe",
+              "url": "https://www.msn.com/en-in/news/other/strong-earthquake-hits-russias-kamchatka-region/ar-AA2iqMHz",
+              "headline": "Strong Earthquake Hits Russias Kamchatka Region",
+              "body": "Kamchatka, November 28: A strong earthquake measuring 6.7 on the Richter scale was felt in Russia's Kamchatka region on Saturday. According to the National Centre for Seismology (NCS) of India, the earthquake occurred around 6:45 PM Indian time,",
+              "published_date": "2026-11-28",
+              "outlet": "Newspoint",
+              "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iqS02.img?w=640&h=480&m=4&q=50"
+            },
+            {
+              "news_id": "d0b6463c37f453f4ad707a89c73f2173",
+              "url": "https://hindi.news18.com/world/europe-earthquake-news-today-6-point-7-magnitude-earthquake-strikes-russia-kamchatka-near-yelizovo-tremors-hit-pacific-ring-of-fire-11019476.html",
+              "headline": "अभी-अभी आया 6.7 तीव्रता का भूकंप, घर-ऑफिस से निकल भागे लोग, रिंग ऑफ फायर में मची हलचल",
+              "body": "28 नवंबर की शाम को रूस के एकदम छोर वाले पूर्वी इलाके में भूकंप आया. ये झटका कामचटका प्रायद्वीप के येलिजोवो के पास महसूस किया गया. भूकंप की तीव्रता 6.7 थी, इससे रिंग ऑफ फायर इलाके में हलचल मच गई. डर के मारे लोग घरों और दफ्तरों से बाहर निकल आए. ये झटका करीब 188 से 205 किलोमीटर की मध्यम गहराई पर आया था.",
+              "published_date": "2026-11-28",
+              "outlet": "News18 हिंदी",
+              "image": "https://images.news18.com/ibnkhabar/uploads/2020/12/breaking-alert.jpeg?im=FitAndFill,width=1200,height=675"
+            },
+            {
+              "news_id": "907fde7262e850f29cbffdd495540ac1",
+              "url": "https://www.msn.com/en-in/news/other/magnitude-67-earthquake-strikes-russias-kamchatka-region/ar-AA2iqljQ?ocid=BingNewsVerp",
+              "headline": "Magnitude 6.7 earthquake strikes Russia's Kamchatka region",
+              "body": "Moscow [Russia], November 28 (ANI): An earthquake measuring 6.7 on the Richter scale jolted Russia’s Kamchatka region on ...",
+              "published_date": "2026-11-28",
+              "outlet": "News18 on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.DBNCBZPS9oZ0wAHW1GBGNw"
+            },
+            {
+              "news_id": "ebb46a429be6573d8f15b61d9e552aa7",
+              "url": "https://www.aajtak.in/world/story/russia-kamchatka-earthquake-magnitude-6-7-november-28-ntc-aktw-dskc-2709175-2026-11-28",
+              "headline": "रूस के कामचटका में भूकंप के तेज झटके, रिक्टर स्केल पर 6.7 रही तीव्रता",
+              "body": "कामचटका क्षेत्र में शनिवार शाम 6.7 तीव्रता का भूकंप आया. इसका केंद्र जमीन से 205 किलोमीटर नीचे था. अमेरिकी भूवैज्ञानिक सर्वेक्षण ने इसकी गहराई 188 किलोमीटर बताई है.",
+              "published_date": "2026-11-28",
+              "outlet": "आज तक",
+              "image": "https://www.bing.com/th?id=ONUT.PV4xx7A4H7Kga1_HXR9xTw"
+            },
+            {
+              "news_id": "a91e7c19bde65f5aaa49f8aed03f2f69",
+              "url": "https://aroundprague.cz/en/news/world/earthquake-today-magnitude-6-7-quake-strikes-near-yelizovo-russia-at-188-km",
+              "headline": "Earthquake Today: Magnitude 6.7 Quake Strikes Near Yelizovo, Russia, at 188 km Depth, Low Damage Risk",
+              "body": "A magnitude 6.7 earthquake struck 62 km NNW of Yelizovo, Russia, at 13:15 UTC on Nov 28. USGS says it was deep, rates the damage risk low and flags a tsunami check.",
+              "published_date": "2026-11-28T14:46:00+00:00",
+              "outlet": "Around Prague",
+              "image": "https://aroundprague.cz/assets/images/resources/65921/cover.jpg"
+            },
+            {
+              "news_id": "486a384f5142585ca0b2d7a20854867b",
+              "url": "https://www.tvazteca.com/aztecanoticias/fuerte-sismo-de-magnitud-67-sacude-la-peninsula-de-kamchatka-en-el-extremo-oriente-de-rusia/",
+              "headline": "Fuerte sismo de magnitud 6.7 sacude la península de Kamchatka, en el extremo oriente de Rusia",
+              "body": "De acuerdo con el Servicio Geológico de Estados Unidos (USGS), el movimiento telúrico ocurrió a las 07:15 horas.",
+              "published_date": "2026-11-28",
+              "outlet": "TV Azteca",
+              "image": ""
+            }
+          ]
+        }
+      ],
+      "logs_total": 1
     }
   ]
 }
