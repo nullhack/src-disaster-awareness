@@ -1,7 +1,7 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-11-30",
-  "generated_at": "2026-12-17T07:26:56Z",
+  "generated_at": "2026-12-17T18:31:38Z",
   "as_of": "2026-11-30",
   "tracking_window_days": 7,
   "min_severity": "LOW",
@@ -14,7 +14,7 @@
     "low": 4,
     "disease_outbreaks": 5,
     "countries_affected": 19,
-    "news_total": 3717,
+    "news_total": 3718,
     "max_magnitude": 7.4,
     "by_severity": {
       "CRITICAL": 4,
@@ -246,18 +246,18 @@
       "first_reported_date": "2024-05-30",
       "last_updated_date": "2026-11-29",
       "days_since_event": 931,
-      "source_count": 1,
-      "should_report": false,
+      "source_count": 2,
+      "should_report": true,
       "search_keys": [
         "Dengue update 2024"
       ],
       "sources": {
-        "who_don": 1,
+        "who_don": 2,
         "usgs": 0,
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 245
+        "news": 246
       },
       "source_links": [
         {
@@ -266,15 +266,22 @@
           "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON518",
           "meta": "",
           "date": "2024-05-30"
+        },
+        {
+          "type": "WHO",
+          "label": "Arboviral Global 2026-12-03",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+          "meta": "",
+          "date": "2026-12-03"
         }
       ],
       "key_links": [
         {
           "kind": "official",
-          "label": "Dengue Global 2024-05-30",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON518",
+          "label": "Arboviral Global 2026-12-03",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
           "source": "WHO",
-          "date": "2024-05-30",
+          "date": "2026-12-03",
           "reason": "Newest official"
         },
         {
@@ -1206,6 +1213,10 @@
           "published_date": "2026-11-12"
         },
         {
+          "headline": "Florida dengue cases rise to more than 600 with most in Hillsborough County",
+          "published_date": "2026-11-15"
+        },
+        {
           "headline": "Dengue claims 8 more lives, toll rises to 491",
           "published_date": "2026-11-15T07:07:21+00:00"
         },
@@ -1286,7 +1297,7 @@
           "published_date": "2026-11-29T20:53:46+00:00"
         }
       ],
-      "news_total": 245,
+      "news_total": 246,
       "logs": [
         {
           "log_date": "2026-07-08",
