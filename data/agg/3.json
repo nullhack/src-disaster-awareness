@@ -2,32 +2,8 @@
   "schema_version": "1.6",
   "window": 3,
   "bucket": "day",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "series": [
-    {
-      "date": "2026-12-16",
-      "sev": {
-        "CRITICAL": {
-          "e": 0,
-          "n": 0
-        },
-        "HIGH": {
-          "e": 0,
-          "n": 0
-        },
-        "MEDIUM": {
-          "e": 0,
-          "n": 0
-        },
-        "LOW": {
-          "e": 0,
-          "n": 0
-        }
-      },
-      "type": {},
-      "disease": {},
-      "region": {}
-    },
     {
       "date": "2026-12-17",
       "sev": {
@@ -66,30 +42,26 @@
       "date": "2026-12-18",
       "sev": {
         "CRITICAL": {
-          "e": 2,
-          "n": 3940
+          "e": 0,
+          "n": 0
         },
         "HIGH": {
           "e": 2,
-          "n": 25
+          "n": 1313
         },
         "MEDIUM": {
-          "e": 1,
-          "n": 2
+          "e": 2,
+          "n": 3
         },
         "LOW": {
-          "e": 3,
-          "n": 42
+          "e": 2,
+          "n": 29
         }
       },
       "type": {
-        "Drought": {
-          "e": 1,
-          "n": 13
-        },
-        "Conflict": {
-          "e": 1,
-          "n": 3901
+        "Disease": {
+          "e": 2,
+          "n": 1313
         },
         "El Niño": {
           "e": 1,
@@ -99,39 +71,130 @@
           "e": 1,
           "n": 17
         },
-        "Disease": {
-          "e": 1,
-          "n": 24
-        },
         "Earthquake": {
-          "e": 3,
-          "n": 42
+          "e": 2,
+          "n": 3
         }
       },
       "disease": {
         "Ebola": {
           "e": 1,
-          "n": 24
+          "n": 1312
         }
       },
       "region": {
-        "Unknown": {
-          "e": 2,
-          "n": 14
-        },
-        "Asia": {
-          "e": 3,
-          "n": 3957
+        "Africa": {
+          "e": 1,
+          "n": 1312
         },
         "South-Eastern Asia": {
           "e": 1,
           "n": 12
         },
-        "Africa": {
+        "Asia": {
           "e": 1,
-          "n": 24
+          "n": 17
         },
         "Europe": {
+          "e": 1,
+          "n": 2
+        },
+        "Global": {
+          "e": 1,
+          "n": 1
+        },
+        "Unknown": {
+          "e": 1,
+          "n": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "sev": {
+        "CRITICAL": {
+          "e": 2,
+          "n": 3960
+        },
+        "HIGH": {
+          "e": 4,
+          "n": 1345
+        },
+        "MEDIUM": {
+          "e": 4,
+          "n": 6
+        },
+        "LOW": {
+          "e": 3,
+          "n": 45
+        }
+      },
+      "type": {
+        "Disease": {
+          "e": 5,
+          "n": 1346
+        },
+        "Drought": {
+          "e": 1,
+          "n": 16
+        },
+        "Conflict": {
+          "e": 1,
+          "n": 3909
+        },
+        "El Niño": {
+          "e": 1,
+          "n": 12
+        },
+        "Monsoon": {
+          "e": 1,
+          "n": 17
+        },
+        "Earthquake": {
+          "e": 4,
+          "n": 56
+        }
+      },
+      "disease": {
+        "Ebola": {
+          "e": 2,
+          "n": 1342
+        },
+        "Mpox": {
+          "e": 1,
+          "n": 2
+        },
+        "Yellow Fever": {
+          "e": 1,
+          "n": 1
+        }
+      },
+      "region": {
+        "Africa": {
+          "e": 3,
+          "n": 1343
+        },
+        "Unknown": {
+          "e": 2,
+          "n": 17
+        },
+        "Asia": {
+          "e": 3,
+          "n": 3977
+        },
+        "South-Eastern Asia": {
+          "e": 1,
+          "n": 12
+        },
+        "Europe": {
+          "e": 2,
+          "n": 4
+        },
+        "Global": {
+          "e": 1,
+          "n": 1
+        },
+        "Americas": {
           "e": 1,
           "n": 2
         }
