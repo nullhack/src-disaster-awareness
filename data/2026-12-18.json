@@ -1,61 +1,38 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-18",
-  "generated_at": "2026-12-19T17:44:25Z",
+  "generated_at": "2026-12-20T06:42:30Z",
   "as_of": "2026-12-18",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 6,
-    "new_today": 5,
+    "reportable_total": 3,
+    "new_today": 2,
     "critical": 0,
     "high": 2,
-    "medium": 2,
-    "low": 2,
+    "medium": 1,
+    "low": 0,
     "disease_outbreaks": 2,
-    "countries_affected": 3,
-    "news_total": 1345,
+    "countries_affected": 1,
+    "news_total": 1315,
     "max_magnitude": 5.7,
     "by_severity": {
       "CRITICAL": 0,
       "HIGH": 2,
-      "MEDIUM": 2,
-      "LOW": 2
+      "MEDIUM": 1,
+      "LOW": 0
     },
     "by_type": {
       "Disease": 2,
-      "El Niño": 1,
-      "Monsoon": 1,
-      "Earthquake": 2
+      "Earthquake": 1
     },
     "by_region": {
       "Africa": 1,
-      "South-Eastern Asia": 1,
-      "Asia": 1,
-      "Europe": 1,
       "Global": 1,
       "Unknown": 1
     }
   },
   "by_country": [
-    {
-      "country": "Malaysia",
-      "count": 1,
-      "max_sev_rank": 1,
-      "iso2": "MY",
-      "region": "Asia",
-      "country_group": "A",
-      "max_severity": "LOW"
-    },
-    {
-      "country": "Russia",
-      "count": 1,
-      "max_sev_rank": 2,
-      "iso2": "RU",
-      "region": "Europe",
-      "country_group": "C",
-      "max_severity": "MEDIUM"
-    },
     {
       "country": "DR Congo",
       "count": 1,
@@ -71,7 +48,7 @@
       "incident_id": "20250905-CD-DI",
       "tree_id": "5c179437a46a56aca2f8b70aeceda07a",
       "canonical_name": "Ebola Kinshasa, DR Congo 2025-09-05",
-      "summary": "An efficacy trial of the first vaccine targeting the Bundibugyo Ebola strain began in Bunia on November 30, while Uganda launched Africa’s first Phase I mRNA Ebola vaccine trial. Kenya is expected to complete its 42-day countdown and be declared Ebola-free on December 23 if no new cases emerge, and a Congolese passenger isolated at Nairobi’s JKIA tested negative for the virus.",
+      "summary": "The Ebola outbreak in the Democratic Republic of Congo has surpassed 13,000 confirmed cases and 6,500 deaths, with no approved vaccine for the rare strain driving it. A health post in the DRC was attacked amid the outbreak, forcing healthcare staff and patients to flee. The IMF also approved $755 million for the DRC to ease financial pressure linked to the outbreak.",
       "country": "DR Congo",
       "iso2": "CD",
       "lat": -4.0,
@@ -96,7 +73,7 @@
       "event_date": "2025-09-05",
       "first_reported_date": "2025-09-05",
       "last_updated_date": "2026-12-18",
-      "days_since_event": 470,
+      "days_since_event": 471,
       "source_count": 23,
       "should_report": true,
       "search_keys": [
@@ -109,7 +86,7 @@
         "gdacs": 0,
         "ercc": 4,
         "healthmap": 0,
-        "news": 1312
+        "news": 1313
       },
       "source_links": [
         {
@@ -285,19 +262,19 @@
         },
         {
           "kind": "news",
-          "label": "Ebola outbreak kills more than 6,000 in DR Congo, largest in country's history",
-          "url": "https://ilkha.com/english/world/ebola-outbreak-kills-more-than-6000-in-dr-congo-largest-in-countrys-history-579063",
-          "source": "İLKHA",
-          "date": "2026-12-01T02:55:09+00:00",
+          "label": "Congo races to contain Ebola as outbreak nears city of 17 million",
+          "url": "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million",
+          "source": "PBS",
+          "date": "2026-12-18",
           "reason": "Latest log"
         },
         {
           "kind": "news",
-          "label": "Ebola deaths in DR Congo top 6,000: Health authorities",
-          "url": "https://medicalxpress.com/news/2026-11-ebola-deaths-dr-congo-health.html",
-          "source": "Medical Xpress",
-          "date": "2026-11-30",
-          "reason": "Latest log"
+          "label": "Ebola outbreak kills more than 6,000 in DR Congo, largest in country's history",
+          "url": "https://ilkha.com/english/world/ebola-outbreak-kills-more-than-6000-in-dr-congo-largest-in-countrys-history-579063",
+          "source": "İLKHA",
+          "date": "2026-12-01T02:55:09+00:00",
+          "reason": "Related article"
         }
       ],
       "physical": {
@@ -5556,11 +5533,15 @@
           "published_date": "2026-12-14T05:37:37+00:00"
         },
         {
+          "headline": "Doctors Without Borders says health post attacked in DRC amid Ebola outbreak",
+          "published_date": "2026-12-15"
+        },
+        {
           "headline": "Congo races to contain Ebola as outbreak nears city of 17 million",
           "published_date": "2026-12-18"
         }
       ],
-      "news_total": 1312,
+      "news_total": 1313,
       "logs": [
         {
           "log_date": "2026-07-10",
@@ -5938,120 +5919,6 @@
           ]
         },
         {
-          "log_date": "2026-11-29",
-          "summary": "Government data reported on November 28–29 showed the Ebola outbreak in the Democratic Republic of Congo has killed more than 6,000 people—6,025 deaths with 12,254 confirmed cases as of November 27—as the disease continues to outpace containment efforts. Contact tracing has slipped to 77.6% against a 95% target, and reporting linked the ongoing spread to armed conflict in Ituri and gaps in healthcare. Separate coverage highlighted that a newborn diagnosed with Ebola survived the disease despite the high death toll among young children.",
-          "news": [
-            {
-              "news_id": "1a76a6b12897597c83a19b4c18c16953",
-              "url": "https://qazinform.com/news/ebola-deaths-in-congo-surpass-6000-government-data-show-3a3ee9",
-              "headline": "Ebola deaths in Congo surpass 6,000, government data show",
-              "body": "The Ebola outbreak in the Democratic Republic of the Congo has killed more than 6,000 people, government data showed, as the deadly disease continues to outpace containment efforts, WAM reported.",
-              "published_date": "2026-11-01",
-              "outlet": "qazinform",
-              "image": "https://www.bing.com/th?id=ONUT.XZvTzSJ-Oh5b0GxV3ywwCQ"
-            },
-            {
-              "news_id": "f9d2fbb9e5d65cf2978f7722d587f27e",
-              "url": "https://www.riotimesonline.com/congo-ebola-deaths-pass-6000-bundibugyo/",
-              "headline": "Congo Ebola Deaths Pass 6,000 as Cases Climb",
-              "body": "Congo’s Ebola deaths passed 6,000 on 28 November, with 12,254 confirmed cases and no approved vaccine for the Bundibugyo virus behind it.",
-              "published_date": "2026-11-29",
-              "outlet": "The Rio Times",
-              "image": "https://www.bing.com/th?id=ONUT.0IPxgn8C3eAvjZOfNariZw"
-            },
-            {
-              "news_id": "ccf7353a28b55a0aa0955805e109a93f",
-              "url": "https://timesofindia.indiatimes.com/india/india-international-breaking-news-today-november-29/liveblog/136255159.cms",
-              "headline": "Breaking News Live November 29: Ebola outbreak kills over 6,000 people in DR Congo, as per govt data - The Times of India",
-              "body": "Stay here for real-time updates on breaking news from India and across the world that you can't miss",
-              "published_date": "2026-11-29",
-              "outlet": "The Times of India",
-              "image": "https://www.bing.com/th?id=ONUT.nXad256hf_CilturxisuAQ"
-            },
-            {
-              "news_id": "08d90f4b3a005b1ea89c586ea242dc0e",
-              "url": "https://www.msn.com/en-us/news/other/ebola-deaths-in-congo-exceed-6000-government-data-show/ar-AA2itgTx?ocid=BingNewsVerp",
-              "headline": "Ebola deaths in Congo exceed 6,000, government data show",
-              "body": "Nov 29 (Reuters) - The Ebola outbreak in Democratic Republic of Congo has killed more than 6,000 people, government data ...",
-              "published_date": "2026-11-29",
-              "outlet": "Reuters on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.3c6f066b5997af2e9b407511d5d35914"
-            },
-            {
-              "news_id": "f167273ea8535442bb65ef68d3ab9a64",
-              "url": "https://ugdiplomat.com/uganda-launches-africas-first-mrna-ebola-vaccine-trial-opens-testing-to-children-as-young-as-one/",
-              "headline": "One moment, please...",
-              "body": "Uganda Launches Africa’s First mRNA Ebola Vaccine Trial, Opens Testing to Children as Young as One Uganda has launched Africa ...",
-              "published_date": "2026-11-29T07:51:16+00:00",
-              "outlet": "ugdiplomat.com",
-              "image": "https://www.bing.com/th?id=ONUT.msguItHRuFAHW0XP4-PJ5g"
-            },
-            {
-              "news_id": "8304913c7902578ab34d8cca25d4f365",
-              "url": "https://www.msn.com/en-us/news/other/ebola-deaths-surpass-6000-in-dr-congo-s-worst-outbreak/ar-AA2itOp9?ocid=BingNewsVerp",
-              "headline": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
-              "body": "Armed conflict and gaps in healthcare hamper containment efforts as researchers race to develop vaccines.",
-              "published_date": "2026-11-29",
-              "outlet": "Al Jazeera on MSN",
-              "image": ""
-            },
-            {
-              "news_id": "91b97c7c8d3852fba14417568ec87fd2",
-              "url": "https://africa.dailynewsegypt.com/congo-ebola-deaths-6000/",
-              "headline": "Congo Ebola deaths hit 6,025 in worst outbreak",
-              "body": "Congo Ebola deaths reached 6,025 with 12,254 confirmed cases by 27 November, the health ministry says, as contact tracing slipped to 77.6% against a 95% target.",
-              "published_date": "2026-11-29",
-              "outlet": "africa.dailynewsegypt",
-              "image": "https://www.bing.com/th?id=ONUT.FdZ1NbsWRJmNGR7oUKE-tg"
-            },
-            {
-              "news_id": "537b01bc38455c31b6ddf40424231003",
-              "url": "https://www.agenceecofin.com/actualites-services/2811-143880-point-sante-l-ia-s-integre-a-la-surveillance-de-la-polio-en-afrique",
-              "headline": "Point Santé : l’IA s’intègre à la surveillance de la polio en Afrique",
-              "body": "Cette semaine en Afrique, l’épidémie d’Ebola due au virus Bundibugyo continue de progresser en RDC, où les combats en Ituri perturbent les opérations",
-              "published_date": "2026-11-28",
-              "outlet": "Agence Ecofin",
-              "image": "https://www.bing.com/th?id=ONUT.mxu3CrvxlxP4c17KBGwsuw"
-            },
-            {
-              "news_id": "a58beaf10c2f55cdb18ba9fef969fe64",
-              "url": "https://medicaldialogues.in/news/industry/pharma/ebola-outbreak-in-dr-congo-moderna-serum-institute-vaccines-advance-in-race-to-curb-spread-184184",
-              "headline": "Ebola Outbreak in DR Congo: Moderna, Serum Institute Vaccines Advance in Race to Curb Spread",
-              "body": "Nairobi: Trials of an experimental Ebola vaccine launched in Uganda on Friday, while a global NGO said it had bought 1.5 million doses of another candidate, as the race heats up to contain the...",
-              "published_date": "2026-11-29",
-              "outlet": "Medical Dialogues",
-              "image": "https://www.bing.com/th?id=ONUT.mT7_94mpQapQwpnpmc0kJg"
-            },
-            {
-              "news_id": "f0e3f5b68bf15ae68e4587954d84f552",
-              "url": "https://www.telesurenglish.net/ebola-in-congo-leaves-more-6000-dead/",
-              "headline": "Ebola Outbreak in DR Congo Leaves More Than 6,000 Dead",
-              "body": "More than 6,000 people have already died from the Ebola outbreak declared on May 15 in the east of the Democratic Republic of ...",
-              "published_date": "2026-11-29T20:51:24+00:00",
-              "outlet": "teleSUR English",
-              "image": "https://www.bing.com/th?id=ONUT.cuDEj2ST-sBSHbyf95gipg"
-            },
-            {
-              "news_id": "36b8babc015657ddb6c3ec66472dd2a0",
-              "url": "https://www.msn.com/en-us/health/diseases-and-conditions/ebola-deaths-in-congo-exceed-6-000-government-data-shows/ar-AA2itbz1?ocid=BingNewsVerp",
-              "headline": "Ebola deaths in Congo exceed 6,000, government data shows",
-              "body": "Nov 29 (Reuters) - Democratic Republic of Congo has recorded more than 6,000 deaths in its current Ebola outbreak, government ...",
-              "published_date": "2026-11-29",
-              "outlet": "Reuters on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.fGg5WuBwx6-tomooFPKiZw"
-            },
-            {
-              "news_id": "ae45dd3bd3f95cbf9712580a5453f2b2",
-              "url": "https://www.aol.co.uk/articles/ebola-killed-mum-newborn-baby-085811000.html",
-              "headline": "Newborn baby miraculously survives Ebola after disease killed his mother - AOL",
-              "body": "An orphaned newborn baby diagnosed with Ebola in the Democratic Republic of Congo has survived the disease, despite the high death toll among young children",
-              "published_date": "2026-11-29",
-              "outlet": "AOL.co.uk",
-              "image": "https://www.bing.com/th?id=ONUT.wyqXsdiC60CIoS0ydbUcSQ"
-            }
-          ]
-        },
-        {
           "log_date": "2026-11-30",
           "summary": "Reporting confirms the DR Congo Ebola outbreak has killed 6,025 of 12,254 confirmed patients across eight provinces, with cases also having reached Uganda, Kenya and Nigeria since May. The WHO issued updated Ebola response recommendations calling for improved security and accelerated research, while an Egyptian rights group urged protection for health workers as responders continue to face attacks and misinformation.",
           "news": [
@@ -6287,573 +6154,42 @@
               "image": "https://www.bing.com/th?id=ONUT.ffQBjnV72yF6eUFONpZ8Bw"
             }
           ]
-        }
-      ],
-      "logs_total": 110
-    },
-    {
-      "incident_id": "20260917-XX-EN",
-      "tree_id": "86a1b2c3d4e5f60718293a4b5c6d7e8f",
-      "canonical_name": "El Niño — South-Eastern Asia",
-      "summary": "China has launched a 300-day campaign mobilising local authorities to prepare for disasters and curb agricultural losses, as a strong El Niño threatens the 2027 harvest. Separately, an atmospheric scientist argues that El Niño explains only part of 2026's extraordinary heat and storms, with human-caused warming an even larger contributor.",
-      "country": "",
-      "iso2": "XX",
-      "lat": null,
-      "lon": null,
-      "country_group": "C",
-      "region": "South-Eastern Asia",
-      "incident_type": "El Niño",
-      "incident_category": "Natural",
-      "is_disease": false,
-      "severity": "LOW",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": null,
-      "event_status": "monitoring",
-      "extended_monitoring": true,
-      "scope": "regional",
-      "region_code": "035",
-      "region_name": "South-Eastern Asia",
-      "monitoring_status": "monitoring",
-      "tracking_window_days": 365,
-      "disease_name": null,
-      "event_date": "2026-09-17",
-      "first_reported_date": "2026-09-17",
-      "last_updated_date": "2026-12-18",
-      "days_since_event": 93,
-      "source_count": 1,
-      "should_report": false,
-      "search_keys": [
-        "South-Eastern Asia El Niño latest 2026",
-        "South-Eastern Asia El Niño 2026"
-      ],
-      "sources": {
-        "who_don": 0,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 12
-      },
-      "source_links": [],
-      "key_links": [
-        {
-          "kind": "news",
-          "label": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer",
-          "url": "https://theconversation.com/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer-299417",
-          "source": "The Conversation",
-          "date": "2026-12-18",
-          "reason": "Latest log"
         },
         {
-          "kind": "news",
-          "label": "When The Heat Won't Let Up: How the Philippines and Thailand are bracing for the Super El Niño",
-          "url": "https://www.msn.com/en-ph/news/other/when-the-heat-won-t-let-up-how-the-philippines-and-thailand-are-bracing-for-the-super-el-niño/ar-AA2ixi3u",
-          "source": "ABS-CBN",
-          "date": "2026-12-01",
-          "reason": "Related article"
-        },
-        {
-          "kind": "news",
-          "label": "US forecaster says strong-to-very-strong El Nino likely through Jan-March",
-          "url": "https://www.yahoo.com/news/weather-news/articles/us-forecaster-says-strong-very-152738725.html",
-          "source": "Reuters · via Yahoo News",
-          "date": "2026-12-10",
-          "reason": "Related article"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Super El Nino could reshape daily life, threaten livelihoods in Southeast Asia with lingering heat",
-          "published_date": "2026-09-17"
-        },
-        {
-          "headline": "Generationally strong El Niño set to cause trillions in damage",
-          "published_date": "2026-11-24"
-        },
-        {
-          "headline": "El Nino risks adding to data centre water stress in South-East Asia: BMI",
-          "published_date": "2026-11-25"
-        },
-        {
-          "headline": "How El Niño could trigger poisonous mushroom surge",
-          "published_date": "2026-11-26"
-        },
-        {
-          "headline": "El Niño offers lead time — not certainty — against dengue in South Asia",
-          "published_date": "2026-11-26"
-        },
-        {
-          "headline": "Singapore’s year-end ‘winter’ unlikely to be affected by El Nino: Experts",
-          "published_date": "2026-11-29"
-        },
-        {
-          "headline": "Indonesia faces ‘double threat’ of wildfire smoke and heatwaves, according to new study",
-          "published_date": "2026-11-30"
-        },
-        {
-          "headline": "When The Heat Won't Let Up: How the Philippines and Thailand are bracing for the Super El Niño",
-          "published_date": "2026-12-01"
-        },
-        {
-          "headline": "Singapore's year-end 'winter' unlikely to be affected by El Nino: Experts",
-          "published_date": "2026-12-01"
-        },
-        {
-          "headline": "US forecaster says strong-to-very-strong El Nino likely through Jan-March",
-          "published_date": "2026-12-10"
-        },
-        {
-          "headline": "China steps up food security push as strong El Nino threatens 2027 harvest",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer",
-          "published_date": "2026-12-18"
-        }
-      ],
-      "news_total": 12,
-      "logs": [
-        {
-          "log_date": "2026-09-17",
-          "summary": "Super El Niño conditions are forecast for late 2026, with a 98% chance of a very strong event. Southeast Asia faces lingering heat, rising living costs, and disruption to livelihoods.",
+          "log_date": "2026-12-20",
+          "summary": "The Ebola outbreak in the Democratic Republic of Congo has surpassed 13,000 confirmed cases and 6,500 deaths, with no approved vaccine for the rare strain driving it. A health post in the DRC was attacked amid the outbreak, forcing healthcare staff and patients to flee. The IMF also approved $755 million for the DRC to ease financial pressure linked to the outbreak.",
           "news": [
             {
-              "news_id": "995e8d6676d75d748d755a0a3ad168cd",
-              "url": "https://www.channelnewsasia.com/cna-insider/insider/super-el-nino-southeast-asia-heat-livelihoods-climate-phenomenon-6388436",
-              "headline": "Super El Nino could reshape daily life, threaten livelihoods in Southeast Asia with lingering heat",
-              "body": "The chance of a “very strong” El Nino from next month to December is forecast to be 98 per cent now. CNA’s Insight looks at how living costs could rise and how ready the region is for the disruptions ahead.",
-              "published_date": "2026-09-17",
-              "outlet": "MANUAL",
+              "news_id": "a5cca71b90e45eb69b1aa3b13ae9aa57",
+              "url": "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million",
+              "headline": "Congo races to contain Ebola as outbreak nears city of 17 million",
+              "body": "The Democratic Republic of the Congo is in the grip of the second-largest Ebola outbreak on record, with more than 13,000 confirmed cases, over 6,500 deaths and no approved vaccine for the rare strain driving it. Geoff Bennett discussed the growing crisis with Anne Rimoin, a professor of epidemiology at the UCLA Fielding School of Public Health who has spent more than two decades working in Congo.",
+              "published_date": "2026-12-18",
+              "outlet": "PBS",
               "image": ""
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-01",
-          "summary": "Coverage describes the unfolding El Niño across Southeast Asia as a phenomenon of unprecedented strength, with some scientists and media calling it a \"monster\" marked by erratic weather. The report focuses on how the Philippines and Thailand are bracing for the event. A separate item repeats that Singapore's year-end \"winter\" is unlikely to be affected by El Niño.",
-          "news": [
-            {
-              "news_id": "b706a781814c58bdbe859651eb8dc6ff",
-              "url": "https://www.msn.com/en-ph/news/other/when-the-heat-won-t-let-up-how-the-philippines-and-thailand-are-bracing-for-the-super-el-niño/ar-AA2ixi3u",
-              "headline": "When The Heat Won't Let Up: How the Philippines and Thailand are bracing for the Super El Niño",
-              "body": "A monster of unprecedented strength. Godzilla. This is how some scientists, agencies, and media outlets have described the El Niño unfolding across Southeast Asia, a phenomenon characterized by erratic weather,",
-              "published_date": "2026-12-01",
-              "outlet": "ABS-CBN",
-              "image": "https://od2-image-api.abs-cbn.com/prod/20261130101116/5a1d4b93524feddfdc9763514b01462a9ed76b07af7afc200661b241d375b963.png?w=1200&h=800"
             },
             {
-              "news_id": "be712e4c4ca056af90a885af42adcc57",
-              "url": "https://www.msn.com/en-sg/news/other/singapore-s-year-end-winter-unlikely-to-be-affected-by-el-nino-experts/ar-AA2is6rl",
-              "headline": "Singapore's year-end 'winter' unlikely to be affected by El Nino: Experts",
-              "body": "SINGAPORE - Singapore may have felt El Nino's wrath during the dry, hazy months of September and October, but the good news is that the Republic's year-end \"winter\" weather is unlikely to be affected by the climate phenomenon.",
-              "published_date": "2026-12-01",
-              "outlet": "The Straits Times",
-              "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2is8QA.img?w=1920&h=1319&m=4&q=84"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-17",
-          "summary": "The US Climate Prediction Center said on Thursday that a strong-to-very-strong El Niño is likely to persist through January–March 2027, before weakening through the northern hemisphere spring. The forecast extends the expected duration of the event beyond late 2026. No new Southeast Asia-specific impacts were reported in this batch.",
-          "news": [
-            {
-              "news_id": "ec882ae7e21e5712b17300f2fd302e2a",
-              "url": "https://www.yahoo.com/news/weather-news/articles/us-forecaster-says-strong-very-152738725.html",
-              "headline": "US forecaster says strong-to-very-strong El Nino likely through Jan-March",
-              "body": "Dec 10 (Reuters) - A strong-to-very strong El Niño is likely through January to March 2027, before weakening through the northern hemisphere spring, the US Climate Prediction Center said on Thursday.",
-              "published_date": "2026-12-10",
-              "outlet": "Reuters · via Yahoo News",
-              "image": "https://media.zenfs.com/en/reuters.com/e2084c250d553f1f027e000f1692978c.jpg_up.jpg"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-19",
-          "summary": "China has launched a 300-day campaign mobilising local authorities to prepare for disasters and curb agricultural losses, as a strong El Niño threatens the 2027 harvest. Separately, an atmospheric scientist argues that El Niño explains only part of 2026's extraordinary heat and storms, with human-caused warming an even larger contributor.",
-          "news": [
-            {
-              "news_id": "92d3f713f0f5521cbcc1c1c0c81441cb",
-              "url": "https://www.msn.com/en-xl/money/economy/china-steps-up-food-security-push-as-strong-el-nino-threatens-2027-harvest/ar-AA2jSpEs?ocid=BingNewsVerp",
-              "headline": "China steps up food security push as strong El Nino threatens 2027 harvest",
-              "body": "A 300-day campaign is mobilising local authorities to prepare for disasters and limit agricultural losses Beijing has made ...",
-              "published_date": "2026-12-18",
-              "outlet": "South China Morning Post on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.3vHK8_BLiH3N8w_yaUs95Q"
+              "news_id": "40b7dda8b81f519b83e05fe7a586bf92",
+              "url": "https://www.yahoo.com/news/world/articles/doctors-without-borders-says-health-164152420.html",
+              "headline": "Doctors Without Borders says health post attacked in DRC amid Ebola outbreak",
+              "body": "Healthcare staff and patients were forced to flee, according to the group.",
+              "published_date": "2026-12-15",
+              "outlet": "ABC News · via Yahoo News",
+              "image": "https://media.zenfs.com/en/us.abcnews.go.com/5e7d12123e8cbc86263e06370b1baead.jpg"
             },
             {
-              "news_id": "9ef232fad18e57a08eabcb26517b907c",
-              "url": "https://theconversation.com/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer-299417",
-              "headline": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer",
-              "body": "We heard a lot about El Niño in 2026, but humans are an even bigger part of the answer, as an atmospheric scientist explains.",
-              "published_date": "2026-12-18",
-              "outlet": "The Conversation",
-              "image": "https://www.bing.com/th?id=ONUT.vZwrv3uC9rrnBuG5OVSz7A"
+              "news_id": "1224eed3d7a954a0825fa6726dc4a7b8",
+              "url": "https://tradersunion.com/ru/news/institutions/show/4781003-imf-755-million-dr-congo-ebola/",
+              "headline": "МВФ разблокировал 755 млн долл. США для Демократической Республики Конго",
+              "body": "МВФ одобрил 755 млн долл. США для Демократической Республики Конго, чтобы ослабить финансовое давление, связанное со вспышкой ...",
+              "published_date": "2026-12-14T05:37:37+00:00",
+              "outlet": "tradersunion",
+              "image": "https://www.bing.com/th?id=ONUT.74S1TRTGk5i5q7E62DpYcg"
             }
           ]
         }
       ],
-      "logs_total": 9
-    },
-    {
-      "incident_id": "20261023-MY-MS",
-      "tree_id": "85a1b2c3d4e5f60718293a4b5c6d7e8f",
-      "canonical_name": "Northeast Monsoon — Malaysia",
-      "summary": "Deputy Prime Minister Ahmad Zahid Hamidi said state governments should not \"wash their hands\" of flood issues and must coordinate with relevant state-level agencies to address the causes of floods. The statement, reported nationally, is a general call for accountability and inter-agency coordination on flood management.\nA continuous rain alert has led authorities to issue flood warnings for Kuantan, Pekan, and Rompin in Pahang. The warning covers 19–21 December, with flooding forecast in those areas.",
-      "country": "Malaysia",
-      "iso2": "MY",
-      "lat": 4.2,
-      "lon": 109.7,
-      "country_group": "A",
-      "region": "Asia",
-      "incident_type": "Monsoon",
-      "incident_category": "Natural",
-      "is_disease": false,
-      "severity": "LOW",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": null,
-      "event_status": "monitoring",
-      "extended_monitoring": true,
-      "scope": "country",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "monitoring",
-      "tracking_window_days": 365,
-      "disease_name": null,
-      "event_date": "2026-10-23",
-      "first_reported_date": "2026-10-23",
-      "last_updated_date": "2026-12-18",
-      "days_since_event": 57,
-      "source_count": 1,
-      "should_report": false,
-      "search_keys": [
-        "Malaysia Monsoon latest 2026",
-        "Malaysia Monsoon 2026"
-      ],
-      "sources": {
-        "who_don": 0,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 17
-      },
-      "source_links": [],
-      "key_links": [
-        {
-          "kind": "news",
-          "label": "Johor identifies 337 flood hotspots ahead of Northeast Monsoon, says state top cop",
-          "url": "https://www.msn.com/en-my/news/national/johor-identifies-337-flood-hotspots-ahead-of-northeast-monsoon-says-state-top-cop/ar-AA2iv7Vq?ocid=BingNewsVerp",
-          "source": "The Star on MSN",
-          "date": "2026-12-01",
-          "reason": "Related article"
-        },
-        {
-          "kind": "news",
-          "label": "MBSA steps up monsoon readiness with mitigation, monitoring",
-          "url": "https://www.msn.com/en-my/news/national/mbsa-steps-up-monsoon-readiness-with-mitigation-monitoring/ar-AA2iuYAC?ocid=BingNewsVerp",
-          "source": "The Star on MSN",
-          "date": "2026-11-30",
-          "reason": "Related article"
-        },
-        {
-          "kind": "news",
-          "label": "Collapsed drain sparks erosion, flood worries in PJ",
-          "url": "https://www.msn.com/en-my/news/national/collapsed-drain-sparks-erosion-flood-worries-in-pj/ar-AA2iuJs8?ocid=BingNewsVerp",
-          "source": "The Star on MSN",
-          "date": "2026-11-30",
-          "reason": "Related article"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Start of Northeast Monsoon expected on Oct 27, MetMalaysia says",
-          "published_date": "2026-10-23"
-        },
-        {
-          "headline": "274 SPM Candidates In N. Sembilan At Risk Of Disaster Amid Northeast Monsoon",
-          "published_date": "2026-11-23"
-        },
-        {
-          "headline": "Monsoon Risks: JAKOA Advises NGOs Against Visiting Orang Asli Villages",
-          "published_date": "2026-11-24"
-        },
-        {
-          "headline": "UniSZA Activates Flood Operations Room To Assist Affected Students, Staff",
-          "published_date": "2026-11-24T23:03:13+00:00"
-        },
-        {
-          "headline": "JBPM Steps Up Monitoring At Four Locations Ahead Of Nov 26-27 High Tide",
-          "published_date": "2026-11-24T23:03:13+00:00"
-        },
-        {
-          "headline": "UMK Proposes Underground Water Retention System To Curb Recurring Floods In Taman Bendahara",
-          "published_date": "2026-11-25"
-        },
-        {
-          "headline": "PBT diminta bersihkan longkang kerap sepanjang monsun, 1,445 lokasi panas banjir dikenal pasti",
-          "published_date": "2026-11-26"
-        },
-        {
-          "headline": "572 flood hotspots under close watch in Pahang, says MB",
-          "published_date": "2026-11-27"
-        },
-        {
-          "headline": "Don't wait for chest-deep floodwaters to evacuate, APM warns public",
-          "published_date": "2026-11-28"
-        },
-        {
-          "headline": "Fish Supply Remains Adequate Despite Northeast Monsoon, High Tides - LKIM",
-          "published_date": "2026-11-28"
-        },
-        {
-          "headline": "Enough fish supply despite northeast monsoon, high tides — LKIM",
-          "published_date": "2026-11-28"
-        },
-        {
-          "headline": "MBSA steps up monsoon readiness with mitigation, monitoring",
-          "published_date": "2026-11-30"
-        },
-        {
-          "headline": "Collapsed drain sparks erosion, flood worries in PJ",
-          "published_date": "2026-11-30"
-        },
-        {
-          "headline": "Selangor residents train as first responders",
-          "published_date": "2026-11-30"
-        },
-        {
-          "headline": "Johor identifies 337 flood hotspots ahead of Northeast Monsoon, says state top cop",
-          "published_date": "2026-12-01"
-        },
-        {
-          "headline": "关丹、北根和云冰预计于12月19日至21日发生洪水",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "State governments told not to wash their hands of flood issues, says Zahid",
-          "published_date": "2026-12-18"
-        }
-      ],
-      "news_total": 17,
-      "logs": [
-        {
-          "log_date": "2026-10-23",
-          "summary": "Malaysia's 2026/2027 Northeast Monsoon season is expected to begin on 27 October 2026, with elevated flood risk through the season.",
-          "news": [
-            {
-              "news_id": "bf841ee6e9475189a3d73a2b5a73775e",
-              "url": "https://www.thestar.com.my/news/nation/2026/10/23/start-of-northeast-monsoon-expected-on-oct-27-metmalaysia-says",
-              "headline": "Start of Northeast Monsoon expected on Oct 27, MetMalaysia says",
-              "body": "PETALING JAYA: The 2026/2027 Northeast Monsoon season is expected to start next Tuesday (Oct 27), says the Malaysian Meteorological Department (MetMalaysia).",
-              "published_date": "2026-10-23",
-              "outlet": "MANUAL",
-              "image": ""
-            }
-          ]
-        },
-        {
-          "log_date": "2026-11-30",
-          "summary": "In Selangor, residents are being trained as first responders to supplement emergency crews during monsoon flooding. Shah Alam’s MBSA is rolling out flood mitigation and tighter monitoring in high-risk areas, while in Petaling Jaya a collapsed monsoon drain and failed retaining walls have raised concerns about soil erosion and flooding.",
-          "news": [
-            {
-              "news_id": "0380c1d376ec58e2af62082ef796e722",
-              "url": "https://www.msn.com/en-my/news/national/mbsa-steps-up-monsoon-readiness-with-mitigation-monitoring/ar-AA2iuYAC?ocid=BingNewsVerp",
-              "headline": "MBSA steps up monsoon readiness with mitigation, monitoring",
-              "body": "Flood mitigation plans and tighter monitoring are rolling out across high-risk areas in Shah Alam, Selangor, as the northeast ...",
-              "published_date": "2026-11-30",
-              "outlet": "The Star on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.f1ae8d44286e08485f3cfb392bd43833"
-            },
-            {
-              "news_id": "cf3da349b6da52e0b6c2218104f74a24",
-              "url": "https://www.msn.com/en-my/news/national/collapsed-drain-sparks-erosion-flood-worries-in-pj/ar-AA2iuJs8?ocid=BingNewsVerp",
-              "headline": "Collapsed drain sparks erosion, flood worries in PJ",
-              "body": "FEAR of soil erosion and flooding is growing in Petaling Jaya, Selangor, after retaining walls on a monsoon drain gave way ...",
-              "published_date": "2026-11-30",
-              "outlet": "The Star on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.8fea4d20e563c114c3b0356bcb4cd6f8"
-            },
-            {
-              "news_id": "f510da141cb75d6c9dc9e5cfd7e805ab",
-              "url": "https://www.msn.com/en-my/news/national/selangor-residents-train-as-first-responders/ar-AA2iusAN?ocid=BingNewsVerp",
-              "headline": "Selangor residents train as first responders",
-              "body": "WHEN strong monsoon winds roll in and flood warnings sound, emergency crews cannot be everywhere at once.",
-              "published_date": "2026-11-30",
-              "outlet": "The Star on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.e95153496c5d624b35a1b1bad3c41ad4"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-01",
-          "summary": "Johor has identified 337 flood hotspots across the state as it prepares for the Northeast Monsoon, according to the state's top police official. The figure adds Johor to the list of states detailing monsoon readiness measures.",
-          "news": [
-            {
-              "news_id": "9a408e63c9df5d6f9ae83d0c9f6cccf5",
-              "url": "https://www.msn.com/en-my/news/national/johor-identifies-337-flood-hotspots-ahead-of-northeast-monsoon-says-state-top-cop/ar-AA2iv7Vq?ocid=BingNewsVerp",
-              "headline": "Johor identifies 337 flood hotspots ahead of Northeast Monsoon, says state top cop",
-              "body": "JOHOR BARU: Some 337 flood hotspots have been identified across Johor as the state braces for the Northeast Monsoon, says ...",
-              "published_date": "2026-12-01",
-              "outlet": "The Star on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.4f66015047e0442579fbd6158c281695"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-18",
-          "summary": "Deputy Prime Minister Ahmad Zahid Hamidi said state governments should not \"wash their hands\" of flood issues and must coordinate with relevant state-level agencies to address the causes of floods. The statement, reported nationally, is a general call for accountability and inter-agency coordination on flood management.\nA continuous rain alert has led authorities to issue flood warnings for Kuantan, Pekan, and Rompin in Pahang. The warning covers 19–21 December, with flooding forecast in those areas.",
-          "news": [
-            {
-              "news_id": "fc90ed3669a55655bc20daa67a04cce9",
-              "url": "https://www.straitstimes.com/zh-hans/asia/se-asia/floods-forecast-in-kuantan-pekan-and-rompin-from-dec-19-to-21",
-              "headline": "关丹、北根和云冰预计于12月19日至21日发生洪水",
-              "body": "持续降雨警报发布后，有关方面对关丹、北根和云冰发出洪水警告，预警时段为12月19日至21日。 Read more at straitstimes.com.",
-              "published_date": "2026-12-18",
-              "outlet": "The Straits Times",
-              "image": "https://www.bing.com/th?id=ONUT.4dOr5UqDftH1dF64cmetTA"
-            },
-            {
-              "news_id": "ff087a50803a5007a7d61553307ff124",
-              "url": "https://www.msn.com/en-my/news/national/state-governments-told-not-to-wash-their-hands-of-flood-issues-says-zahid/ar-AA2jJDQA?ocid=BingNewsVerp",
-              "headline": "State governments told not to wash their hands of flood issues, says Zahid",
-              "body": "He said state governments need to coordinate with relevant state-level agencies to address the causes of floods ...",
-              "published_date": "2026-12-18",
-              "outlet": "Sinar Daily on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.50ad82de6e71419f7c5048d8340ea196"
-            }
-          ]
-        }
-      ],
-      "logs_total": 8
-    },
-    {
-      "incident_id": "20261214-RU-EQ",
-      "tree_id": "0704aa7a4bd3467d9c0c5f682acdb747",
-      "canonical_name": "Earthquake M5.7 Ossora, Russia 2026-12-14",
-      "summary": "",
-      "country": "Russia",
-      "iso2": "RU",
-      "lat": 59.4069,
-      "lon": 163.8266,
-      "country_group": "C",
-      "region": "Europe",
-      "incident_type": "Earthquake",
-      "incident_category": "Natural",
-      "is_disease": false,
-      "severity": "MEDIUM",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": null,
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "country",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": null,
-      "event_date": "2026-12-14",
-      "first_reported_date": "2026-12-14",
-      "last_updated_date": "2026-12-18",
-      "days_since_event": 5,
-      "source_count": 1,
-      "should_report": false,
-      "search_keys": [
-        "Russia Earthquake latest 2026",
-        "Russia Earthquake 2026"
-      ],
-      "sources": {
-        "who_don": 0,
-        "usgs": 1,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 2
-      },
-      "source_links": [
-        {
-          "type": "USGS",
-          "label": "M 5.7 - 46 km ENE of Ossora, Russia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
-          "meta": "10 km depth",
-          "date": "2026-12-14"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "M 5.7 - 46 km ENE of Ossora, Russia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
-          "source": "USGS",
-          "date": "2026-12-14",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "M5.4 earthquake strikes Kamchatka Peninsula, Russia",
-          "url": "https://www.msn.com/en-us/news/other/m54-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jPLaL?ocid=BingNewsVerp",
-          "source": "afarTV on MSN",
-          "date": "2026-12-18",
-          "reason": "News"
-        },
-        {
-          "kind": "news",
-          "label": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
-          "url": "https://www.msn.com/en-us/news/other/magnitude-5-0-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jJafn?ocid=BingNewsVerp",
-          "source": "afarTV on MSN",
-          "date": "2026-12-17",
-          "reason": "News"
-        }
-      ],
-      "physical": {
-        "max_magnitude": 5.7,
-        "max_depth_km": 10.0,
-        "place": "46 km ENE of Ossora, Russia",
-        "felt": null,
-        "sig": 500,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
-          "url": "https://www.msn.com/en-us/news/other/magnitude-5-0-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jJafn?ocid=BingNewsVerp",
-          "outlet": "afarTV on MSN",
-          "published_date": "2026-12-17"
-        },
-        {
-          "headline": "M5.4 earthquake strikes Kamchatka Peninsula, Russia",
-          "url": "https://www.msn.com/en-us/news/other/m54-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jPLaL?ocid=BingNewsVerp",
-          "outlet": "afarTV on MSN",
-          "published_date": "2026-12-18"
-        }
-      ],
-      "news_total": 2,
-      "logs": [],
-      "logs_total": 0
+      "logs_total": 111
     },
     {
       "incident_id": "20261215-XX-DI",
@@ -6884,7 +6220,7 @@
       "event_date": "2026-12-15",
       "first_reported_date": "2026-12-15",
       "last_updated_date": "2026-12-18",
-      "days_since_event": 4,
+      "days_since_event": 5,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -6976,7 +6312,7 @@
       "event_date": "2026-12-16",
       "first_reported_date": "2026-12-16",
       "last_updated_date": "2026-12-17",
-      "days_since_event": 3,
+      "days_since_event": 4,
       "source_count": 1,
       "should_report": true,
       "search_keys": [],
