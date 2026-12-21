@@ -1,29 +1,29 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-21",
-  "generated_at": "2026-12-21T07:27:30Z",
+  "generated_at": "2026-12-21T21:45:21Z",
   "as_of": "2026-12-21",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 16,
-    "new_today": 0,
+    "reportable_total": 17,
+    "new_today": 8,
     "critical": 2,
     "high": 5,
-    "medium": 6,
+    "medium": 7,
     "low": 3,
-    "disease_outbreaks": 5,
-    "countries_affected": 11,
-    "news_total": 5426,
+    "disease_outbreaks": 6,
+    "countries_affected": 12,
+    "news_total": 5497,
     "max_magnitude": 7.1,
     "by_severity": {
       "CRITICAL": 2,
       "HIGH": 5,
-      "MEDIUM": 6,
+      "MEDIUM": 7,
       "LOW": 3
     },
     "by_type": {
-      "Disease": 5,
+      "Disease": 6,
       "Drought": 1,
       "Conflict": 1,
       "El Niño": 1,
@@ -33,7 +33,7 @@
     "by_region": {
       "Africa": 3,
       "Unknown": 2,
-      "Asia": 5,
+      "Asia": 6,
       "South-Eastern Asia": 1,
       "Europe": 2,
       "Global": 1,
@@ -93,6 +93,15 @@
       "iso2": "GT",
       "region": "Americas",
       "country_group": "C",
+      "max_severity": "MEDIUM"
+    },
+    {
+      "country": "China",
+      "count": 1,
+      "max_sev_rank": 2,
+      "iso2": "CN",
+      "region": "Asia",
+      "country_group": "A",
       "max_severity": "MEDIUM"
     },
     {
@@ -170,7 +179,7 @@
       "disease_name": "Ebola",
       "event_date": "2025-09-05",
       "first_reported_date": "2025-09-05",
-      "last_updated_date": "2026-12-18",
+      "last_updated_date": "2026-12-21",
       "days_since_event": 472,
       "source_count": 23,
       "should_report": true,
@@ -184,7 +193,7 @@
         "gdacs": 0,
         "ercc": 4,
         "healthmap": 0,
-        "news": 1313
+        "news": 1314
       },
       "source_links": [
         {
@@ -5637,9 +5646,13 @@
         {
           "headline": "Congo races to contain Ebola as outbreak nears city of 17 million",
           "published_date": "2026-12-18"
+        },
+        {
+          "headline": "WHO chief tells AP violence means Congo’s Ebola outbreak could last at least until vaccine is ready",
+          "published_date": "2026-12-21T21:19:39+00:00"
         }
       ],
-      "news_total": 1313,
+      "news_total": 1314,
       "logs": [
         {
           "log_date": "2026-07-10",
@@ -6317,7 +6330,7 @@
       "disease_name": null,
       "event_date": "2026-01-21",
       "first_reported_date": "2026-01-21",
-      "last_updated_date": "2026-12-20",
+      "last_updated_date": "2026-12-21",
       "days_since_event": 334,
       "source_count": 1,
       "should_report": false,
@@ -6331,7 +6344,7 @@
         "gdacs": 1,
         "ercc": 0,
         "healthmap": 0,
-        "news": 23
+        "news": 32
       },
       "source_links": [
         {
@@ -6407,6 +6420,12 @@
           "headline": "Drought Monitor Update – December 17, 2026",
           "url": "https://www.yahoo.com/news/weather-news/articles/drought-monitor-december-17-2026-153235284.html",
           "outlet": "KCAU Sioux City · via Yahoo News",
+          "published_date": "2026-12-17"
+        },
+        {
+          "headline": "Charlotte Water lifts all drought-related restrictions for first time since April",
+          "url": "https://www.yahoo.com/news/weather-news/articles/charlotte-water-lifts-drought-related-211211130.html",
+          "outlet": "WJZY Charlotte · via Yahoo News",
           "published_date": "2026-12-17"
         },
         {
@@ -6516,9 +6535,57 @@
           "url": "https://www.msn.com/en-in/news/other/abhijeet-dipke-calls-rs-2000-farmer-aid-in-maharashtra-an-insult-mockery/ar-AA2jVRd3?ocid=BingNewsVerp",
           "outlet": "India Today on MSN",
           "published_date": "2026-12-20"
+        },
+        {
+          "headline": "FM Nirmala Sitharaman outlines govt's measures to tackle inflation, Maharashtra drought and sugar supply concerns | Parliament winter session 2026",
+          "url": "https://www.msn.com/en-in/news/other/fm-nirmala-sitharaman-outlines-govt-s-measures-to-tackle-inflation-maharashtra-drought-and-sugar-supply-concerns-parliament-winter-session-2026/ar-AA2k1YvL?ocid=BingNewsVerp",
+          "outlet": "ET Now on MSN",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Top Stories of 2026: Water woes amid record-setting spring and summer heat",
+          "url": "https://nanaimonewsnow.com/2026/12/21/top-stories-of-2026-water-woes-amid-record-setting-spring-and-summer-heat/",
+          "outlet": "NanaimoNewsNOW",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "HSBC India commits ₹14 crore for drought relief, water conservation in Maharashtra - CNBC TV18",
+          "url": "https://www.cnbctv18.com/india/hsbc-india-commits-₹14-crore-for-drought-relief-water-conservation-in-maharashtra-20057828.htm",
+          "outlet": "CNBCTV18",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Mississippi forestry hits $1.68B value despite droughts",
+          "url": "https://www.yahoo.com/news/us/articles/mississippi-forestry-hits-1-68b-165212876.html",
+          "outlet": "WJTV Jackson · via Yahoo News",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Mississippi forestry hits $1.68B value despite droughts",
+          "url": "https://www.msn.com/en-us/money/economy/mississippi-forestry-hits-1-68b-value-despite-droughts/ar-AA2k4cbE?ocid=BingNewsVerp",
+          "outlet": "WJTV on MSN",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "“Uncharted territory”: Super El Niño may bring record rain to Arizona but it won't fix the drought - AZ Luminaria",
+          "url": "https://azluminaria.org/2026/12/21/uncharted-territory-super-el-nino-may-bring-record-rain-to-arizona-but-it-wont-fix-the-drought/",
+          "outlet": "Arizona Luminaria",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "10 Counties Most At Risk Of Drought This El Niño Winter",
+          "url": "https://www.yahoo.com/news/weather-news/articles/10-counties-most-risk-drought-161500822.html",
+          "outlet": "Climate Crisis 247 · via Yahoo News",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Multimillion-dollar water grants come to Edwards Aquifer Authority, SAWS",
+          "url": "https://www.tpr.org/economy-and-labor/2026-12-21/multimillion-dollar-water-grants-come-to-edwards-aquifer-authority-saws",
+          "outlet": "Texas Public Radio",
+          "published_date": "2026-12-21"
         }
       ],
-      "news_total": 23,
+      "news_total": 32,
       "logs": [],
       "logs_total": 0
     },
@@ -6526,7 +6593,7 @@
       "incident_id": "20260726-IR-CF",
       "tree_id": "13763def03ab448898154124734fe728",
       "canonical_name": "Iran/US war",
-      "summary": "Iran's Ministry of Intelligence said it seized nearly 500 smuggled weapons in the past month and alleged the United States is arming dissidents, while a senior lawmaker said the Senate will probe how President Trump led the country into the Iran war. Meanwhile, reporting indicates Iran is widening the range and intensity of its drone and missile attacks beyond the Persian Gulf, stepping up strikes on anchored tankers and threatening to reverse recent increases in crude traffic through the Strait of Hormuz. Domestically, former Trump aide John McEntee drew cheers at Turning Point USA's AmericaFest by calling the Iran war a \"mistake.\"",
+      "summary": "New Israeli Prime Minister Gadi Eisenkot is traveling to Florida for his first meeting with President Trump since Benjamin Netanyahu's defeat, where he is expected to pitch a new \"approach\" to the Iran war. Trump lashed out at Democrats after the roughly $1.1 trillion annual Pentagon funding bill failed over their push for limits on the war, while attacks on commercial shipping widened across the region, hitting tankers in Iraqi waters, off Fujairah, twice in the Strait of Hormuz and at a Yemeni port. Reporting also indicates Iran imported over 65 metric tons of gold worth more than $5.8 billion to weather U.S. sanctions, as Tehran boasted it can break the naval blockade \"whenever we decide.\"",
       "country": "Iran",
       "iso2": "IR",
       "lat": 32.4,
@@ -6550,7 +6617,7 @@
       "disease_name": null,
       "event_date": "2026-07-26",
       "first_reported_date": "2026-07-26",
-      "last_updated_date": "2026-12-20",
+      "last_updated_date": "2026-12-21",
       "days_since_event": 148,
       "source_count": 2,
       "should_report": true,
@@ -6565,7 +6632,7 @@
         "gdacs": 0,
         "ercc": 1,
         "healthmap": 0,
-        "news": 3915
+        "news": 3929
       },
       "source_links": [
         {
@@ -6587,18 +6654,18 @@
         },
         {
           "kind": "news",
-          "label": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-          "url": "https://finance.yahoo.com/energy/articles/opec-deal-instability-conflict-iran-185156374.html",
-          "source": "Al Jazeera · via Yahoo Finance",
-          "date": "2026-12-14",
-          "reason": "Related article"
+          "label": "2026 Was The Year The Iran War Changed The Middle East Without Settling It",
+          "url": "https://www.forbes.com/sites/guneyyildiz/2026/12/21/2026-was-the-year-the-iran-war-changed-the-middle-east-without-settling-it/",
+          "source": "Forbes",
+          "date": "2026-12-21T18:20:47+00:00",
+          "reason": "Latest log"
         },
         {
           "kind": "news",
-          "label": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
-          "url": "https://nypost.com/2026/12/19/world-news/iran-steps-up-attacks-on-anchored-tankers-in-hormuz-strait/",
-          "source": "New York Post",
-          "date": "2026-12-19",
+          "label": "Iran War: Peering Through the Informational Fog as Iran Resolves to Break the...",
+          "url": "https://www.nakedcapitalism.com/2026/12/iran-war-peering-through-the-informational-fog-as-iran-resolves-to-break-the-blockade.html",
+          "source": "Naked Capitalism",
+          "date": "2026-12-21T12:20:49+00:00",
           "reason": "Latest log"
         }
       ],
@@ -22038,6 +22105,10 @@
           "published_date": "2026-12-01"
         },
         {
+          "headline": "Trump fumes at Democrats for giving Iran 'hope certificate' by blocking defence bill",
+          "published_date": "2026-12-01"
+        },
+        {
           "headline": "Gadi Eisenkot's rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
           "published_date": "2026-12-11"
         },
@@ -22072,6 +22143,10 @@
         {
           "headline": "We Have Oil and We Sell It': Iran Pushes Back Against Scott Bessent's...",
           "published_date": "2026-12-15T18:04:07+00:00"
+        },
+        {
+          "headline": "Hundreds Of Billions Later: The Costs And Goals Of The Iran War",
+          "published_date": "2026-12-15T21:20:46+00:00"
         },
         {
           "headline": "Oil shipments defy Iran attacks near Strait of Hormuz - TT",
@@ -22160,6 +22235,10 @@
         {
           "headline": "Iran's economy is under siege, but resisting collapse",
           "published_date": "2026-12-17T17:53:54+00:00"
+        },
+        {
+          "headline": "US-Iran War Live Updates: Tehran dares US, says it can break naval blockade ‘whenever we decide’",
+          "published_date": "2026-12-17T21:20:49+00:00"
         },
         {
           "headline": "Iran hits at least eight oil tankers in a day, sources say",
@@ -22272,9 +22351,53 @@
         {
           "headline": "Senate Will Probe How Trump Took U.S. To War In Iran, Senior Lawmaker Says: Reuters",
           "published_date": "2026-12-20"
+        },
+        {
+          "headline": "Trump’s War on Iran Has Been a Predictable Fiasco",
+          "published_date": "2026-12-20"
+        },
+        {
+          "headline": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Iran just handed the world a giant clue how it survives US sanctions: It imported 65 metric tons of gold worth more than $5.8 billion",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Attacks on commercial ships again spread across Middle Eastern waters",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Israel’s PM Eisenkot to pitch Trump on new ‘approach’ to Iran war in first summit since Netanyahu’s defeat",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "2026 Was The Year The Iran War Changed The Middle East Without Settling It",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Former Air Force Pilot Trainee Alejandro Muniz Explains Why He Left Military as an Iran War Conscientious Objector",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "How Iran’s Military Became a State Within a State",
+          "published_date": "2026-12-21T00:00:00+00:00"
+        },
+        {
+          "headline": "Iran War: Peering Through the Informational Fog as Iran Resolves to Break the...",
+          "published_date": "2026-12-21T12:20:49+00:00"
+        },
+        {
+          "headline": "2026 Was The Year The Iran War Changed The Middle East Without Settling It",
+          "published_date": "2026-12-21T18:20:47+00:00"
         }
       ],
-      "news_total": 3915,
+      "news_total": 3929,
       "logs": [
         {
           "log_date": "2026-07-27",
@@ -22535,219 +22658,6 @@
           ]
         },
         {
-          "log_date": "2026-12-18",
-          "summary": "Amnesty International concluded that the United States \"most likely\" broke the laws of war by moving military personnel off bases and into hotels and civilian buildings across Gulf states, an allegation Iran seized on to accuse Washington of endangering civilians and exposing host countries to legal complicity. Reporting also indicates Tehran is preparing a \"new phase\" in its management of the Strait of Hormuz, while regional oil flows have so far remained resilient despite a broad Iranian campaign against merchant shipping that has increasingly targeted ship-to-ship transfers. Separate war tracking put Iran's economy nearly 11 percent smaller amid the blockade, and the U.S. disputed Iran's account that five tankers were set ablaze by mines in the strait.\nForeign ministers from eight countries met behind closed doors in Berlin on December 18 and called for an end to attacks on commercial vessels disrupting the Strait of Hormuz, Red Sea and Black Sea, with UK Foreign Secretary David Miliband underlining the conflict's cost-of-living impact and warning Washington against renewing hostilities. Meanwhile, oil prices fell about 6% amid Benjamin Netanyahu's ouster and Gadi Eisenkot's rise to power in Israel, as traders bet on the war winding down, and the House voted to rein in the conflict. Additional reporting said Iran's economy shrank 10.8% year-on-year with exports down 38.3%, updated Pentagon data listed 25 US service members killed and 888 injured since February 28, and Qatar's state energy firm began a slow recovery of gas production at its key export hub.",
-          "news": [
-            {
-              "news_id": "421d17217a715db8b27287aa5d456fd9",
-              "url": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
-              "headline": "Iran hits at least eight oil tankers in a day, sources say",
-              "body": "The attacks mark the biggest number of strikes in a single day since the U.S.-Israeli war with Iran began in February.",
-              "published_date": "2026-12-18",
-              "outlet": "The Japan Times",
-              "image": "https://www.bing.com/th?id=ONUT.TLhu3kRNkj3EeKEKq5TV1A"
-            },
-            {
-              "news_id": "67e172f383eb5665b7d011fde14ad37f",
-              "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/18/germany-hosts-european-and-regional-powers-to-discuss-maritime-security",
-              "headline": "Germany hosts European and regional powers to discuss maritime security",
-              "body": "Germany's foreign minister is hosting talks to discuss freedom of navigation and maritime trade protection in the Middle East and Black Sea",
-              "published_date": "2026-12-18",
-              "outlet": "NY1 News",
-              "image": "https://s.yimg.com/bo/3596380c-13ea-5af9-bbef-098e38f88f8a_1797611214217.jpg"
-            },
-            {
-              "news_id": "0cbdbfbc5b82597d952aa1e52cde4bbf",
-              "url": "https://www.reuters.com/world/middle-east/irans-economy-is-under-siege-resisting-collapse-2026-12-18/",
-              "headline": "Iran's economy is under siege, but resisting collapse",
-              "body": "Iran’s economy has survived some of the most punishing sanctions in its history, nearly 10 months of war and a US naval blockade that has all but choked off oil exports. But the real test may come ...",
-              "published_date": "2026-12-17T17:53:54+00:00",
-              "outlet": "Reuters",
-              "image": ""
-            },
-            {
-              "news_id": "ef5d108d263e5daf88ca1f0bc5757d13",
-              "url": "https://www.ttnews.com/articles/oil-shipments-defy-iran-attacks",
-              "headline": "Oil shipments defy Iran attacks near Strait of Hormuz - TT",
-              "body": "Iran launched a broad attack on merchant shipping in the Middle East, though oil flows from the region remain robust despite increased targeting of ship-to-ship transfers.",
-              "published_date": "2026-12-16",
-              "outlet": "Transport Topics",
-              "image": "https://s.yimg.com/bo/859ab0f6-47fb-5d7c-b640-35861d7c52f5_1797447897517.jpg"
-            },
-            {
-              "news_id": "f25e3cb05c5d50b28f37df71bf5570a8",
-              "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-              "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-              "body": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
-              "published_date": "2026-12-13",
-              "outlet": "CNBC",
-              "image": "https://s.yimg.com/bo/e4a3b6cf-47fa-51f7-a7e9-65cca995a4ee_1797124245612.jpg"
-            },
-            {
-              "news_id": "f6b26c7fdc0b5a68ab8fc9bd45a8bc12",
-              "url": "https://www.msn.com/en-us/news/world/iran-attacks-most-tankers-in-single-day-since-start-of-war/ar-AA2jNrit?ocid=BingNewsVerp",
-              "headline": "Iran attacks most tankers in single day since start of war",
-              "body": "Six of the eight tankers struck across the Gulf were carrying crude oil.",
-              "published_date": "2026-12-18",
-              "outlet": "Al Jazeera on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.eb0c76736049fcbd1aee5d9da3ba675d"
-            },
-            {
-              "news_id": "1db256d12ef75ff0b0871b6a57192bf7",
-              "url": "https://ijr.com/discover/article/iran-war-powers-congress-trump-unpopular-1d779773-9064-42f5-ae41-a23f299bae79",
-              "headline": "Trump Mulls More Fighting In Deeply Unpopular Iran War",
-              "body": "President Donald Trump is floating another military offensive against Iran ten months into the war...",
-              "published_date": "2026-12-14",
-              "outlet": "IJR",
-              "image": "https://s.yimg.com/bo/ed89863b-a139-5e5c-901f-7bc4eb4b4b33_1797285192615.jpg"
-            },
-            {
-              "news_id": "131c1469472f5352bb9ff8b77d3f7e87",
-              "url": "https://www.newarab.com/news/qatar-gas-production-begins-slow-recovery-after-iran-war-shock",
-              "headline": "Qatar gas production begins slow recovery after Iran war shock",
-              "body": "Qatar’s state energy company has resumed operations at most of the undamaged gas production units at its key export hub.",
-              "published_date": "2026-12-18",
-              "outlet": "The New Arab",
-              "image": "https://www.bing.com/th?id=ONUT.6Qsehpwlwya4t3fwPf1PPw"
-            },
-            {
-              "news_id": "1d45da21fa1253a89271ffeb8778cf68",
-              "url": "https://www.theamericanconservative.com/iran-war-day-293-iranian-economy-shrinks-by-11-percent-amid-war-blockade/",
-              "headline": "Iran War Day 293: Iranian Economy Shrinks by Nearly 11 Percent",
-              "body": "State of the Union: Iran hit a record eight oil tankers in the Strait of Hormuz Thursday, per reports.",
-              "published_date": "2026-12-17",
-              "outlet": "The American Conservative",
-              "image": "https://s.yimg.com/bo/1749435d-3a59-5977-a0fa-026c4db0eb1a_1796140219127.jpg"
-            },
-            {
-              "news_id": "276213f78bc6502da3aaf37301e94010",
-              "url": "https://www.indiatoday.in/world/story/us-troop-relocation-iran-gulf-civilians-amnesty-report-3063702-2026-12-18",
-              "headline": "US troops in Gulf hotels, homes? Iran cites Amnesty report on civilian risks",
-              "body": "Iran accused the United States of relocating military personnel into civilian buildings across Gulf countries. The allegation has raised questions over civilian safety, legal obligations and regional complicity.",
-              "published_date": "2026-12-18",
-              "outlet": "India Today",
-              "image": "https://www.bing.com/th?id=ONUT.J2i6rCP0JQ7sQA_C03nC4Q"
-            },
-            {
-              "news_id": "a9de4497662454e49be216c0aac33501",
-              "url": "https://www.msn.com/en-us/news/world/what-could-iran-s-new-phase-for-the-strait-of-hormuz-look-like/ar-AA2jMYwa?ocid=BingNewsVerp",
-              "headline": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-              "body": "Iran’s ‘new phase’ hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
-              "published_date": "2026-12-18",
-              "outlet": "Al Jazeera on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.88r7d_yFP8M-eQfy480CoA"
-            },
-            {
-              "news_id": "69e9d1e2f8255968a008809e7f5e5b77",
-              "url": "https://hoodline.com/2026/12/oil-plunges-6-as-netanyahu-ousted-and-house-moves-to-curb-iran-war/",
-              "headline": "Oil Prices Fall 6% After Netanyahu Ouster, House Iran Vote",
-              "body": "Oil just had its worst day in weeks — Netanyahu is out, and Congress just voted to rein in the Iran war.",
-              "published_date": "2026-12-12",
-              "outlet": "Hoodline",
-              "image": "https://s.yimg.com/bo/8652bb62-5c73-55c6-a6b4-349b81bda1f8_1797118427599.jpg"
-            },
-            {
-              "news_id": "fe3c10517c1659668611c306897a0ae9",
-              "url": "https://finance.yahoo.com/energy/articles/opec-deal-instability-conflict-iran-185156374.html",
-              "headline": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-              "body": "OPEC chief tells Al Jazeera organisation dismisses forecast that oil demand will drop in 2027.",
-              "published_date": "2026-12-14",
-              "outlet": "Al Jazeera · via Yahoo Finance",
-              "image": "https://media.zenfs.com/en/al_jazeera_289/0239e324014b3e0f62a93b33a3c881e5.jpg"
-            },
-            {
-              "news_id": "9da9fcdddaf35c5781c6e4d808063b2c",
-              "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-              "headline": "Miliband warns US against renewing hostilities against Iran",
-              "body": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin",
-              "published_date": "2026-12-18",
-              "outlet": "The Guardian",
-              "image": ""
-            },
-            {
-              "news_id": "3454cfd2a31d503dbe71a2a5977b73bd",
-              "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report",
-              "headline": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-              "body": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
-              "published_date": "2026-12-17",
-              "outlet": "Al Jazeera",
-              "image": "https://www.bing.com/th?id=ONUT.S3b00ezPFwr3ZPK5gCV0BQ"
-            },
-            {
-              "news_id": "4761685375a45a35bbc6dc0f8acb5e48",
-              "url": "https://www.morningstar.com/news/marketwatch/20261211193/gadi-eisenkots-rise-to-power-in-israel-sends-oil-prices-tumbling-as-traders-bet-on-end-to-iran-war",
-              "headline": "Gadi Eisenkot's rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
-              "body": "The Iran war has kept oil prices elevated for months, but Friday marked a possible turning point...",
-              "published_date": "2026-12-11",
-              "outlet": "Morningstar",
-              "image": "https://s.yimg.com/bo/a362d7f7-f342-59b9-bd36-c01cdbdbf51a_1783067230542.png.cf.jpg"
-            },
-            {
-              "news_id": "45834bd7eb855d829bf35b7d26bb112f",
-              "url": "https://www.military.com/air-force-pilot-trainee-is-first-approved-iran-war-conscientious-objector-group-says",
-              "headline": "Air Force Pilot Trainee Alejandro Muniz Is First Approved Conscientious Objector to US War With Iran, Advocacy Group Says",
-              "body": "Air Force 2nd Lt. Alejandro Muniz left the service with an honorable discharge after winning approval as a conscientious objector to the Iran War.",
-              "published_date": "2026-12-18",
-              "outlet": "Military.com",
-              "image": "https://www.bing.com/th?id=ONUT.4xXinxjhIhulFYVX3BK5FQ"
-            },
-            {
-              "news_id": "c4cf0c918af45585af6b975bc15ccfb9",
-              "url": "https://www.counterpunch.org/2026/12/18/the-war-that-cannot-finish-washingtons-strategic-bind-in-west-asia/",
-              "headline": "The War That Cannot Finish: Washington’s Strategic Bind in West Asia",
-              "body": "The US-Israeli war with Iran has entered a phoney-war phase. The phrase ‘phoney war’ comes from the Western Front in 1939-40, when Britain and France declared war on Germany, but the front remained quiet until Germany’s May 1940 offensive. The United States and Israel struck Iran on 28 February 2026. Their murderous strikes, which included the killing of 120 schoolchildren at an elementary school in Minab,failed to make headway. On 21 April 2026, the US declared an indefinite ceasefire. The US Congressional Research Service, which works for US legislators, called this period a ‘war of attrition’. An illegal US naval blockade remains in force off the Strait of Hormuz, while the United States continues to strike Iranian ships and Iranian oil facilities.",
-              "published_date": "2026-12-18",
-              "outlet": "CounterPunch",
-              "image": "https://www.bing.com/th?id=ONUT.5zZoVq_sIDvmhUkqlefCug"
-            },
-            {
-              "news_id": "4f7367bb40825d3f953acf09a4e470fd",
-              "url": "https://thedefensepost.com/2026/12/18/iran-eight-oil-tankers/",
-              "headline": "Tanker Attacks Hit One-Day High as Iran Targets Gulf Oil Routes: Report",
-              "body": "Maritime security sources say Iran hit at least eight oil tankers in 24 hours, from Basra to Fujairah and Hormuz, the most in one day since the war began.",
-              "published_date": "2026-12-18",
-              "outlet": "The Defense Post",
-              "image": "https://www.bing.com/th?id=ONUT.UX9VE_YdTObLoemZL2Lvdw"
-            },
-            {
-              "news_id": "4d7872ff999d53269a447a836c204989",
-              "url": "https://www.al-monitor.com/originals/2026/12/eight-nations-call-end-attacks-commercial-shipping-after-talks-berlin",
-              "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
-              "body": "By Alexander RatzBERLIN, Dec 18 (Reuters) - Foreign ministers from eight countries meeting in Berlin on Fridaycalled for an end to attacks on commercial vessels that were disrupting vital shipping lanes, saying they threatened security and livelihoods.German Foreign Minister Johann Wadephul hosted counterparts from France, Britain, Italy, Egypt, Pakistan, Saudi Arabia and Turkey for the closed-door talks that focusedon threats to shipping in the Black Sea, the Strait of Hormuz and the Red Sea.",
-              "published_date": "2026-12-18",
-              "outlet": "Al-Monitor",
-              "image": "https://www.bing.com/th?id=ONUT.ibYbnsARfnmtVKdLseRtgg"
-            },
-            {
-              "news_id": "fe5daa648b56522b99e66f831d043940",
-              "url": "https://www.msn.com/en-us/news/other/iran-just-got-hit-with-a-new-problem-its-economy-shrank-108-percent-exports-fell-383-percent-and-seaborne-oil-shipments-have-stopped/ar-AA2jSdwB?ocid=BingNewsVerp",
-              "headline": "Iran just got hit with a new problem: its economy shrank 10.8 percent, exports fell 38.3 percent and seaborne oil shipments have stopped",
-              "body": "Iran’s economy shrank 10.8 percent year-on-year at constant basic prices between March 21 and September 22, while economic ...",
-              "published_date": "2026-12-18",
-              "outlet": "National Security Journal on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.cYWkwV6rzO7GKbCTFFX6fw"
-            },
-            {
-              "news_id": "dc69a41b21ab56a69b2a79fc04cdadc3",
-              "url": "https://www.msn.com/en-us/news/other/data-shows-25-us-service-members-have-died-since-iran-war-started/ar-AA2jP7hT?ocid=BingNewsVerp",
-              "headline": "Data shows 25 US service members have died since Iran war started",
-              "body": "Updated information from the Pentagon shows 888 service members have been injured since the war began on Feb. 28.",
-              "published_date": "2026-12-18",
-              "outlet": "NewsNation on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.blbaefTmw4W5h6lfu_BQMw"
-            },
-            {
-              "news_id": "6092dccc53205ddabfe96aa843b6331a",
-              "url": "https://www.msn.com/en-us/news/other/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade/ar-AA2jQFqu?ocid=BingNewsVerp",
-              "headline": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-              "body": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
-              "published_date": "2026-12-18",
-              "outlet": "Al Jazeera on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.f27fbe5fcd64bc4145e8ac6068b0ef98"
-            }
-          ]
-        },
-        {
           "log_date": "2026-12-19",
           "summary": "Iranian attacks on shipping near the Strait of Hormuz escalated to at least 12 vessels, testing U.S. efforts to keep the waterway open and stabilize oil markets. Tehran also demanded compensation from five Arab countries over the war and warned it would act against any country supporting the U.S. naval blockade, while Brent crude traded near $90 after the tanker attacks.",
           "news": [
@@ -22884,15 +22794,147 @@
               "image": "https://s.yimg.com/bo/0694e7e6-7a3e-5a0a-b1a2-15746a6f0a0c_1797713355504.jpg"
             }
           ]
+        },
+        {
+          "log_date": "2026-12-21",
+          "summary": "New Israeli Prime Minister Gadi Eisenkot is traveling to Florida for his first meeting with President Trump since Benjamin Netanyahu's defeat, where he is expected to pitch a new \"approach\" to the Iran war. Trump lashed out at Democrats after the roughly $1.1 trillion annual Pentagon funding bill failed over their push for limits on the war, while attacks on commercial shipping widened across the region, hitting tankers in Iraqi waters, off Fujairah, twice in the Strait of Hormuz and at a Yemeni port. Reporting also indicates Iran imported over 65 metric tons of gold worth more than $5.8 billion to weather U.S. sanctions, as Tehran boasted it can break the naval blockade \"whenever we decide.\"",
+          "news": [
+            {
+              "news_id": "d501976a83d558e1b5fbac5175c920d3",
+              "url": "https://www.mercurynews.com/2026/12/21/eisenkot-trump-meeting/",
+              "headline": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
+              "body": "Gadi Eisenkot’s session with the president will be “very short and focused.”",
+              "published_date": "2026-12-21",
+              "outlet": "The Mercury News",
+              "image": "https://www.bing.com/th?id=ONUT.0gJBBSPCkAZT5E_27gWPOA"
+            },
+            {
+              "news_id": "acab5c7efd9b560784f073484220d93b",
+              "url": "https://www.msn.com/en-us/money/economy/iran-just-handed-the-world-a-giant-clue-how-it-survives-us-sanctions-it-imported-65-metric-tons-of-gold-worth-more-than-5-8-billion/ar-AA2k4z0o?ocid=BingNewsVerp",
+              "headline": "Iran just handed the world a giant clue how it survives US sanctions: It imported 65 metric tons of gold worth more than $5.8 billion",
+              "body": "Iran imported more than $5.8 billion in gold between January 2025 and August 2026 to withstand U.S. sanctions, customs ...",
+              "published_date": "2026-12-21",
+              "outlet": "National Security Journal on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.I1lfhan0Hab6Li9SoUDjwA"
+            },
+            {
+              "news_id": "e2179b7376c75cea93ddba4bb85c4076",
+              "url": "https://www.rivieramm.com/news-content-hub/attacks-on-commercial-ships-again-spread-across-middle-eastern-waters-90947",
+              "headline": "Attacks on commercial ships again spread across Middle Eastern waters",
+              "body": "Tankers were struck in Iraqi waters and off Fujairah, two vessels were hit in the Strait of Hormuz and another was attacked at a Yemeni port",
+              "published_date": "2026-12-21",
+              "outlet": "Riviera Maritime Media",
+              "image": "https://www.bing.com/th?id=ONUT.J34VkK0PnbYugJzXqnILiA"
+            },
+            {
+              "news_id": "c34f87d13c735caf8095488d3a1423a2",
+              "url": "https://www.msn.com/en-us/news/other/israel-s-pm-eisenkot-to-pitch-trump-on-new-approach-to-iran-war-in-first-summit-since-netanyahu-s-defeat/ar-AA2k4gqk?ocid=BingNewsVerp",
+              "headline": "Israel’s PM Eisenkot to pitch Trump on new ‘approach’ to Iran war in first summit since Netanyahu’s defeat",
+              "body": "WASHINGTON — Israeli Prime Minister Gadi Eisenkot will discuss plans for a new “approach” to the Iran war as well as for the ...",
+              "published_date": "2026-12-21",
+              "outlet": "New York Post on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.lPQ0yFtGySd8v1orfyy6_g"
+            },
+            {
+              "news_id": "7b95376b730659669f7cf3a438b6bdbd",
+              "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-oil-tanker-struck-strait-of-hormuz-shipping-crisis-india-crude-prices-today-11014262/",
+              "headline": "US-Iran War Live Updates: Tehran dares US, says it can break naval blockade ‘whenever we decide’",
+              "body": "Live updates on the US-Iran war and oil prices. Track Brent crude, WTI, Strait of Hormuz attacks, US blockade, sanctions and ...",
+              "published_date": "2026-12-17T21:20:49+00:00",
+              "outlet": "The Indian Express",
+              "image": "https://www.bing.com/th?id=ONUT.uXPGH8lgqqDD5JRUBE70OA"
+            },
+            {
+              "news_id": "f21dbf0551b1552ca4e96462736d4221",
+              "url": "https://www.yahoo.com/news/world/articles/2026-iran-war-changed-middle-174647219.html",
+              "headline": "2026 Was The Year The Iran War Changed The Middle East Without Settling It",
+              "body": "Iran war 2026 ends with Iran bombed, blockaded and still taxing Hormuz shipping. Why regime change failed, why experts misread it and what to watch in 2027.",
+              "published_date": "2026-12-21",
+              "outlet": "Forbes · via Yahoo News",
+              "image": "https://media.zenfs.com/en/forbes_contributor_845/bafbd15ee4b36d74ac8aaef6a179a19e.jpg_up.jpg"
+            },
+            {
+              "news_id": "1aa89167be89592ba09f2549a7db65b5",
+              "url": "https://www.nakedcapitalism.com/2026/12/iran-war-peering-through-the-informational-fog-as-iran-resolves-to-break-the-blockade.html",
+              "headline": "Iran War: Peering Through the Informational Fog as Iran Resolves to Break the...",
+              "body": "Today's Iran war sighting: Iran has been setting more tankers than ever ablaze, yet Mr. Market is...",
+              "published_date": "2026-12-21T12:20:49+00:00",
+              "outlet": "Naked Capitalism",
+              "image": "https://s.yimg.com/bo/654ac246-dc90-5967-b192-b2831edfeba0_1797855001584.png.cf.jpg"
+            },
+            {
+              "news_id": "f51ccf9af96b59398d7932487b5c8d84",
+              "url": "https://www.military.com/air-force-pilot-trainee-alejandro-muniz-explains-why-he-left-as-iran-war-conscientious-objector",
+              "headline": "Former Air Force Pilot Trainee Alejandro Muniz Explains Why He Left Military as an Iran War Conscientious Objector",
+              "body": "Former Air Force pilot trainee Alejandro Muniz left active duty as an Iran war conscientious objector after a deadly strike on an Iranian school.",
+              "published_date": "2026-12-21",
+              "outlet": "Military.com",
+              "image": "https://s.yimg.com/bo/2f8cbee9-8ded-5eb8-89c5-e455400a0cd1_1797887526863.jpg"
+            },
+            {
+              "news_id": "8d4406da256b5e3bb197cd3db927ae25",
+              "url": "https://www.indiatoday.in/world/story/us-defence-bill-trump-democrats-senate-iran-war-ndaa-3066309-2026-12-22",
+              "headline": "Trump fumes at Democrats for giving Iran 'hope certificate' by blocking defence bill",
+              "body": "Donald Trump criticised Democratic lawmakers for opposing the legislation. The bill, known as the National Defence Authorisation Act (NDAA), sets military policy, authorises spending on weapons and equipment, and provides for pay increases for US service members.",
+              "published_date": "2026-12-01",
+              "outlet": "India Today",
+              "image": "https://www.bing.com/th?id=ONUT.EpgA2w8Q6FJHtj3jY9bw2A"
+            },
+            {
+              "news_id": "261e0da1d4035948b597f2af8a10c480",
+              "url": "https://www.forbes.com/sites/guneyyildiz/2026/12/21/2026-was-the-year-the-iran-war-changed-the-middle-east-without-settling-it/",
+              "headline": "2026 Was The Year The Iran War Changed The Middle East Without Settling It",
+              "body": "Iran war 2026 ends with Iran bombed, blockaded and still taxing Hormuz shipping. Why regime change failed, why experts ...",
+              "published_date": "2026-12-21T18:20:47+00:00",
+              "outlet": "Forbes",
+              "image": "https://www.bing.com/th?id=ONUT.iSQCIAVFb3sDkBhnI7cfsA"
+            },
+            {
+              "news_id": "3cc6cac656e253b28601be172bf8c604",
+              "url": "https://www.yahoo.com/news/politics/articles/trump-war-iran-predictable-fiasco-133000559.html",
+              "headline": "Trump’s War on Iran Has Been a Predictable Fiasco",
+              "body": "The armed stalemate between the US and Iran will drag on into 2027. Despite the failure of his half-baked scheme, Donald Trump doesn’t want to admit that ending the war will leave him in a worse posit...",
+              "published_date": "2026-12-20",
+              "outlet": "Jacobin · via Yahoo News",
+              "image": "https://media.zenfs.com/en/jacobin_644/b3fcdda11af229da35592e41909f2bc5.jpg"
+            },
+            {
+              "news_id": "ce9caa13f0a35c58a7b557f817bde505",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+              "headline": "How Iran’s Military Became a State Within a State",
+              "body": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in ...",
+              "published_date": "2026-12-21T00:00:00+00:00",
+              "outlet": "The New York Times",
+              "image": "https://www.bing.com/th?id=ONUT.qxlP5UQmJXsp5swhvtKi4A"
+            },
+            {
+              "news_id": "2a023f3500ce5406a231bb5968c2e5fe",
+              "url": "https://www.forbes.com/sites/arielcohen/2026/12/21/hundreds-of-billions-later-the-costs-and-goals-of-the-iran-war/",
+              "headline": "Hundreds Of Billions Later: The Costs And Goals Of The Iran War",
+              "body": "Trump's meeting with PM Eisenkot Tuesday has Iran front and center. A pivotal moment for an indecisive war. Billions of ...",
+              "published_date": "2026-12-15T21:20:46+00:00",
+              "outlet": "Forbes",
+              "image": "https://www.bing.com/th?id=ONUT.qQYqzQh9pPZYtn3nWVJs0A"
+            },
+            {
+              "news_id": "464fb5a9230355f59836140dc4e4db4a",
+              "url": "https://www.msn.com/en-us/news/other/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails/ar-AA2k42Pu?ocid=BingNewsVerp",
+              "headline": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+              "body": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+              "published_date": "2026-12-21",
+              "outlet": "Al Jazeera on MSN",
+              "image": "https://www.bing.com/th?id=ORMS.fec86323a111241831e0f425073af4fa"
+            }
+          ]
         }
       ],
-      "logs_total": 127
+      "logs_total": 128
     },
     {
       "incident_id": "20260917-XX-EN",
       "tree_id": "86a1b2c3d4e5f60718293a4b5c6d7e8f",
       "canonical_name": "El Niño — South-Eastern Asia",
-      "summary": "Forecast coverage says the current El Niño is strengthening rapidly and is almost certain to persist through February 2027, with record ocean heat as a backdrop. Models suggest the 2026–2027 event could peak again off South America by May 2027, prolonging flood, drought, and global heat risks. Reporting also frames the record El Niño as disrupting global markets.",
+      "summary": "Thai reporting warns that Bangkok’s heat index could reach 55°C as drought intensifies under a powerful El Niño persisting into 2027. It cites potential economic losses of THB127.1 billion alongside prolonged drought conditions in Thailand.",
       "country": "",
       "iso2": "XX",
       "lat": null,
@@ -22916,7 +22958,7 @@
       "disease_name": null,
       "event_date": "2026-09-17",
       "first_reported_date": "2026-09-17",
-      "last_updated_date": "2026-12-20",
+      "last_updated_date": "2026-12-21",
       "days_since_event": 95,
       "source_count": 1,
       "should_report": false,
@@ -22930,7 +22972,7 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 15
+        "news": 16
       },
       "source_links": [],
       "key_links": [
@@ -22940,6 +22982,14 @@
           "url": "https://streamlinefeed.co.ke/news/record-el-nio-could-reach-two-peaks-in-2027",
           "source": "streamlinefeed",
           "date": "2026-12-19",
+          "reason": "Related article"
+        },
+        {
+          "kind": "news",
+          "label": "Super El Niño 2027: Bangkok heat index could hit 55°C as drought intensifies",
+          "url": "https://www.nationthailand.com/sustaination/40074863",
+          "source": "Nation Thailand",
+          "date": "2026-12-21",
           "reason": "Latest log"
         },
         {
@@ -22948,15 +22998,7 @@
           "url": "https://www.earth.com/climate/el-nino-is-moving-ocean-heat-around-and-the-effects-reach-far-beyond-the-pacific/",
           "source": "Earth.com",
           "date": "2026-12-20",
-          "reason": "Latest log"
-        },
-        {
-          "kind": "news",
-          "label": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
-          "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
-          "source": "The New York Times",
-          "date": "2026-12-19T00:00:00+00:00",
-          "reason": "Latest log"
+          "reason": "Related article"
         }
       ],
       "physical": {
@@ -23029,9 +23071,13 @@
         {
           "headline": "El Niño is moving ocean heat around, and the effects reach far beyond the Pacific",
           "published_date": "2026-12-20"
+        },
+        {
+          "headline": "Super El Niño 2027: Bangkok heat index could hit 55°C as drought intensifies",
+          "published_date": "2026-12-21"
         }
       ],
-      "news_total": 15,
+      "news_total": 16,
       "logs": [
         {
           "log_date": "2026-09-17",
@@ -23045,21 +23091,6 @@
               "published_date": "2026-09-17",
               "outlet": "MANUAL",
               "image": ""
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-17",
-          "summary": "The US Climate Prediction Center said on Thursday that a strong-to-very-strong El Niño is likely to persist through January–March 2027, before weakening through the northern hemisphere spring. The forecast extends the expected duration of the event beyond late 2026. No new Southeast Asia-specific impacts were reported in this batch.",
-          "news": [
-            {
-              "news_id": "ec882ae7e21e5712b17300f2fd302e2a",
-              "url": "https://www.yahoo.com/news/weather-news/articles/us-forecaster-says-strong-very-152738725.html",
-              "headline": "US forecaster says strong-to-very-strong El Nino likely through Jan-March",
-              "body": "Dec 10 (Reuters) - A strong-to-very strong El Niño is likely through January to March 2027, before weakening through the northern hemisphere spring, the US Climate Prediction Center said on Thursday.",
-              "published_date": "2026-12-10",
-              "outlet": "Reuters · via Yahoo News",
-              "image": "https://media.zenfs.com/en/reuters.com/e2084c250d553f1f027e000f1692978c.jpg_up.jpg"
             }
           ]
         },
@@ -23119,9 +23150,24 @@
               "image": "https://www.bing.com/th?id=ONUT.FiQRlJ5cEKaHedDMe1hvlw"
             }
           ]
+        },
+        {
+          "log_date": "2026-12-21",
+          "summary": "Thai reporting warns that Bangkok’s heat index could reach 55°C as drought intensifies under a powerful El Niño persisting into 2027. It cites potential economic losses of THB127.1 billion alongside prolonged drought conditions in Thailand.",
+          "news": [
+            {
+              "news_id": "aa9d84156ee8550681171a4fd9c7d893",
+              "url": "https://www.nationthailand.com/sustaination/40074863",
+              "headline": "Super El Niño 2027: Bangkok heat index could hit 55°C as drought intensifies",
+              "body": "Thailand faces a Bangkok heat index of up to 55°C, prolonged drought and potential economic losses of THB127.1 billion as a powerful El Niño persists into 2027.",
+              "published_date": "2026-12-21",
+              "outlet": "Nation Thailand",
+              "image": "https://www.bing.com/th?id=ONUT.ykbM1NwGW3_4Vre6q265ug"
+            }
+          ]
         }
       ],
-      "logs_total": 10
+      "logs_total": 11
     },
     {
       "incident_id": "20261023-MY-MS",
@@ -23348,7 +23394,7 @@
       "incident_id": "20261204-CD-DI",
       "tree_id": "a523db48af1c485682201578320d3e67",
       "canonical_name": "Ebola Ituri, DR Congo 2026-12-04",
-      "summary": "WHO Director-General Tedros Adhanom Ghebreyesus travelled to Bunia in Ituri on Saturday and called on conflicting parties to allow health teams access to affected populations, saying the outbreak is under control in areas without violence but persists where fighting continues, with armed violence hampering the response in four DRC provinces. Reporting also detailed that Ituri accounts for nearly two-thirds of confirmed cases and that North Kivu's fatality rate exceeds the national average, while the IMF's $755 million package was described as including about $400 million in Special Drawing Rights and strengthened terms under two existing IMF programmes for outbreak response and future pandemic preparedness.",
+      "summary": "The WHO chief told the AP that violence in eastern DR Congo has fueled the fastest-growing Ebola outbreak on record and could keep it raging until vaccines and treatments are ready. WHO said Ebola-related travel restrictions on Uganda are no longer justified and that Tedros met Ugandan Vice President Jessica Alupo to discuss the regional outbreak, while WHO inaugurated an Ebola vaccination site in eastern DR Congo with more than 755 participants enrolled across five sites in Ituri. DR Congo ordered protection for Ebola teams, and reporting warned the virus could travel from Kisangani downstream along the Congo River toward Kinshasa.",
       "country": "DR Congo",
       "iso2": "CD",
       "lat": -4.0,
@@ -23372,7 +23418,7 @@
       "disease_name": "Ebola",
       "event_date": "2026-12-04",
       "first_reported_date": "2026-12-04",
-      "last_updated_date": "2026-12-20",
+      "last_updated_date": "2026-12-21",
       "days_since_event": 17,
       "source_count": 2,
       "should_report": true,
@@ -23386,7 +23432,7 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 43
+        "news": 55
       },
       "source_links": [
         {
@@ -23423,10 +23469,10 @@
         },
         {
           "kind": "news",
-          "label": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
-          "url": "https://apnews.com/article/congo-ebola-tedros-78031a8d2f121a06f79c811125fe2cee",
-          "source": "Associated Press News",
-          "date": "2026-12-20T05:31:50+00:00",
+          "label": "WHO chief tells AP violence means Congo’s Ebola outbreak could last",
+          "url": "https://businessmirror.com.ph/2026/12/21/who-chief-tells-ap-violence-means-congos-ebola-outbreak-could-last/",
+          "source": "BusinessMirror",
+          "date": "2026-12-21T00:00:00+00:00",
           "reason": "Latest log"
         }
       ],
@@ -23460,6 +23506,10 @@
         {
           "headline": "WHO chief calls for Ebola truce in DR Congo amid security challenges",
           "published_date": "2026-12-16"
+        },
+        {
+          "headline": "WHO says Ebola travel restrictions on Uganda no longer justified",
+          "published_date": "2026-12-16T21:17:59+00:00"
         },
         {
           "headline": "Ebola in the DRC The WHO Director-General returns to the field amid difficulties in accessing care",
@@ -23606,15 +23656,59 @@
           "published_date": "2026-12-20"
         },
         {
+          "headline": "Congo Ebola cases pass 13,000 as fighting slows response",
+          "published_date": "2026-12-20"
+        },
+        {
           "headline": "Western Governments’ Ebola Travel Restrictions Strain East African Transit Hubs, AHF Says",
           "published_date": "2026-12-20T05:31:50+00:00"
         },
         {
           "headline": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
           "published_date": "2026-12-20T05:31:50+00:00"
+        },
+        {
+          "headline": "Violence means Congo’s Ebola outbreak could last at least until vaccine is ready, WHO chief says",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "IMF releases US$755m for DR Congo and boosts Ebola support",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Killer virus edges towards city of 17 million people - 'nearly impossible to contain'",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "IMF releases about US$755m to Congo as Ebola spreads",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Statement by WHO Director-General, Dr Tedros Adhanom Ghebreyesus, after meeting Ugandan Vice President Jessica Alupo",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Africa news today, 21 Dec: DR Congo to guard Ebola staff",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "WHO inaugurates Ebola vaccination site in eastern DR Congo",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Ebola treatment centres in DR Congo face increasing violence, workers warn",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "WHO chief tells AP violence means Congo’s Ebola outbreak could last",
+          "published_date": "2026-12-21T00:00:00+00:00"
+        },
+        {
+          "headline": "WHO Chief Ends DR Congo Visit With Urgent Ebola Peace Appeal",
+          "published_date": "2026-12-21T21:17:59+00:00"
         }
       ],
-      "news_total": 43,
+      "news_total": 55,
       "logs": [
         {
           "log_date": "2026-12-17",
@@ -23736,111 +23830,6 @@
               "published_date": "2026-12-16",
               "outlet": "Anadolu Agency",
               "image": "https://www.bing.com/th?id=ONUT.7CsMi2d9mJD7W8Oxw0WvGA"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-18",
-          "summary": "DR Congo's health authorities now report 13,392 confirmed Ebola cases and 6,710 deaths since the outbreak was declared in May, putting the case fatality rate at roughly 50%. WHO Director-General Tedros Adhanom Ghebreyesus travelled to the country, with the safety of health teams and early detection cited as priorities amid difficulties in accessing care. A newly published survey also documents what communities know about Ebola and which sources of information they trust, as concern persists that the virus could reach the megacity of Kinshasa.\nThe European Commission announced an additional €3.4 million ($3.6 million) in funding for the WHO-led Ebola response in the Democratic Republic of the Congo. WHO Director-General Tedros Adhanom Ghebreyesus returned to the country to stress that peace is needed to support the fight against Ebola. Other coverage largely repeated previously reported death and case figures, with one report noting a vaccine shortage and that no vaccine is approved.",
-          "news": [
-            {
-              "news_id": "2ac91557b14356659e52b196d7a4c706",
-              "url": "https://beninwebtv.com/en/ebola-in-the-drc-the-who-director-general-returns-to-the-field-amid-difficulties-in-accessing-care/",
-              "headline": "Ebola in the DRC The WHO Director-General returns to the field amid difficulties in accessing care",
-              "body": "Tedros Adhanom Ghebreyesus arrived Thursday in the Democratic Republic of the Congo. The safety of health teams and early detection are among the priorities of",
-              "published_date": "2026-12-17",
-              "outlet": "Benin Web TV",
-              "image": "https://www.bing.com/th?id=ONUT.2Yrnf5-e0bbCbQCwEiJYtQ"
-            },
-            {
-              "news_id": "af8eec7cbb8d5c619bb69df8f7aecb42",
-              "url": "https://medicalxpress.com/news/2026-12-ebola-survey-drc-reveals-people.html",
-              "headline": "Ebola survey in DRC reveals what people know and who they trust with their lives",
-              "body": "The 2026 epidemic of the Bundibugyo Ebola virus began around February in the Democratic Republic of Congo (DRC). It was declared in May 2026, and by mid-December, more than 13,000 cases and nearly 6,500 deaths were confirmed.",
-              "published_date": "2026-12-17",
-              "outlet": "Medical Xpress",
-              "image": "https://www.bing.com/th?id=ONUT.FaKwRC-kVT9WBnBZmRmvEg"
-            },
-            {
-              "news_id": "f8ef90629cea5260941ea690e6fca1fa",
-              "url": "https://www.msn.com/en-xl/africa/top-stories/who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola/ar-AA2jPISy?ocid=BingNewsVerp",
-              "headline": "WHO Director-General Returns to the Democratic Republic of the Congo to Stress Need for Peace to Support the Fight Against Ebola",
-              "body": "The Director-General of the World Health Organization (WHO), Dr Tedros Adhanom Ghebreyesus, has arrived in the Democratic ...",
-              "published_date": "2026-12-18",
-              "outlet": "allAfrica.com on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.PEj-HLHApYw2l_6J8e5iDg"
-            },
-            {
-              "news_id": "2daa60521e06520d9d747a8c76d5b3c4",
-              "url": "https://thechronicle.com.ph/ebola-kills-over-half-of-those-infected-in-dr-congo-data-reveals/",
-              "headline": "Ebola kills over half of those infected in DR Congo, data reveals",
-              "body": "(Photo courtesy of Anadolu) KIGALI, Rwanda – The Ebola outbreak in the Democratic Republic of Congo has claimed 6,710 lives since it was officially declared in mid-May, with fatalities accoun…",
-              "published_date": "2026-12-18",
-              "outlet": "thechronicle.com.ph",
-              "image": "https://www.bing.com/th?id=ONUT.ofsh9TdZrDEFmJPauISrCQ"
-            },
-            {
-              "news_id": "10d58c3c07ed5704bc01dbcf13c4aede",
-              "url": "https://www.acsh.org/news/2026/12/18/acsh-media-yahoo-news-mlive-ground-news-realclearhealth-and-science-50530",
-              "headline": "ACSH in the media: Yahoo News, MLive, Ground News, RealClearHealth (and Science)",
-              "body": "From Ebola’s borderless spread to measles immunity and the latest marijuana-cancer headlines, ACSH experts continue to shape the conversation on science and health. Here's a look at our recent media pickups and commentary.",
-              "published_date": "2026-12-18",
-              "outlet": "American Council on Science and Health",
-              "image": "https://www.bing.com/th?id=ONUT.KElaoOcYLPgAxDwLDJ46Eg"
-            },
-            {
-              "news_id": "51f11a6fdc0550eab01bffd7aff2ec56",
-              "url": "https://www.seattletimes.com/nation-world/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms/",
-              "headline": "Ebola inches toward a megacity, and a nightmare scenario looms",
-              "body": "Experts fear a scenario in which the virus travels downriver to Kinshasa, home to more than 17 million people. That could ...",
-              "published_date": "2026-12-18T05:45:38+00:00",
-              "outlet": "The Seattle Times",
-              "image": "https://www.bing.com/th?id=ONUT.SRjPj5uj1mDpVAzdnMVrhg"
-            },
-            {
-              "news_id": "7f8ce105d5d25e93aab6c94ddd8ccb08",
-              "url": "https://ua.news/en/dovkolo-svitu/ebola-zabrala-zhittia-ponad-polovini-infikovanikh-u-dr-kongo-anadolu-agency",
-              "headline": "Ebola kills more than half of those infected in DR Congo — Anadolu",
-              "body": "DR Congo's Health Ministry reported 6,710 deaths from Ebola out of 13,392 confirmed cases. The fatality rate is 50.1%.",
-              "published_date": "2026-12-18",
-              "outlet": "UA.NEWS",
-              "image": "https://www.bing.com/th?id=ONUT.k8In1Zw-bYsHhhSCp_fEww"
-            },
-            {
-              "news_id": "fb5557eca87b54aeb07c5b05c8908b97",
-              "url": "https://www.aa.com.tr/en/africa/ebola-has-killed-more-than-half-of-those-infected-in-dr-congo-data-shows/4163290",
-              "headline": "Ebola has killed more than half of those infected in DR Congo, data shows",
-              "body": "Confirmed Ebola cases have reached 13,392, including 6,710 deaths since May, according to health authorities | Anadolu ...",
-              "published_date": "2026-12-18",
-              "outlet": "Anadolu Agency",
-              "image": "https://www.bing.com/th?id=ONUT.EDgxMdqs5osRYlQ8ep9PDQ"
-            },
-            {
-              "news_id": "3a4945cd87d45ff2a81d95c1dbd61fd7",
-              "url": "https://www.aa.com.tr/en/africa/eu-announces-36m-to-support-ebola-response-in-dr-congo/4164021",
-              "headline": "EU announces $3.6M to support Ebola response in DR Congo",
-              "body": "The European Commission announced an additional €3.4 million ($3.6 million) in funding for the World Health Organization (WHO ...",
-              "published_date": "2026-12-18",
-              "outlet": "Anadolu Agency",
-              "image": "https://www.bing.com/th?id=ONUT.7DfrXLKdgX22gBGJXPyqDw"
-            },
-            {
-              "news_id": "1727ede0cfa650b8be64ef1a785a6447",
-              "url": "https://streamlinefeed.co.ke/news/dr-congo-ebola-toll-nears-7000-amid-vaccine-shortage",
-              "headline": "DR Congo Ebola deaths reach 6,678, WHO says",
-              "body": "WHO reported 6,678 deaths among 13,346 confirmed Ebola cases in the Democratic Republic of the Congo as of December 14. No vaccine is approved for the...",
-              "published_date": "2026-12-18",
-              "outlet": "streamlinefeed",
-              "image": ""
-            },
-            {
-              "news_id": "65265f6189b45e8ba63507c404292336",
-              "url": "https://operativmm.az/en/post/ebola-outbreak-in-dr-congo-has-killed-6710-data-shows/92870",
-              "headline": "Ebola outbreak in DR Congo has killed 6,710, data shows",
-              "body": "The Democratic Republic of Congo has recorded 13,392 confirmed Ebola cases since the outbreak was declared in mid-May, with the case fatality rate at...",
-              "published_date": "2026-12-18",
-              "outlet": "operativmm",
-              "image": "https://www.bing.com/th?id=ONUT.XXSH2An5z8RLKv4DaP6AmQ"
             }
           ]
         },
@@ -24026,9 +24015,123 @@
               "image": "https://www.bing.com/th?id=ONUT.LSNcEMmMeKd8NL6DgLrN6w"
             }
           ]
+        },
+        {
+          "log_date": "2026-12-21",
+          "summary": "The WHO chief told the AP that violence in eastern DR Congo has fueled the fastest-growing Ebola outbreak on record and could keep it raging until vaccines and treatments are ready. WHO said Ebola-related travel restrictions on Uganda are no longer justified and that Tedros met Ugandan Vice President Jessica Alupo to discuss the regional outbreak, while WHO inaugurated an Ebola vaccination site in eastern DR Congo with more than 755 participants enrolled across five sites in Ituri. DR Congo ordered protection for Ebola teams, and reporting warned the virus could travel from Kisangani downstream along the Congo River toward Kinshasa.",
+          "news": [
+            {
+              "news_id": "89e136bff2135efaa71b2d18a7036298",
+              "url": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says",
+              "headline": "Violence means Congo’s Ebola outbreak could last at least until vaccine is ready, WHO chief says",
+              "body": "Violence in eastern Congo has fueled the fastest-growing Ebola outbreak on record and could keep it raging at least until vaccines and treatments are ready, the head of the World Health Organization has told The Associated Press as he pressed for a series of truces.",
+              "published_date": "2026-12-21",
+              "outlet": "Public Broadcasting Service (PBS)",
+              "image": "https://www.bing.com/th?id=ONUT.Cmvb-84eiud5xxqbfScoBA"
+            },
+            {
+              "news_id": "828ffc24b1d450048efaeb70f95459fc",
+              "url": "https://businessmirror.com.ph/2026/12/21/who-chief-tells-ap-violence-means-congos-ebola-outbreak-could-last/",
+              "headline": "WHO chief tells AP violence means Congo’s Ebola outbreak could last",
+              "body": "Violence in eastern Congo has fueled the fastest-growing Ebola outbreak on record and could keep it raging at least until ...",
+              "published_date": "2026-12-21T00:00:00+00:00",
+              "outlet": "BusinessMirror",
+              "image": "https://www.bing.com/th?id=ONUT.p9-E-9f-8lWLjKQqybyQ1w"
+            },
+            {
+              "news_id": "6f33801046885c92b0da60fac966b1eb",
+              "url": "https://newsghana.com.gh/congo-ebola-cases-pass-13000/",
+              "headline": "Congo Ebola cases pass 13,000 as fighting slows response",
+              "body": "Confirmed Ebola cases in the Democratic Republic of Congo have risen to 13,392, with 6,710 deaths, as fighting in the east keeps health teams away from…",
+              "published_date": "2026-12-20",
+              "outlet": "News Ghana",
+              "image": "https://www.bing.com/th?id=ONUT.MgwrDKeAM7EdEDklgXVioQ"
+            },
+            {
+              "news_id": "457a4cae8a335c5e8657f9fb506049d1",
+              "url": "https://3news.com/news/world/imf-dr-congo-755m-ebola",
+              "headline": "IMF releases US$755m for DR Congo and boosts Ebola support",
+              "body": "The IMF has cleared about US$755 million for DR Congo and added Ebola support, as the outbreak passes 13,000 cases and 6,000 deaths.",
+              "published_date": "2026-12-21",
+              "outlet": "3News",
+              "image": "https://www.bing.com/th?id=ONUT.23-DqeNnBovQi9-ewdcXaQ"
+            },
+            {
+              "news_id": "b32147ad804e5a6a8258b9e415a5508e",
+              "url": "https://www.msn.com/en-gb/news/other/killer-virus-edges-towards-city-of-17-million-people-nearly-impossible-to-contain/ar-AA2k1X9b?ocid=BingNewsVerp",
+              "headline": "Killer virus edges towards city of 17 million people - 'nearly impossible to contain'",
+              "body": "The warning comes amid concerns the virus could travel from Kisangani, a major river port where it has already been detected, downstream along the Congo River towards Kinshasa.",
+              "published_date": "2026-12-21",
+              "outlet": "Daily Express on MSN",
+              "image": ""
+            },
+            {
+              "news_id": "c0f56f52971756d284cc52daee98ace6",
+              "url": "https://www.monitor.co.ug/uganda/news/national/who-says-ebola-travel-restrictions-on-uganda-no-longer-justified-11257064",
+              "headline": "WHO says Ebola travel restrictions on Uganda no longer justified",
+              "body": "The World Health Organisation (WHO) has urged countries still maintaining Ebola-related travel restrictions on Uganda to lift them immediately ...",
+              "published_date": "2026-12-16T21:17:59+00:00",
+              "outlet": "Monitor",
+              "image": ""
+            },
+            {
+              "news_id": "b50eaba797d456d9b364ffae80e0eefc",
+              "url": "https://newsghana.com.gh/imf-releases-about-us755m-to-congo-as-ebola-spreads/",
+              "headline": "IMF releases about US$755m to Congo as Ebola spreads",
+              "body": "The International Monetary Fund (IMF) has released about US$755 million to the Democratic Republic of Congo and raised the country's borrowing room to pay for…",
+              "published_date": "2026-12-21",
+              "outlet": "News Ghana",
+              "image": "https://www.bing.com/th?id=ONUT.qWNBME_ASSvv_sKGU2hF_w"
+            },
+            {
+              "news_id": "2953a1719ca456a3b57d032ad59febb8",
+              "url": "https://www.who.int/news/item/21-12-2026-statement-by-who-director-general--dr-tedros-adhanom-ghebreyesus--after-meeting-ugandan-vice-president-jessica-alupo",
+              "headline": "Statement by WHO Director-General, Dr Tedros Adhanom Ghebreyesus, after meeting Ugandan Vice President Jessica Alupo",
+              "body": "WHO Director-General, Dr Tedros Adhanom Ghebreyesus, meets with Her Excellency Vice President of Uganda, Jessica Alupo to discuss the Ebola outbreak in the region, December 2026.",
+              "published_date": "2026-12-21",
+              "outlet": "World Health Organization (WHO)",
+              "image": "https://www.bing.com/th?id=ONUT.TzCBXdX4NOLSXAnROUcaEQ"
+            },
+            {
+              "news_id": "ee58563c4b145768b6f8ff1874243964",
+              "url": "https://africa.dailynewsegypt.com/africa-news-today-drc-somalia-ebola/",
+              "headline": "Africa news today, 21 Dec: DR Congo to guard Ebola staff",
+              "body": "Africa news today: DR Congo orders protection for Ebola teams, Turkey denies bombing Somali troops, Mali bans 22 groups and France reopens a Benghazi consulate.",
+              "published_date": "2026-12-21",
+              "outlet": "africa.dailynewsegypt",
+              "image": "https://www.bing.com/th?id=ONUT.2EY6hwzgEaYRJW7FhrvYjA"
+            },
+            {
+              "news_id": "5e47e6fdbbdc55f386b63f3f748bb15d",
+              "url": "https://www.aa.com.tr/en/africa/who-inaugurates-ebola-vaccination-site-in-eastern-dr-congo/4165469",
+              "headline": "WHO inaugurates Ebola vaccination site in eastern DR Congo",
+              "body": "More than 755 participants have been enrolled so far in vaccine trial across five sites in Ituri province, according to ...",
+              "published_date": "2026-12-21",
+              "outlet": "Anadolu Agency",
+              "image": "https://www.bing.com/th?id=ONUT.Nf4DroMoOdr8KgVWPCMB6Q"
+            },
+            {
+              "news_id": "1cb13875c0cc5c69aeb1f39de30cc86b",
+              "url": "https://www.msn.com/en-za/health/diseases-and-conditions/ebola-treatment-centres-in-dr-congo-face-increasing-violence-workers-warn/ar-AA2k0UyU?ocid=BingNewsVerp",
+              "headline": "Ebola treatment centres in DR Congo face increasing violence, workers warn",
+              "body": "In the Democratic Republic of Congo, attacks on Ebola treatment centres and health care workers battling the current outbreak ...",
+              "published_date": "2026-12-21",
+              "outlet": "Africanews on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.q2-oeC6c3n8HC6I8IVKVhw"
+            },
+            {
+              "news_id": "24c834f26d02580ca1f12f4e7c100808",
+              "url": "https://www.miragenews.com/who-chief-ends-dr-congo-visit-with-urgent-ebola-1798363/",
+              "headline": "WHO Chief Ends DR Congo Visit With Urgent Ebola Peace Appeal",
+              "body": "World Health Organization (WHO) Director-General, Dr Tedros Adhanom Ghebreyesus, has called for an end to violence in eastern ...",
+              "published_date": "2026-12-21T21:17:59+00:00",
+              "outlet": "Mirage News",
+              "image": "https://www.bing.com/th?id=ONUT.3zNM6309QAGpMkt9wr8G_Q"
+            }
+          ]
         }
       ],
-      "logs_total": 4
+      "logs_total": 5
     },
     {
       "incident_id": "20261214-RU-EQ",
@@ -24615,7 +24718,7 @@
       "disease_name": null,
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
-      "last_updated_date": "2026-12-20",
+      "last_updated_date": "2026-12-21",
       "days_since_event": 3,
       "source_count": 1,
       "should_report": true,
@@ -24629,7 +24732,7 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 69
+        "news": 70
       },
       "source_links": [
         {
@@ -24952,9 +25055,13 @@
         {
           "headline": "What Japan's Hokkaido Earthquake Warning Means for Residents on the Coast",
           "published_date": "2026-12-20T05:28:24+00:00"
+        },
+        {
+          "headline": "बार-बार जापान में ही क्यों आते हैं खतरनाक भूकंप और सुनामी, क्या है इसकी वजह?",
+          "published_date": "2026-12-21"
         }
       ],
-      "news_total": 69,
+      "news_total": 70,
       "logs": [
         {
           "log_date": "2026-12-18",
@@ -25835,7 +25942,7 @@
       "incident_id": "20261219-TR-EQ",
       "tree_id": "cdf017b7181844c1a694d257e7251c66",
       "canonical_name": "Earthquake M5.8 Van, Türkiye 2026-12-19",
-      "summary": "A magnitude 5.7 earthquake—reported by some outlets as magnitude 5.3 or 5.8—struck eastern Türkiye’s Van province near Erciş/Muradiye early Sunday local time, with tremors felt in five provinces and as far as Yerevan. Officials reported no fatalities, five injuries, and dozens of aftershocks while emergency teams conducted field assessments.",
+      "summary": "A magnitude 5.4 earthquake struck Van province on Monday, Dec. 21, with AFAD reporting its epicenter in the Muradiye district a day after the stronger M5.7 tremor. Authorities have recorded 248 aftershocks and provided emergency shelter to hundreds of residents, while reports say seven buildings were destroyed.",
       "country": "Türkiye",
       "iso2": "TR",
       "lat": 38.91,
@@ -25859,7 +25966,7 @@
       "disease_name": null,
       "event_date": "2026-12-19",
       "first_reported_date": "2026-12-19",
-      "last_updated_date": "2026-12-20",
+      "last_updated_date": "2026-12-21",
       "days_since_event": 2,
       "source_count": 2,
       "should_report": true,
@@ -25873,7 +25980,7 @@
         "gdacs": 1,
         "ercc": 0,
         "healthmap": 0,
-        "news": 10
+        "news": 20
       },
       "source_links": [
         {
@@ -25906,14 +26013,14 @@
           "url": "https://aroundprague.cz/en/news/world/earthquake-today-magnitude-5-8-quake-hits-near-ercis-turkey-felt-in-yerevan",
           "source": "Around Prague",
           "date": "2026-12-14T05:27:55+00:00",
-          "reason": "Latest log"
+          "reason": "Related article"
         },
         {
           "kind": "news",
-          "label": "Magnitude 5.7 earthquake strikes eastern Türkiye",
-          "url": "https://www.anews.com.tr/turkey/2026/12/20/magnitude-57-earthquake-strikes-eastern-turkiye",
-          "source": "anews",
-          "date": "2026-12-20",
+          "label": "248 aftershocks recorded following earthquake in Türkiye",
+          "url": "https://report.az/en/region/248-aftershocks-recorded-following-earthquake-in-turkiye",
+          "source": "Report.az",
+          "date": "2026-12-21T21:16:18+00:00",
           "reason": "Latest log"
         }
       ],
@@ -25965,11 +26072,51 @@
           "published_date": "2026-12-20"
         },
         {
+          "headline": "5.7 quake in eastern Türkiye injures five amid dozens of aftershocks",
+          "published_date": "2026-12-20"
+        },
+        {
           "headline": "Interior minister says no fatalities reported, 74 aftershocks recorded in Van province",
           "published_date": "2026-12-20T05:30:57+00:00"
+        },
+        {
+          "headline": "Earthquake of magnitude 5.4 strikes Turkiyes Van province - The Tribune",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Magnitude 5.4 quake hits Van a day after stronger tremor - Türkiye News",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "5.7 magnitude earthquake injures five in eastern Türkiye",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "5.4-magnitude earthquake hits eastern Türkiye",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Another earthquake strikes eastern Turkey after hundreds given emergency shelter - Turkish Minute",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Nearly 250 aftershocks hit Türkiye after M5.7 quake | JIJI PRESS",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Van shaken again by 5.4-magnitude earthquake — TodayPress.tv",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Seven buildings destroyed by earthquake in Türkiye's Van province",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "248 aftershocks recorded following earthquake in Türkiye",
+          "published_date": "2026-12-21T21:16:18+00:00"
         }
       ],
-      "news_total": 10,
+      "news_total": 20,
       "logs": [
         {
           "log_date": "2026-12-20",
@@ -26066,9 +26213,105 @@
               "image": "https://www.bing.com/th?id=ONUT.YyBg8svruLYXkGtWPBNm5A"
             }
           ]
+        },
+        {
+          "log_date": "2026-12-21",
+          "summary": "A magnitude 5.4 earthquake struck Van province on Monday, Dec. 21, with AFAD reporting its epicenter in the Muradiye district a day after the stronger M5.7 tremor. Authorities have recorded 248 aftershocks and provided emergency shelter to hundreds of residents, while reports say seven buildings were destroyed.",
+          "news": [
+            {
+              "news_id": "eec021d0779c5c5aadf95aed684e1f85",
+              "url": "https://www.tribuneindia.com/news/world/earthquake-of-magnitude-5-4-strikes-turkiyes-van-province/",
+              "headline": "Earthquake of magnitude 5.4 strikes Turkiyes Van province - The Tribune",
+              "body": "An earthquake of magnitude 5.4 struck Van province of Turkiye on Monday, according to the National Centre for Seismology (NCS).",
+              "published_date": "2026-12-21",
+              "outlet": "The Tribune",
+              "image": "https://www.bing.com/th?id=ONUT.oko5kXoo9dvogTYolWZYnw"
+            },
+            {
+              "news_id": "9f89a48b8be8505ba305ced08cb8f562",
+              "url": "https://ijr.com/discover/world-2026-12-20-magnitude-57-quake-felt-across-five-turkish-provinces-0d0f8f15",
+              "headline": "5.7 quake in eastern Türkiye injures five amid dozens of aftershocks",
+              "body": "A magnitude-5.7 earthquake struck Türkiye’s Van province early Sunday, shaking four neighboring provinces and prompting ...",
+              "published_date": "2026-12-20",
+              "outlet": "Independent Journal Review",
+              "image": "https://www.bing.com/th?id=ONUT.L9ABRhiMd4He8Z_Hxh8l2A"
+            },
+            {
+              "news_id": "d7b6252de1d854b59b59488ee6681530",
+              "url": "https://www.hurriyetdailynews.com/magnitude-5-4-quake-hits-van-a-day-after-stronger-tremor-230852",
+              "headline": "Magnitude 5.4 quake hits Van a day after stronger tremor - Türkiye News",
+              "body": "A magnitude 5.4 earthquake struck the eastern province of Van on Dec. 21, a day after a magnitude 5.7 quake injured five people and damaged several homes in the province.",
+              "published_date": "2026-12-21",
+              "outlet": "Hürriyet Daily News",
+              "image": "https://www.bing.com/th?id=ONUT.W0oLeKkHK1lkDPMn4hVI_g"
+            },
+            {
+              "news_id": "3c7e41802be1541d90c05596ed8258b7",
+              "url": "https://famagusta-gazette.com/5-7-magnitude-earthquake-injures-five-in-eastern-turkiye/",
+              "headline": "5.7 magnitude earthquake injures five in eastern Türkiye",
+              "body": "A magnitude 5.7 earthquake struck the eastern Turkish province of Van early Sunday, injuring five people and partially damaging two…",
+              "published_date": "2026-12-21",
+              "outlet": "Famagusta Gazette",
+              "image": "https://www.bing.com/th?id=ONUT.eGC3ztnv25jCM3KoUQgN9g"
+            },
+            {
+              "news_id": "424cf640b8855286984445204ae8b989",
+              "url": "https://thepeninsulaqatar.com/article/21/12/2026/54-magnitude-earthquake-hits-eastern-türkiye",
+              "headline": "5.4-magnitude earthquake hits eastern Türkiye",
+              "body": "Ankara:A 5.4 magnitude earthquake struck T rkiye s eastern province of Van Monday. AFAD said the quake s epicenter was in Muradiye district, at a d...",
+              "published_date": "2026-12-21",
+              "outlet": "The Peninsula Qatar",
+              "image": "https://www.bing.com/th?id=ONUT.XwLHzmGzbQG94k-pitc6Rw"
+            },
+            {
+              "news_id": "97932510aced5dff9de91a6d7dffa72d",
+              "url": "https://www.turkishminute.com/2026/12/21/another-earthquake-strikes-eastern-turkey-after-hundreds-given-emergency-shelter/",
+              "headline": "Another earthquake strikes eastern Turkey after hundreds given emergency shelter - Turkish Minute",
+              "body": "A magnitude 5.4 earthquake struck the eastern Turkish province of Van on Monday afternoon, a day after a stronger tremor injured five people and prompted the provision of emergency shelter to hundreds of residents, the state-run Anadolu news agency reported. Turkey’s Disaster and Emergency Management Authority (AFAD) recorded the latest earthquake in the Muradiye district […]",
+              "published_date": "2026-12-21",
+              "outlet": "Turkish Minute",
+              "image": "https://www.bing.com/th?id=ONUT.DL5XqfIfp-2ASEuNXtyX-A"
+            },
+            {
+              "news_id": "af445083cdcc5c899ad0e204b7d07268",
+              "url": "https://jen.jiji.com/partners/kazinform/20261221KAZ-e2646767-96f6-454c-b/",
+              "headline": "Nearly 250 aftershocks hit Türkiye after M5.7 quake | JIJI PRESS",
+              "body": "Aftershocks continue to shake Türkiye's Van Province following a magnitude 5.7 earthquake. Assistance is being provided to those affected, Qazinform News Agency reports. According to the Disaster and Emergency Management Authority (AFAD), the earthquake struck the Muradiye district last night. A total of 248 aftershocks have been recorded in the region since the main quake. Tremors were also felt in the provinces of Ağrı, Iğdır, Hakkari and Bitlis. Five people were injured in the earthquake, with two remaining under medical treatment. A total of 813 personnel from various government agencies, emergency services and public organizations have been deployed to deal with the aftermath, along with 192 vehicles and pieces of equipment. Rescue teams have responded to 343 calls, including 330 in Van Province, 12 in Iğdır and one in Ağrı. No disruptions to telecommunications, electricity or transport services have been reported in the province. Four mobile base stations have been deployed to ensure reliable coverage in the affected area. Ten specialist teams are assessing the damage, while four drones are being used to survey the affected areas. Temporary accommodation has been provided for 558 people. A total of 24 residential containers and 52 tents, including shelters for animals, have been sent to the region. Residents have also received 1,150 blankets. The Turkish Red Crescent has arranged the delivery of hot meals, drinking water and other essential supplies. Relief operations are ongoing. Earlier, it was reported that a magnitude 5.7 earthquake struck Türkiye's eastern province of Van early Sunday.",
+              "published_date": "2026-12-21",
+              "outlet": "jen.jiji",
+              "image": "https://www.bing.com/th?id=ONUT.Ml2J4bQeBARoX01sXsm70g"
+            },
+            {
+              "news_id": "9d3b440d5b9657369b914148052fa01f",
+              "url": "https://report.az/en/region/248-aftershocks-recorded-following-earthquake-in-turkiye",
+              "headline": "248 aftershocks recorded following earthquake in Türkiye",
+              "body": "A total of 248 aftershocks have been recorded following a magnitude 5.7 earthquake in the Muradiye district of Türkiyes Van ...",
+              "published_date": "2026-12-21T21:16:18+00:00",
+              "outlet": "Report.az",
+              "image": "https://www.bing.com/th?id=ONUT.K1hg8Sp0PebQrlsK6Ujg3A"
+            },
+            {
+              "news_id": "2089ecf7eaaf502aa7ee7b2c19e6c1f5",
+              "url": "https://todaypress.tv/en/world/van-shaken-again-by-54-magnitude-earthquake",
+              "headline": "Van shaken again by 5.4-magnitude earthquake — TodayPress.tv",
+              "body": "A series of earthquakes has been recorded in Türkiye’s Van province. Following yesterday’s 5.7-magnitude earthquake in the Muradiye district, strong tremors struck the region again today. TodayPress TV",
+              "published_date": "2026-12-21",
+              "outlet": "todaypress",
+              "image": "https://www.bing.com/th?id=ONUT.fFNxc0-g87Hht5fOosDGyQ"
+            },
+            {
+              "news_id": "87a5e25ae0885f96ae6521683022272a",
+              "url": "https://en.apa.az/asia/seven-buildings-destroyed-by-earthquake-in-turkiyes-van-province-543546",
+              "headline": "Seven buildings destroyed by earthquake in Türkiye's Van province",
+              "body": "Seven buildings were destroyed as a result of a magnitude 5",
+              "published_date": "2026-12-21",
+              "outlet": "APA.AZ",
+              "image": "https://www.bing.com/th?id=ONUT.-W1BwJ6k5Hc2N25gUPHTEw"
+            }
+          ]
         }
       ],
-      "logs_total": 1
+      "logs_total": 2
     },
     {
       "incident_id": "20261219-GT-EQ",
@@ -26257,6 +26500,407 @@
               "published_date": "2026-12-20",
               "outlet": "afarTV on MSN",
               "image": "https://www.bing.com/th?id=ONUT.lEZBvsVSnVF8VEdNSaJ9Yg"
+            }
+          ]
+        }
+      ],
+      "logs_total": 1
+    },
+    {
+      "incident_id": "20261220-CN-DI",
+      "tree_id": "3fd4ff54afca4e648677277fb19eaa8a",
+      "canonical_name": "Middle China 2026-12-20",
+      "summary": "China notified WHO of three laboratory-confirmed MERS-CoV infections, including one death, marking the country’s first reported MERS cases since 2015. The cases were reported in Xinjiang/Urumqi, and all patients were over 50 with underlying health conditions; no recent travel, camel contact, or link between patients has been established, leaving the source unclear. WHO is investigating, and monitored contacts have shown no abnormal health conditions.",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 35.9,
+      "lon": 104.2,
+      "country_group": "A",
+      "region": "Asia",
+      "incident_type": "Disease",
+      "incident_category": "Biological",
+      "is_disease": true,
+      "severity": "MEDIUM",
+      "priority": "MEDIUM",
+      "priority_rank": 2,
+      "pandemic_potential": null,
+      "event_status": null,
+      "extended_monitoring": false,
+      "scope": "country",
+      "region_code": "",
+      "region_name": "",
+      "monitoring_status": "",
+      "tracking_window_days": 0,
+      "disease_name": null,
+      "event_date": "2026-12-20",
+      "first_reported_date": "2026-12-20",
+      "last_updated_date": "2026-12-21",
+      "days_since_event": 1,
+      "source_count": 1,
+      "should_report": true,
+      "search_keys": [
+        "Middle China update 2026",
+        "Middle China 2026"
+      ],
+      "sources": {
+        "who_don": 1,
+        "usgs": 0,
+        "gdacs": 0,
+        "ercc": 0,
+        "healthmap": 0,
+        "news": 23
+      },
+      "source_links": [
+        {
+          "type": "WHO",
+          "label": "Middle China 2026-12-20",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+          "meta": "",
+          "date": "2026-12-20"
+        }
+      ],
+      "key_links": [
+        {
+          "kind": "official",
+          "label": "Middle China 2026-12-20",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+          "source": "WHO",
+          "date": "2026-12-20",
+          "reason": "Newest official"
+        },
+        {
+          "kind": "news",
+          "label": "China reports 3 Middle East respiratory syndrome (MERS) cases",
+          "url": "https://outbreaknewstoday.substack.com/p/china-reports-3-middle-east-respiratory",
+          "source": "outbreaknewstoday.substack.com",
+          "date": "2026-12-21T21:24:08+00:00",
+          "reason": "Latest log"
+        },
+        {
+          "kind": "news",
+          "label": "What to know about MERS cases in China after 1st cases reported in more than a...",
+          "url": "https://abcnews.com/Health/mers-cases-china-after-1st-cases-reported-decade/story",
+          "source": "ABC News",
+          "date": "2026-12-21T17:24:08+00:00",
+          "reason": "Latest log"
+        }
+      ],
+      "physical": {
+        "max_magnitude": null,
+        "max_depth_km": null,
+        "place": "",
+        "felt": null,
+        "sig": null,
+        "tsunami": false,
+        "gdacs_alertlevel": null,
+        "gdacs_population": null
+      },
+      "news": [
+        {
+          "headline": "China confirms first MERS cases since 2015, one dead as mystery deepens",
+          "published_date": "2026-12-20"
+        },
+        {
+          "headline": "China confirms first MERS cases since 2015, with one death",
+          "published_date": "2026-12-20"
+        },
+        {
+          "headline": "China confirms MERS outbreak after 11 years: What is the virus & how dangerous is it?",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "MERS cases in China unusual but not alarming, say experts",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Can China's MERS outbreak spread globally?",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "Three MERS cases with one death in China's Xinjiang region",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "WHO Says Source Of China’s Deadly MERS Cases Remains Mystery—Here’s What To Know",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "China reports three MERS coronavirus cases: Is it a pandemic risk? What WHO says",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "MERS coronavirus: China reports first three cases in 11 years, including one death; investigations ongoing",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "What is MERS? China confirms three cases of the virus for the first time since 2015",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "China reports first MERS cases since 2015, with 3 infections and one death; WHO begins probe",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "MERS in China: How it spreads, who is at risk and should you worry?",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "New MERS cases emerge in China after 11 years",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "China confirms first MERS cases since 2015, with one death",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "New MERS cases in China prompt WHO investigation",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "WHO Investigating Unexplained Cases of MERS in China",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "MERS coronavirus returns in China after 11 years: Symptoms, spread and risks explained",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "MERS symptoms explained as China confirms first case of virus since 2015, including one death",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "China tells WHO of first MERS cases since 2015, including death",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "China Reports Three MERS Cases, Including One Death",
+          "published_date": "2026-12-21"
+        },
+        {
+          "headline": "1 person killed, two infected in MERS outbreak in China - UPI.com",
+          "published_date": "2026-12-21T13:24:08+00:00"
+        },
+        {
+          "headline": "What to know about MERS cases in China after 1st cases reported in more than a...",
+          "published_date": "2026-12-21T17:24:08+00:00"
+        },
+        {
+          "headline": "China reports 3 Middle East respiratory syndrome (MERS) cases",
+          "published_date": "2026-12-21T21:24:08+00:00"
+        }
+      ],
+      "news_total": 23,
+      "logs": [
+        {
+          "log_date": "2026-12-21",
+          "summary": "China notified WHO of three laboratory-confirmed MERS-CoV infections, including one death, marking the country’s first reported MERS cases since 2015. The cases were reported in Xinjiang/Urumqi, and all patients were over 50 with underlying health conditions; no recent travel, camel contact, or link between patients has been established, leaving the source unclear. WHO is investigating, and monitored contacts have shown no abnormal health conditions.",
+          "news": [
+            {
+              "news_id": "43cc11a3b93c5d37afd113d1a15cfaa9",
+              "url": "https://www.msn.com/en-in/health/diseases-and-conditions/china-confirms-mers-outbreak-after-11-years-what-is-the-virus-how-dangerous-is-it/ar-AA2k1QE3?ocid=BingNewsVerp",
+              "headline": "China confirms MERS outbreak after 11 years: What is the virus & how dangerous is it?",
+              "body": "China notified the WHO on December 18 about three laboratory-confirmed MERS-CoV infections. All three patients were above 50 ...",
+              "published_date": "2026-12-21",
+              "outlet": "Business Today on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.2S_PXhqowNXreSct24F7fg"
+            },
+            {
+              "news_id": "6603e96a2e04530e97a11202999028a1",
+              "url": "https://www.msn.com/en-us/news/other/mers-cases-in-china-unusual-but-not-alarming-say-experts/ar-AA2k3qCw?ocid=BingNewsVerp",
+              "headline": "MERS cases in China unusual but not alarming, say experts",
+              "body": "By Jennifer Rigby LONDON, Dec 21 (Reuters) - Three cases of Middle East Respiratory Syndrome reported by China require ...",
+              "published_date": "2026-12-21",
+              "outlet": "Reuters on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.pXvKRcamX1SPl2ISVg6G0g"
+            },
+            {
+              "news_id": "f7b7d4b53abe50e1af5725930fdd9107",
+              "url": "https://www.msn.com/en-in/health/diseases-and-conditions/can-china-s-mers-outbreak-spread-globally/ar-AA2k3guy?ocid=BingNewsVerp",
+              "headline": "Can China's MERS outbreak spread globally?",
+              "body": "China reported three MERS-CoV cases in Urumqi, including one death; all patients had underlying conditions. Investigators ...",
+              "published_date": "2026-12-21",
+              "outlet": "The Economic Times on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.25pQMGRUBpNMKimKe_EVeg"
+            },
+            {
+              "news_id": "381baa45880e531e9eee92d43a2309a9",
+              "url": "https://outbreaknewstoday.substack.com/p/china-reports-3-middle-east-respiratory",
+              "headline": "China reports 3 Middle East respiratory syndrome (MERS) cases",
+              "body": "Beginning November 30, three patients were identified with pneumonia of unknown origin, according to Chinese officials.",
+              "published_date": "2026-12-21T21:24:08+00:00",
+              "outlet": "outbreaknewstoday.substack.com",
+              "image": "https://www.bing.com/th?id=ONUT.i3rMhWTYVAaYRupDOOmxkw"
+            },
+            {
+              "news_id": "ddc40f3fd33754b79d930e35b5d5149d",
+              "url": "https://www.yahoo.com/news/science/articles/china-reports-first-mers-cases-203529880.html",
+              "headline": "China confirms first MERS cases since 2015, one dead as mystery deepens",
+              "body": "None of the three MERS patients reported recent travel or contact with camels or known cases, leaving the source unclear.",
+              "published_date": "2026-12-20",
+              "outlet": "NEWSWEEK · via Yahoo News",
+              "image": "https://media.zenfs.com/en/newsweek_sports_200/f6381e9c4b194ae475631778981d87c1.jpg"
+            },
+            {
+              "news_id": "17220d0402a1542cb57bf1ee4c5ac207",
+              "url": "https://www.yahoo.com/news/world/articles/three-mers-cases-one-death-104818525.html",
+              "headline": "Three MERS cases with one death in China's Xinjiang region",
+              "body": "Three cases of the MERS respiratory disease have been confirmed in north-western China, and a 79-year-old female patient has died, state news agency Xinhua reported, citing health authorities in the c...",
+              "published_date": "2026-12-21",
+              "outlet": "Yahoo",
+              "image": "https://www.bing.com/th?id=ONUT.uiQaePjdgEdAarJB6sZzuA"
+            },
+            {
+              "news_id": "7a2686ebfd955e59ba44fb9194ade7c1",
+              "url": "https://www.yahoo.com/news/science/articles/says-source-china-deadly-mers-112046979.html",
+              "headline": "WHO Says Source Of China’s Deadly MERS Cases Remains Mystery—Here’s What To Know",
+              "body": "Health authorities have been unable to establish a link between the three patients or identify how they contracted the deadly virus.",
+              "published_date": "2026-12-21",
+              "outlet": "Forbes · via Yahoo News",
+              "image": "https://media.zenfs.com/en/forbes_staff_375/591cade4ae38a39fa4f0e75458738751.jpg_up.jpg"
+            },
+            {
+              "news_id": "2997587c197a5f13a5b2b4219cd807ff",
+              "url": "https://www.msn.com/en-in/news/other/china-reports-three-mers-coronavirus-cases-is-it-a-pandemic-risk-what-who-says/ar-AA2k0EL3?ocid=BingNewsVerp",
+              "headline": "China reports three MERS coronavirus cases: Is it a pandemic risk? What WHO says",
+              "body": "Contacts remaining under observation show no abnormal health conditions. Officials are still investigating potential sources ...",
+              "published_date": "2026-12-21",
+              "outlet": "NDTV Profit on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.MZSxI89zs7pNLzjcHPDC-w"
+            },
+            {
+              "news_id": "91693b4fee735c848d78e2429fab5345",
+              "url": "https://www.msn.com/en-in/news/other/mers-coronavirus-china-reports-first-three-cases-in-11-years-including-one-death-investigations-ongoing/ar-AA2k22jV?ocid=BingNewsVerp",
+              "headline": "MERS coronavirus: China reports first three cases in 11 years, including one death; investigations ongoing",
+              "body": "China has reported its first three MERS-coronavirus cases in 11 years, including one death, to the WHO as investigations into ...",
+              "published_date": "2026-12-21",
+              "outlet": "India.com on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.NIhwcIICq4FI4kRAPI3cYA"
+            },
+            {
+              "news_id": "edadcb8afe755b85954b522f8ead1f64",
+              "url": "https://www.msn.com/en-in/health/diseases-and-conditions/what-is-mers-china-confirms-three-cases-of-the-virus-for-the-first-time-since-2015/ar-AA2k2VIF?ocid=BingNewsVerp",
+              "headline": "What is MERS? China confirms three cases of the virus for the first time since 2015",
+              "body": "All three patients were over 50 and had underlying health conditions, with one death reported among them, according to ...",
+              "published_date": "2026-12-21",
+              "outlet": "Euronews on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.u-gmf6NX4LpZ0b4Mhbr5BA"
+            },
+            {
+              "news_id": "5e97717ba1ec5e41a48b23e9495ce9f1",
+              "url": "https://www.msn.com/en-in/health/diseases-and-conditions/china-reports-first-mers-cases-since-2015-with-3-infections-and-one-death-who-begins-probe/ar-AA2k47ff?ocid=BingNewsVerp",
+              "headline": "China reports first MERS cases since 2015, with 3 infections and one death; WHO begins probe",
+              "body": "The World Health Organisation (WHO) said investigations were under way after China confirmed three cases of Middle East ...",
+              "published_date": "2026-12-21",
+              "outlet": "The New Indian Express on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.6oddAqxilzIbX_HLJAQwmA"
+            },
+            {
+              "news_id": "6f25c28ac4815b019f709c3e2c34c3a5",
+              "url": "https://www.msn.com/en-in/health/diseases-and-conditions/mers-in-china-how-it-spreads-who-is-at-risk-and-should-you-worry/ar-AA2k20ZM?ocid=BingNewsVerp",
+              "headline": "MERS in China: How it spreads, who is at risk and should you worry?",
+              "body": "China has recently confirmed three cases of Middle East Respiratory Syndrome (MERS) with one fatality making the country’s ...",
+              "published_date": "2026-12-21",
+              "outlet": "Onlymyhealth on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.Atw6czi_FtnWpZcvfHfGPg"
+            },
+            {
+              "news_id": "954a02ad283c50ab8205ad1b7da2b353",
+              "url": "https://www.upi.com/Top_News/World-News/2026/12/21/MERS/3851797853946/",
+              "headline": "1 person killed, two infected in MERS outbreak in China - UPI.com",
+              "body": "China's first cases of Middle East respiratory syndrome (MERS) since 2015 have killed a 73-year-old...",
+              "published_date": "2026-12-21T13:24:08+00:00",
+              "outlet": "UPI",
+              "image": "https://s.yimg.com/bo/6a2faade-99bf-5e50-9c91-5681b37f908b_1797861590611.jpg"
+            },
+            {
+              "news_id": "8d442d21f4ce518bb1b0deff262c95d0",
+              "url": "https://www.msn.com/en-in/news/other/new-mers-cases-emerge-in-china-after-11-years/ar-AA2k3dLG?ocid=BingNewsVerp",
+              "headline": "New MERS cases emerge in China after 11 years",
+              "body": "MERS Virus Resurfaces in China After nearly 11 years, new cases of Middle East Respiratory Syndrome (MERS) have been reported ...",
+              "published_date": "2026-12-21",
+              "outlet": "Newspoint on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.gfrMLfx5potTtIj03-6RQg"
+            },
+            {
+              "news_id": "97e281fe90285fb5a6b4751009ad52cc",
+              "url": "https://www.msn.com/en-us/news/other/china-confirms-first-mers-cases-since-2015-with-one-death/ar-AA2jZOId?ocid=BingNewsVerp",
+              "headline": "China confirms first MERS cases since 2015, with one death",
+              "body": "China confirms first MERS cases since 2015, with one death ...",
+              "published_date": "2026-12-21",
+              "outlet": "CNN on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.Bd0ukq-UVzfz4Lyjs1M9qA"
+            },
+            {
+              "news_id": "13082624468d561b861b32ae637ad9d9",
+              "url": "https://www.yahoo.com/news/world/articles/mers-cases-china-prompt-investigation-192657427.html",
+              "headline": "New MERS cases in China prompt WHO investigation",
+              "body": "MERS is a rare but dangerous viral illness that chiefly spreads from infected camels to people.",
+              "published_date": "2026-12-21",
+              "outlet": "NewsNation · via Yahoo News",
+              "image": "https://media.zenfs.com/en/newsnation_articles_600/d97e51bde53b4f68b63bc00f1e17741e.jpg_up.jpg"
+            },
+            {
+              "news_id": "4b1f71db228751c183f8442b30c62f7f",
+              "url": "https://gizmodo.com/mysterious-outbreak-of-mers-in-china-kills-one-who-reports-2000854676",
+              "headline": "WHO Investigating Unexplained Cases of MERS in China",
+              "body": "Three cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection have recently been documented in China, including one death.",
+              "published_date": "2026-12-21",
+              "outlet": "Gizmodo",
+              "image": "https://www.bing.com/th?id=ONUT.pll3XdT8haSA0P8W7clYKg"
+            },
+            {
+              "news_id": "f5cfc3166aaa5e689e4769221cec7209",
+              "url": "https://www.msn.com/en-in/health/diseases-and-conditions/mers-coronavirus-returns-in-china-after-11-years-symptoms-spread-and-risks-explained/ar-AA2k2J2y?ocid=BingNewsVerp",
+              "headline": "MERS coronavirus returns in China after 11 years: Symptoms, spread and risks explained",
+              "body": "China has confirmed three cases of Middle East respiratory syndrome in Xinjiang, including one death, marking its first ...",
+              "published_date": "2026-12-21",
+              "outlet": "Asianet Newsable on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.6lwgu-7tmQPqJmGO3nt74Q"
+            },
+            {
+              "news_id": "9d7331c400d55ff38ffbb7a49a5922e1",
+              "url": "https://www.applevalleynewsnow.com/news/health/china-confirms-first-mers-cases-since-2015-with-one-death/article_1c7f1f6c-43ac-5641-af19-fc8b6273d123.html",
+              "headline": "China confirms first MERS cases since 2015, with one death",
+              "body": "(CNN) — China confirmed three cases of Middle East respiratory syndrome (MERS) on Friday in the northwestern region of Xinjiang, the nation’s first since 2015, with one death of an",
+              "published_date": "2026-12-20",
+              "outlet": "Apple Valley News Now",
+              "image": "https://s.yimg.com/bo/00f03264-2ad5-5800-b707-4e98566deba3_1796653786248.png.cf.jpg"
+            },
+            {
+              "news_id": "d74fd96f7d7b56b5998ff7e0a588d00f",
+              "url": "https://www.unilad.com/news/health/china-first-case-mers-virus-one-death-077790-20261221",
+              "headline": "MERS symptoms explained as China confirms first case of virus since 2015, including one death",
+              "body": "Health officials have confirmed three new cases of Middle East respiratory syndrome coronavirus in China.",
+              "published_date": "2026-12-21",
+              "outlet": "UNILAD",
+              "image": "https://s.yimg.com/bo/fd4d204b-918f-5b49-a5a0-5301b9d07a70_1797865607680.jpg"
+            },
+            {
+              "news_id": "df1f518f73dd5e70a860bb5127f76936",
+              "url": "https://www.yahoo.com/news/world/articles/china-tells-first-mers-cases-051026908.html",
+              "headline": "China tells WHO of first MERS cases since 2015, including death",
+              "body": "China told the World Health Organization it had confirmed three cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, the global body said on Sunday.The glob...",
+              "published_date": "2026-12-21",
+              "outlet": "AFP · via Yahoo News",
+              "image": "https://media.zenfs.com/en/afp.com/5035ef2e69033790cc0fcd6586d82ee3.jpg_up.jpg"
+            },
+            {
+              "news_id": "a4de3fbddd5257b5b37a966cc2238538",
+              "url": "https://vinnews.com/2026/12/21/china-reports-three-mers-cases-including-one-death/",
+              "headline": "China Reports Three MERS Cases, Including One Death",
+              "body": "BEIJING (VINnews) — Chinese health authorities have reported three confirmed cases of Middle East respiratory syndrome (MERS), including one death, in the northwestern city of Urumqi, prompting an investigation into the source of the infect…",
+              "published_date": "2026-12-21",
+              "outlet": "VINnews",
+              "image": "https://www.bing.com/th?id=ONUT.7bk5fcgb2ftbhoB-Ajx4Pw"
+            },
+            {
+              "news_id": "c22e8551f08657fa92ce04ee51e8a529",
+              "url": "https://abcnews.com/Health/mers-cases-china-after-1st-cases-reported-decade/story",
+              "headline": "What to know about MERS cases in China after 1st cases reported in more than a...",
+              "body": "The World Health Organization said on Sunday that China is reporting its first cases of Middle East...",
+              "published_date": "2026-12-21T17:24:08+00:00",
+              "outlet": "ABC News",
+              "image": "https://s.yimg.com/bo/0bb60f2d-31cd-52c5-9a00-7744b060b7b8_1797875348333.jpg"
             }
           ]
         }
