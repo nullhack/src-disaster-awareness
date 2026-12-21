@@ -2,32 +2,8 @@
   "schema_version": "1.6",
   "window": 7,
   "bucket": "day",
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "series": [
-    {
-      "date": "2026-12-14",
-      "sev": {
-        "CRITICAL": {
-          "e": 0,
-          "n": 0
-        },
-        "HIGH": {
-          "e": 0,
-          "n": 0
-        },
-        "MEDIUM": {
-          "e": 0,
-          "n": 0
-        },
-        "LOW": {
-          "e": 0,
-          "n": 0
-        }
-      },
-      "type": {},
-      "disease": {},
-      "region": {}
-    },
     {
       "date": "2026-12-15",
       "sev": {
@@ -226,6 +202,97 @@
     },
     {
       "date": "2026-12-20",
+      "sev": {
+        "CRITICAL": {
+          "e": 2,
+          "n": 3984
+        },
+        "HIGH": {
+          "e": 5,
+          "n": 1370
+        },
+        "MEDIUM": {
+          "e": 6,
+          "n": 16
+        },
+        "LOW": {
+          "e": 3,
+          "n": 56
+        }
+      },
+      "type": {
+        "Disease": {
+          "e": 5,
+          "n": 1363
+        },
+        "Drought": {
+          "e": 1,
+          "n": 23
+        },
+        "Conflict": {
+          "e": 1,
+          "n": 3915
+        },
+        "El Niño": {
+          "e": 1,
+          "n": 15
+        },
+        "Monsoon": {
+          "e": 1,
+          "n": 18
+        },
+        "Earthquake": {
+          "e": 7,
+          "n": 92
+        }
+      },
+      "disease": {
+        "Ebola": {
+          "e": 2,
+          "n": 1356
+        },
+        "Mpox": {
+          "e": 1,
+          "n": 3
+        },
+        "Yellow Fever": {
+          "e": 1,
+          "n": 3
+        }
+      },
+      "region": {
+        "Africa": {
+          "e": 3,
+          "n": 1359
+        },
+        "Unknown": {
+          "e": 2,
+          "n": 24
+        },
+        "Asia": {
+          "e": 5,
+          "n": 4013
+        },
+        "South-Eastern Asia": {
+          "e": 1,
+          "n": 15
+        },
+        "Europe": {
+          "e": 2,
+          "n": 6
+        },
+        "Global": {
+          "e": 1,
+          "n": 1
+        },
+        "Americas": {
+          "e": 2,
+          "n": 8
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
       "sev": {
         "CRITICAL": {
           "e": 2,
