@@ -1,33 +1,32 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-19",
-  "generated_at": "2026-12-21T21:45:21Z",
+  "generated_at": "2026-12-22T07:40:10Z",
   "as_of": "2026-12-19",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 4,
+    "reportable_total": 3,
     "new_today": 2,
     "critical": 0,
     "high": 2,
-    "medium": 2,
+    "medium": 1,
     "low": 0,
-    "disease_outbreaks": 2,
+    "disease_outbreaks": 1,
     "countries_affected": 2,
-    "news_total": 6,
+    "news_total": 5,
     "max_magnitude": 5.7,
     "by_severity": {
       "CRITICAL": 0,
       "HIGH": 2,
-      "MEDIUM": 2,
+      "MEDIUM": 1,
       "LOW": 0
     },
     "by_type": {
-      "Disease": 2,
-      "Earthquake": 2
+      "Earthquake": 2,
+      "Disease": 1
     },
     "by_region": {
-      "Global": 1,
       "Unknown": 1,
       "Europe": 1,
       "Asia": 1
@@ -54,98 +53,6 @@
     }
   ],
   "incidents": [
-    {
-      "incident_id": "20261215-XX-DI",
-      "tree_id": "a787f0cb552a457cb66caa9ea57dd39a",
-      "canonical_name": "WHO’s Global 2026-12-15",
-      "summary": "",
-      "country": "",
-      "iso2": "XX",
-      "lat": null,
-      "lon": null,
-      "country_group": "C",
-      "region": "Global",
-      "incident_type": "Disease",
-      "incident_category": "Biological",
-      "is_disease": true,
-      "severity": "MEDIUM",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": null,
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": null,
-      "event_date": "2026-12-15",
-      "first_reported_date": "2026-12-15",
-      "last_updated_date": "2026-12-18",
-      "days_since_event": 6,
-      "source_count": 1,
-      "should_report": false,
-      "search_keys": [
-        "WHO’s update 2026"
-      ],
-      "sources": {
-        "who_don": 1,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 1
-      },
-      "source_links": [
-        {
-          "type": "WHO",
-          "label": "WHO’s Global 2026-12-15",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-          "meta": "",
-          "date": "2026-12-15"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "WHO’s Global 2026-12-15",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-          "source": "WHO",
-          "date": "2026-12-15",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-          "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-          "source": "NPR",
-          "date": "2026-12-18",
-          "reason": "News"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-          "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-          "outlet": "NPR",
-          "published_date": "2026-12-18"
-        }
-      ],
-      "news_total": 1,
-      "logs": [],
-      "logs_total": 0
-    },
     {
       "incident_id": "20261216-XX-EQ",
       "tree_id": "20a9a7492f3a46329822a8f4c704c4b9",
@@ -175,7 +82,7 @@
       "event_date": "2026-12-16",
       "first_reported_date": "2026-12-16",
       "last_updated_date": "2026-12-17",
-      "days_since_event": 5,
+      "days_since_event": 6,
       "source_count": 1,
       "should_report": true,
       "search_keys": [],
@@ -265,7 +172,7 @@
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
       "last_updated_date": "2026-12-19",
-      "days_since_event": 3,
+      "days_since_event": 4,
       "source_count": 1,
       "should_report": true,
       "search_keys": [
@@ -346,15 +253,6 @@
           "summary": "Germany reported five cases of mpox clade Ia in Hamburg and Schleswig-Holstein, marking the first detections of this clade in the country. WHO was notified of the cases and has said additional infections cannot be excluded, while one report links the cases to heterosexual contact.",
           "news": [
             {
-              "news_id": "f2b8c29f3b0659f7911b025624377582",
-              "url": "https://medvestnik.ru/content/news/voz-ocenila-ugrozu-vspyshki-ospy-obezyan-klady-ia-v-germanii.html",
-              "headline": "ВОЗ оценила угрозу вспышки оспы обезьян клады Ia в Германии",
-              "body": "Власти Германии сообщили о выявлении пяти случаев оспы обезьян вирулентной клады Ia. В ВОЗ не исключают новых случаев заражения.",
-              "published_date": "2026-12-19",
-              "outlet": "Медвестник",
-              "image": "https://www.bing.com/th?id=ONUT.FaqNn9D-DbMgob7fFF43Ag"
-            },
-            {
               "news_id": "2a69156e0ba5543e8b083fe9e2fb3075",
               "url": "https://www.notizie.it/en/Five-cases-in-Germany-linked-to-heterosexual-contacts/",
               "headline": "Mpox: Five cases in Germany linked to heterosexual contact",
@@ -362,6 +260,15 @@
               "published_date": "2026-12-19T05:35:39+00:00",
               "outlet": "Notizie.it",
               "image": "https://www.bing.com/th?id=ONUT.9QMBic2lfeUzepZHm0tzbg"
+            },
+            {
+              "news_id": "f2b8c29f3b0659f7911b025624377582",
+              "url": "https://medvestnik.ru/content/news/voz-ocenila-ugrozu-vspyshki-ospy-obezyan-klady-ia-v-germanii.html",
+              "headline": "ВОЗ оценила угрозу вспышки оспы обезьян клады Ia в Германии",
+              "body": "Власти Германии сообщили о выявлении пяти случаев оспы обезьян вирулентной клады Ia. В ВОЗ не исключают новых случаев заражения.",
+              "published_date": "2026-12-19",
+              "outlet": "Медвестник",
+              "image": "https://www.bing.com/th?id=ONUT.FaqNn9D-DbMgob7fFF43Ag"
             },
             {
               "news_id": "c7d36e422a495e03bff5e3f973fb2884",
@@ -406,7 +313,7 @@
       "event_date": "2026-12-19",
       "first_reported_date": "2026-12-19",
       "last_updated_date": "2026-12-19",
-      "days_since_event": 2,
+      "days_since_event": 3,
       "source_count": 1,
       "should_report": true,
       "search_keys": [

@@ -1,130 +1,36 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-18",
-  "generated_at": "2026-12-21T21:45:21Z",
+  "generated_at": "2026-12-22T07:40:10Z",
   "as_of": "2026-12-18",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 2,
-    "new_today": 1,
+    "reportable_total": 1,
+    "new_today": 0,
     "critical": 0,
     "high": 1,
-    "medium": 1,
+    "medium": 0,
     "low": 0,
-    "disease_outbreaks": 1,
+    "disease_outbreaks": 0,
     "countries_affected": 0,
-    "news_total": 2,
+    "news_total": 1,
     "max_magnitude": 5.7,
     "by_severity": {
       "CRITICAL": 0,
       "HIGH": 1,
-      "MEDIUM": 1,
+      "MEDIUM": 0,
       "LOW": 0
     },
     "by_type": {
-      "Disease": 1,
       "Earthquake": 1
     },
     "by_region": {
-      "Global": 1,
       "Unknown": 1
     }
   },
   "by_country": [],
   "incidents": [
-    {
-      "incident_id": "20261215-XX-DI",
-      "tree_id": "a787f0cb552a457cb66caa9ea57dd39a",
-      "canonical_name": "WHO’s Global 2026-12-15",
-      "summary": "",
-      "country": "",
-      "iso2": "XX",
-      "lat": null,
-      "lon": null,
-      "country_group": "C",
-      "region": "Global",
-      "incident_type": "Disease",
-      "incident_category": "Biological",
-      "is_disease": true,
-      "severity": "MEDIUM",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": null,
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": null,
-      "event_date": "2026-12-15",
-      "first_reported_date": "2026-12-15",
-      "last_updated_date": "2026-12-18",
-      "days_since_event": 6,
-      "source_count": 1,
-      "should_report": false,
-      "search_keys": [
-        "WHO’s update 2026"
-      ],
-      "sources": {
-        "who_don": 1,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 1
-      },
-      "source_links": [
-        {
-          "type": "WHO",
-          "label": "WHO’s Global 2026-12-15",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-          "meta": "",
-          "date": "2026-12-15"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "WHO’s Global 2026-12-15",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-          "source": "WHO",
-          "date": "2026-12-15",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-          "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-          "source": "NPR",
-          "date": "2026-12-18",
-          "reason": "News"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-          "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-          "outlet": "NPR",
-          "published_date": "2026-12-18"
-        }
-      ],
-      "news_total": 1,
-      "logs": [],
-      "logs_total": 0
-    },
     {
       "incident_id": "20261216-XX-EQ",
       "tree_id": "20a9a7492f3a46329822a8f4c704c4b9",
@@ -154,7 +60,7 @@
       "event_date": "2026-12-16",
       "first_reported_date": "2026-12-16",
       "last_updated_date": "2026-12-17",
-      "days_since_event": 5,
+      "days_since_event": 6,
       "source_count": 1,
       "should_report": true,
       "search_keys": [],

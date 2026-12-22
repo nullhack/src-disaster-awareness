@@ -2,63 +2,8 @@
   "schema_version": "1.6",
   "window": 3,
   "bucket": "day",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "series": [
-    {
-      "date": "2026-12-19",
-      "sev": {
-        "CRITICAL": {
-          "e": 0,
-          "n": 0
-        },
-        "HIGH": {
-          "e": 2,
-          "n": 4
-        },
-        "MEDIUM": {
-          "e": 2,
-          "n": 2
-        },
-        "LOW": {
-          "e": 0,
-          "n": 0
-        }
-      },
-      "type": {
-        "Disease": {
-          "e": 2,
-          "n": 4
-        },
-        "Earthquake": {
-          "e": 2,
-          "n": 2
-        }
-      },
-      "disease": {
-        "Mpox": {
-          "e": 1,
-          "n": 3
-        }
-      },
-      "region": {
-        "Global": {
-          "e": 1,
-          "n": 1
-        },
-        "Unknown": {
-          "e": 1,
-          "n": 1
-        },
-        "Europe": {
-          "e": 1,
-          "n": 3
-        },
-        "Asia": {
-          "e": 1,
-          "n": 1
-        }
-      }
-    },
     {
       "date": "2026-12-20",
       "sev": {
@@ -71,8 +16,8 @@
           "n": 4
         },
         "MEDIUM": {
-          "e": 6,
-          "n": 16
+          "e": 5,
+          "n": 15
         },
         "LOW": {
           "e": 1,
@@ -89,16 +34,16 @@
           "n": 13
         },
         "Disease": {
-          "e": 3,
-          "n": 7
+          "e": 2,
+          "n": 6
         }
       },
       "disease": {
-        "Mpox": {
+        "Yellow Fever": {
           "e": 1,
           "n": 3
         },
-        "Yellow Fever": {
+        "Mpox": {
           "e": 1,
           "n": 3
         }
@@ -111,10 +56,6 @@
         "Europe": {
           "e": 2,
           "n": 6
-        },
-        "Global": {
-          "e": 1,
-          "n": 1
         },
         "Unknown": {
           "e": 1,
@@ -134,34 +75,113 @@
       "date": "2026-12-21",
       "sev": {
         "CRITICAL": {
-          "e": 2,
-          "n": 3999
+          "e": 0,
+          "n": 0
         },
         "HIGH": {
-          "e": 5,
-          "n": 1393
+          "e": 3,
+          "n": 1318
         },
         "MEDIUM": {
-          "e": 7,
-          "n": 39
+          "e": 5,
+          "n": 15
         },
         "LOW": {
-          "e": 3,
-          "n": 66
+          "e": 2,
+          "n": 34
         }
       },
       "type": {
         "Disease": {
+          "e": 3,
+          "n": 1320
+        },
+        "El Niño": {
+          "e": 1,
+          "n": 16
+        },
+        "Monsoon": {
+          "e": 1,
+          "n": 18
+        },
+        "Earthquake": {
+          "e": 5,
+          "n": 13
+        }
+      },
+      "disease": {
+        "Ebola": {
+          "e": 1,
+          "n": 1314
+        },
+        "Yellow Fever": {
+          "e": 1,
+          "n": 3
+        },
+        "Mpox": {
+          "e": 1,
+          "n": 3
+        }
+      },
+      "region": {
+        "Africa": {
+          "e": 2,
+          "n": 1317
+        },
+        "South-Eastern Asia": {
+          "e": 1,
+          "n": 16
+        },
+        "Asia": {
+          "e": 2,
+          "n": 19
+        },
+        "Europe": {
+          "e": 2,
+          "n": 6
+        },
+        "Unknown": {
+          "e": 1,
+          "n": 1
+        },
+        "Americas": {
+          "e": 2,
+          "n": 8
+        }
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "sev": {
+        "CRITICAL": {
+          "e": 2,
+          "n": 4008
+        },
+        "HIGH": {
           "e": 6,
-          "n": 1399
+          "n": 1411
+        },
+        "MEDIUM": {
+          "e": 9,
+          "n": 337
+        },
+        "LOW": {
+          "e": 2,
+          "n": 34
+        }
+      },
+      "type": {
+        "Disease": {
+          "e": 8,
+          "n": 1669
         },
         "Drought": {
           "e": 1,
-          "n": 32
+          "n": 39
         },
         "Conflict": {
           "e": 1,
-          "n": 3929
+          "n": 3935
         },
         "El Niño": {
           "e": 1,
@@ -173,35 +193,43 @@
         },
         "Earthquake": {
           "e": 7,
-          "n": 103
+          "n": 113
         }
       },
       "disease": {
         "Ebola": {
           "e": 2,
-          "n": 1369
+          "n": 1373
+        },
+        "Yellow Fever": {
+          "e": 1,
+          "n": 3
         },
         "Mpox": {
           "e": 1,
           "n": 3
         },
-        "Yellow Fever": {
+        "Nipah": {
           "e": 1,
-          "n": 3
+          "n": 7
         }
       },
       "region": {
+        "Global": {
+          "e": 2,
+          "n": 249
+        },
         "Africa": {
           "e": 3,
-          "n": 1372
+          "n": 1376
         },
         "Unknown": {
           "e": 2,
-          "n": 33
+          "n": 40
         },
         "Asia": {
-          "e": 6,
-          "n": 4061
+          "e": 7,
+          "n": 4095
         },
         "South-Eastern Asia": {
           "e": 1,
@@ -210,10 +238,6 @@
         "Europe": {
           "e": 2,
           "n": 6
-        },
-        "Global": {
-          "e": 1,
-          "n": 1
         },
         "Americas": {
           "e": 2,
