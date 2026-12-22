@@ -1,47 +1,37 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-19",
-  "generated_at": "2026-12-22T07:40:10Z",
+  "generated_at": "2026-12-22T19:57:49Z",
   "as_of": "2026-12-19",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 3,
-    "new_today": 2,
+    "reportable_total": 2,
+    "new_today": 1,
     "critical": 0,
     "high": 2,
-    "medium": 1,
+    "medium": 0,
     "low": 0,
     "disease_outbreaks": 1,
-    "countries_affected": 2,
-    "news_total": 5,
+    "countries_affected": 1,
+    "news_total": 4,
     "max_magnitude": 5.7,
     "by_severity": {
       "CRITICAL": 0,
       "HIGH": 2,
-      "MEDIUM": 1,
+      "MEDIUM": 0,
       "LOW": 0
     },
     "by_type": {
-      "Earthquake": 2,
+      "Earthquake": 1,
       "Disease": 1
     },
     "by_region": {
       "Unknown": 1,
-      "Europe": 1,
-      "Asia": 1
+      "Europe": 1
     }
   },
   "by_country": [
-    {
-      "country": "Indonesia",
-      "count": 1,
-      "max_sev_rank": 2,
-      "iso2": "ID",
-      "region": "Asia",
-      "country_group": "A",
-      "max_severity": "MEDIUM"
-    },
     {
       "country": "Germany",
       "count": 1,
@@ -253,15 +243,6 @@
           "summary": "Germany reported five cases of mpox clade Ia in Hamburg and Schleswig-Holstein, marking the first detections of this clade in the country. WHO was notified of the cases and has said additional infections cannot be excluded, while one report links the cases to heterosexual contact.",
           "news": [
             {
-              "news_id": "2a69156e0ba5543e8b083fe9e2fb3075",
-              "url": "https://www.notizie.it/en/Five-cases-in-Germany-linked-to-heterosexual-contacts/",
-              "headline": "Mpox: Five cases in Germany linked to heterosexual contact",
-              "body": "Five cases of Mpox clade Ia have been reported in Germany, in Hamburg and Schleswig-Holstein. What is known and what remains ...",
-              "published_date": "2026-12-19T05:35:39+00:00",
-              "outlet": "Notizie.it",
-              "image": "https://www.bing.com/th?id=ONUT.9QMBic2lfeUzepZHm0tzbg"
-            },
-            {
               "news_id": "f2b8c29f3b0659f7911b025624377582",
               "url": "https://medvestnik.ru/content/news/voz-ocenila-ugrozu-vspyshki-ospy-obezyan-klady-ia-v-germanii.html",
               "headline": "ВОЗ оценила угрозу вспышки оспы обезьян клады Ia в Германии",
@@ -269,6 +250,15 @@
               "published_date": "2026-12-19",
               "outlet": "Медвестник",
               "image": "https://www.bing.com/th?id=ONUT.FaqNn9D-DbMgob7fFF43Ag"
+            },
+            {
+              "news_id": "2a69156e0ba5543e8b083fe9e2fb3075",
+              "url": "https://www.notizie.it/en/Five-cases-in-Germany-linked-to-heterosexual-contacts/",
+              "headline": "Mpox: Five cases in Germany linked to heterosexual contact",
+              "body": "Five cases of Mpox clade Ia have been reported in Germany, in Hamburg and Schleswig-Holstein. What is known and what remains ...",
+              "published_date": "2026-12-19T05:35:39+00:00",
+              "outlet": "Notizie.it",
+              "image": "https://www.bing.com/th?id=ONUT.9QMBic2lfeUzepZHm0tzbg"
             },
             {
               "news_id": "c7d36e422a495e03bff5e3f973fb2884",
@@ -283,99 +273,6 @@
         }
       ],
       "logs_total": 1
-    },
-    {
-      "incident_id": "20261219-ID-EQ",
-      "tree_id": "0f2668713b224205ac2a2b756e66af2a",
-      "canonical_name": "Earthquake M5.7 Masohi, Indonesia 2026-12-19",
-      "summary": "",
-      "country": "Indonesia",
-      "iso2": "ID",
-      "lat": -5.059,
-      "lon": 130.4188,
-      "country_group": "A",
-      "region": "Asia",
-      "incident_type": "Earthquake",
-      "incident_category": "Natural",
-      "is_disease": false,
-      "severity": "MEDIUM",
-      "priority": "MEDIUM",
-      "priority_rank": 2,
-      "pandemic_potential": null,
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "country",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": null,
-      "event_date": "2026-12-19",
-      "first_reported_date": "2026-12-19",
-      "last_updated_date": "2026-12-19",
-      "days_since_event": 3,
-      "source_count": 1,
-      "should_report": true,
-      "search_keys": [
-        "Indonesia Earthquake latest 2026",
-        "Indonesia Earthquake 2026"
-      ],
-      "sources": {
-        "who_don": 0,
-        "usgs": 1,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 1
-      },
-      "source_links": [
-        {
-          "type": "USGS",
-          "label": "M 5.7 - 252 km SE of Masohi, Indonesia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
-          "meta": "10 km depth",
-          "date": "2026-12-19"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "M 5.7 - 252 km SE of Masohi, Indonesia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
-          "source": "USGS",
-          "date": "2026-12-19",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "इंडोनेशिया में 5.7 तीव्रता का भूकंप | टीएनपी न्यूज़",
-          "url": "https://tnpnews.in/world/57magnitude-earthquake-indonesia-epicenter-252-km-southeast-masohi-35294",
-          "source": "tnpnews",
-          "date": "2026-12-19",
-          "reason": "News"
-        }
-      ],
-      "physical": {
-        "max_magnitude": 5.7,
-        "max_depth_km": 10.0,
-        "place": "252 km SE of Masohi, Indonesia",
-        "felt": null,
-        "sig": 500,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "इंडोनेशिया में 5.7 तीव्रता का भूकंप | टीएनपी न्यूज़",
-          "url": "https://tnpnews.in/world/57magnitude-earthquake-indonesia-epicenter-252-km-southeast-masohi-35294",
-          "outlet": "tnpnews",
-          "published_date": "2026-12-19"
-        }
-      ],
-      "news_total": 1,
-      "logs": [],
-      "logs_total": 0
     }
   ]
 }
