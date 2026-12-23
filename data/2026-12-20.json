@@ -1,50 +1,38 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-20",
-  "generated_at": "2026-12-22T19:57:49Z",
+  "generated_at": "2026-12-23T07:27:12Z",
   "as_of": "2026-12-20",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 7,
-    "new_today": 5,
+    "reportable_total": 5,
+    "new_today": 3,
     "critical": 0,
     "high": 2,
-    "medium": 4,
-    "low": 1,
-    "disease_outbreaks": 2,
-    "countries_affected": 6,
-    "news_total": 36,
+    "medium": 3,
+    "low": 0,
+    "disease_outbreaks": 1,
+    "countries_affected": 4,
+    "news_total": 15,
     "max_magnitude": 5.7,
     "by_severity": {
       "CRITICAL": 0,
       "HIGH": 2,
-      "MEDIUM": 4,
-      "LOW": 1
+      "MEDIUM": 3,
+      "LOW": 0
     },
     "by_type": {
-      "Monsoon": 1,
       "Earthquake": 4,
-      "Disease": 2
+      "Disease": 1
     },
     "by_region": {
-      "Asia": 1,
       "Europe": 2,
       "Unknown": 1,
-      "Americas": 2,
-      "Africa": 1
+      "Americas": 2
     }
   },
   "by_country": [
-    {
-      "country": "Malaysia",
-      "count": 1,
-      "max_sev_rank": 1,
-      "iso2": "MY",
-      "region": "Asia",
-      "country_group": "A",
-      "max_severity": "LOW"
-    },
     {
       "country": "Russia",
       "count": 1,
@@ -60,15 +48,6 @@
       "max_sev_rank": 2,
       "iso2": "US",
       "region": "Americas",
-      "country_group": "C",
-      "max_severity": "MEDIUM"
-    },
-    {
-      "country": "Burkina Faso",
-      "count": 1,
-      "max_sev_rank": 2,
-      "iso2": "BF",
-      "region": "Africa",
       "country_group": "C",
       "max_severity": "MEDIUM"
     },
@@ -92,227 +71,6 @@
     }
   ],
   "incidents": [
-    {
-      "incident_id": "20261023-MY-MS",
-      "tree_id": "85a1b2c3d4e5f60718293a4b5c6d7e8f",
-      "canonical_name": "Northeast Monsoon — Malaysia",
-      "summary": "Government agencies nationwide have been urged to strengthen operational preparedness and cybersecurity measures to ensure uninterrupted public services. The call, reported from Kuching, links monsoon readiness with cybersecurity resilience.",
-      "country": "Malaysia",
-      "iso2": "MY",
-      "lat": 4.2,
-      "lon": 109.7,
-      "country_group": "A",
-      "region": "Asia",
-      "incident_type": "Monsoon",
-      "incident_category": "Natural",
-      "is_disease": false,
-      "severity": "LOW",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": null,
-      "event_status": "monitoring",
-      "extended_monitoring": true,
-      "scope": "country",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "monitoring",
-      "tracking_window_days": 365,
-      "disease_name": null,
-      "event_date": "2026-10-23",
-      "first_reported_date": "2026-10-23",
-      "last_updated_date": "2026-12-20",
-      "days_since_event": 60,
-      "source_count": 1,
-      "should_report": false,
-      "search_keys": [
-        "Malaysia Monsoon latest 2026",
-        "Malaysia Monsoon 2026"
-      ],
-      "sources": {
-        "who_don": 0,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 18
-      },
-      "source_links": [],
-      "key_links": [
-        {
-          "kind": "news",
-          "label": "Johor identifies 337 flood hotspots ahead of Northeast Monsoon, says state top cop",
-          "url": "https://www.msn.com/en-my/news/national/johor-identifies-337-flood-hotspots-ahead-of-northeast-monsoon-says-state-top-cop/ar-AA2iv7Vq?ocid=BingNewsVerp",
-          "source": "The Star on MSN",
-          "date": "2026-12-01",
-          "reason": "Related article"
-        },
-        {
-          "kind": "news",
-          "label": "Government Agencies Urged To Strengthen Monsoon Preparedness, Cybersecurity Measures | Sarawak Tribune",
-          "url": "https://www.sarawaktribune.com/government-agencies-urged-to-strengthen-monsoon-preparedness-cybersecurity-measures/",
-          "source": "sarawaktribune",
-          "date": "2026-12-20",
-          "reason": "Latest log"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Start of Northeast Monsoon expected on Oct 27, MetMalaysia says",
-          "published_date": "2026-10-23"
-        },
-        {
-          "headline": "274 SPM Candidates In N. Sembilan At Risk Of Disaster Amid Northeast Monsoon",
-          "published_date": "2026-11-23"
-        },
-        {
-          "headline": "Monsoon Risks: JAKOA Advises NGOs Against Visiting Orang Asli Villages",
-          "published_date": "2026-11-24"
-        },
-        {
-          "headline": "UniSZA Activates Flood Operations Room To Assist Affected Students, Staff",
-          "published_date": "2026-11-24T23:03:13+00:00"
-        },
-        {
-          "headline": "JBPM Steps Up Monitoring At Four Locations Ahead Of Nov 26-27 High Tide",
-          "published_date": "2026-11-24T23:03:13+00:00"
-        },
-        {
-          "headline": "UMK Proposes Underground Water Retention System To Curb Recurring Floods In Taman Bendahara",
-          "published_date": "2026-11-25"
-        },
-        {
-          "headline": "PBT diminta bersihkan longkang kerap sepanjang monsun, 1,445 lokasi panas banjir dikenal pasti",
-          "published_date": "2026-11-26"
-        },
-        {
-          "headline": "572 flood hotspots under close watch in Pahang, says MB",
-          "published_date": "2026-11-27"
-        },
-        {
-          "headline": "Don't wait for chest-deep floodwaters to evacuate, APM warns public",
-          "published_date": "2026-11-28"
-        },
-        {
-          "headline": "Fish Supply Remains Adequate Despite Northeast Monsoon, High Tides - LKIM",
-          "published_date": "2026-11-28"
-        },
-        {
-          "headline": "Enough fish supply despite northeast monsoon, high tides — LKIM",
-          "published_date": "2026-11-28"
-        },
-        {
-          "headline": "MBSA steps up monsoon readiness with mitigation, monitoring",
-          "published_date": "2026-11-30"
-        },
-        {
-          "headline": "Collapsed drain sparks erosion, flood worries in PJ",
-          "published_date": "2026-11-30"
-        },
-        {
-          "headline": "Selangor residents train as first responders",
-          "published_date": "2026-11-30"
-        },
-        {
-          "headline": "Johor identifies 337 flood hotspots ahead of Northeast Monsoon, says state top cop",
-          "published_date": "2026-12-01"
-        },
-        {
-          "headline": "关丹、北根和云冰预计于12月19日至21日发生洪水",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "State governments told not to wash their hands of flood issues, says Zahid",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Government Agencies Urged To Strengthen Monsoon Preparedness, Cybersecurity Measures | Sarawak Tribune",
-          "published_date": "2026-12-20"
-        }
-      ],
-      "news_total": 18,
-      "logs": [
-        {
-          "log_date": "2026-10-23",
-          "summary": "Malaysia's 2026/2027 Northeast Monsoon season is expected to begin on 27 October 2026, with elevated flood risk through the season.",
-          "news": [
-            {
-              "news_id": "bf841ee6e9475189a3d73a2b5a73775e",
-              "url": "https://www.thestar.com.my/news/nation/2026/10/23/start-of-northeast-monsoon-expected-on-oct-27-metmalaysia-says",
-              "headline": "Start of Northeast Monsoon expected on Oct 27, MetMalaysia says",
-              "body": "PETALING JAYA: The 2026/2027 Northeast Monsoon season is expected to start next Tuesday (Oct 27), says the Malaysian Meteorological Department (MetMalaysia).",
-              "published_date": "2026-10-23",
-              "outlet": "MANUAL",
-              "image": ""
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-01",
-          "summary": "Johor has identified 337 flood hotspots across the state as it prepares for the Northeast Monsoon, according to the state's top police official. The figure adds Johor to the list of states detailing monsoon readiness measures.",
-          "news": [
-            {
-              "news_id": "9a408e63c9df5d6f9ae83d0c9f6cccf5",
-              "url": "https://www.msn.com/en-my/news/national/johor-identifies-337-flood-hotspots-ahead-of-northeast-monsoon-says-state-top-cop/ar-AA2iv7Vq?ocid=BingNewsVerp",
-              "headline": "Johor identifies 337 flood hotspots ahead of Northeast Monsoon, says state top cop",
-              "body": "JOHOR BARU: Some 337 flood hotspots have been identified across Johor as the state braces for the Northeast Monsoon, says ...",
-              "published_date": "2026-12-01",
-              "outlet": "The Star on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.4f66015047e0442579fbd6158c281695"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-18",
-          "summary": "Deputy Prime Minister Ahmad Zahid Hamidi said state governments should not \"wash their hands\" of flood issues and must coordinate with relevant state-level agencies to address the causes of floods. The statement, reported nationally, is a general call for accountability and inter-agency coordination on flood management.\nA continuous rain alert has led authorities to issue flood warnings for Kuantan, Pekan, and Rompin in Pahang. The warning covers 19–21 December, with flooding forecast in those areas.",
-          "news": [
-            {
-              "news_id": "fc90ed3669a55655bc20daa67a04cce9",
-              "url": "https://www.straitstimes.com/zh-hans/asia/se-asia/floods-forecast-in-kuantan-pekan-and-rompin-from-dec-19-to-21",
-              "headline": "关丹、北根和云冰预计于12月19日至21日发生洪水",
-              "body": "持续降雨警报发布后，有关方面对关丹、北根和云冰发出洪水警告，预警时段为12月19日至21日。 Read more at straitstimes.com.",
-              "published_date": "2026-12-18",
-              "outlet": "The Straits Times",
-              "image": "https://www.bing.com/th?id=ONUT.4dOr5UqDftH1dF64cmetTA"
-            },
-            {
-              "news_id": "ff087a50803a5007a7d61553307ff124",
-              "url": "https://www.msn.com/en-my/news/national/state-governments-told-not-to-wash-their-hands-of-flood-issues-says-zahid/ar-AA2jJDQA?ocid=BingNewsVerp",
-              "headline": "State governments told not to wash their hands of flood issues, says Zahid",
-              "body": "He said state governments need to coordinate with relevant state-level agencies to address the causes of floods ...",
-              "published_date": "2026-12-18",
-              "outlet": "Sinar Daily on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.50ad82de6e71419f7c5048d8340ea196"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-20",
-          "summary": "Government agencies nationwide have been urged to strengthen operational preparedness and cybersecurity measures to ensure uninterrupted public services. The call, reported from Kuching, links monsoon readiness with cybersecurity resilience.",
-          "news": [
-            {
-              "news_id": "3895b43dfae559ac99acba96bd1af43d",
-              "url": "https://www.sarawaktribune.com/government-agencies-urged-to-strengthen-monsoon-preparedness-cybersecurity-measures/",
-              "headline": "Government Agencies Urged To Strengthen Monsoon Preparedness, Cybersecurity Measures | Sarawak Tribune",
-              "body": "KUCHING: Government agencies nationwide have been urged to strengthen operational preparedness and cybersecurity measures to ensure uninterrupted public",
-              "published_date": "2026-12-20",
-              "outlet": "sarawaktribune",
-              "image": "https://www.bing.com/th?id=ONUT.p-QIL6qyfnB7RD5RTSwtMg"
-            }
-          ]
-        }
-      ],
-      "logs_total": 9
-    },
     {
       "incident_id": "20261214-RU-EQ",
       "tree_id": "0704aa7a4bd3467d9c0c5f682acdb747",
@@ -342,7 +100,7 @@
       "event_date": "2026-12-14",
       "first_reported_date": "2026-12-14",
       "last_updated_date": "2026-12-20",
-      "days_since_event": 8,
+      "days_since_event": 9,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -423,15 +181,6 @@
           "summary": "News reports describe earthquakes on Russia's Kamchatka Peninsula near Ossora, including a magnitude 5.0 event roughly 55 km east-northeast of the locality and a magnitude 5.4 event about 54 km east-northeast of Ossora dated December 18. No damage or casualty information is provided, and the reported magnitudes and dates differ from the M5.7 figure, so the items may reflect revised magnitude estimates or a separate nearby event.",
           "news": [
             {
-              "news_id": "2395588074f053b192483bbdd3d5a681",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-5-0-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jJafn?ocid=BingNewsVerp",
-              "headline": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
-              "body": "A magnitude 5.0 earthquake occurred near the Kamchatka Peninsula in Russia. The epicenter was about 55 km east-northeast of ...",
-              "published_date": "2026-12-17",
-              "outlet": "afarTV on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.h-AyxkfKyCknO_-SeD-kaA"
-            },
-            {
               "news_id": "63666cbbd2bc5bda9707094bb6006565",
               "url": "https://www.msn.com/en-us/news/other/m54-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jPLaL?ocid=BingNewsVerp",
               "headline": "M5.4 earthquake strikes Kamchatka Peninsula, Russia",
@@ -446,6 +195,15 @@
               "headline": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
               "body": "A magnitude 5.0 earthquake occurred near the Kamchatka Peninsula in Russia, about 55 km east-northeast of Ossora. The video ...",
               "published_date": "2026-12-20",
+              "outlet": "afarTV on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.h-AyxkfKyCknO_-SeD-kaA"
+            },
+            {
+              "news_id": "2395588074f053b192483bbdd3d5a681",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-5-0-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jJafn?ocid=BingNewsVerp",
+              "headline": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
+              "body": "A magnitude 5.0 earthquake occurred near the Kamchatka Peninsula in Russia. The epicenter was about 55 km east-northeast of ...",
+              "published_date": "2026-12-17",
               "outlet": "afarTV on MSN",
               "image": "https://www.bing.com/th?id=ONUT.h-AyxkfKyCknO_-SeD-kaA"
             }
@@ -483,7 +241,7 @@
       "event_date": "2026-12-16",
       "first_reported_date": "2026-12-16",
       "last_updated_date": "2026-12-17",
-      "days_since_event": 6,
+      "days_since_event": 7,
       "source_count": 1,
       "should_report": true,
       "search_keys": [],
@@ -573,7 +331,7 @@
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
       "last_updated_date": "2026-12-20",
-      "days_since_event": 4,
+      "days_since_event": 5,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -666,7 +424,7 @@
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
       "last_updated_date": "2026-12-19",
-      "days_since_event": 4,
+      "days_since_event": 5,
       "source_count": 1,
       "should_report": true,
       "search_keys": [
@@ -747,15 +505,6 @@
           "summary": "Germany reported five cases of mpox clade Ia in Hamburg and Schleswig-Holstein, marking the first detections of this clade in the country. WHO was notified of the cases and has said additional infections cannot be excluded, while one report links the cases to heterosexual contact.",
           "news": [
             {
-              "news_id": "f2b8c29f3b0659f7911b025624377582",
-              "url": "https://medvestnik.ru/content/news/voz-ocenila-ugrozu-vspyshki-ospy-obezyan-klady-ia-v-germanii.html",
-              "headline": "ВОЗ оценила угрозу вспышки оспы обезьян клады Ia в Германии",
-              "body": "Власти Германии сообщили о выявлении пяти случаев оспы обезьян вирулентной клады Ia. В ВОЗ не исключают новых случаев заражения.",
-              "published_date": "2026-12-19",
-              "outlet": "Медвестник",
-              "image": "https://www.bing.com/th?id=ONUT.FaqNn9D-DbMgob7fFF43Ag"
-            },
-            {
               "news_id": "2a69156e0ba5543e8b083fe9e2fb3075",
               "url": "https://www.notizie.it/en/Five-cases-in-Germany-linked-to-heterosexual-contacts/",
               "headline": "Mpox: Five cases in Germany linked to heterosexual contact",
@@ -765,6 +514,15 @@
               "image": "https://www.bing.com/th?id=ONUT.9QMBic2lfeUzepZHm0tzbg"
             },
             {
+              "news_id": "f2b8c29f3b0659f7911b025624377582",
+              "url": "https://medvestnik.ru/content/news/voz-ocenila-ugrozu-vspyshki-ospy-obezyan-klady-ia-v-germanii.html",
+              "headline": "ВОЗ оценила угрозу вспышки оспы обезьян клады Ia в Германии",
+              "body": "Власти Германии сообщили о выявлении пяти случаев оспы обезьян вирулентной клады Ia. В ВОЗ не исключают новых случаев заражения.",
+              "published_date": "2026-12-19",
+              "outlet": "Медвестник",
+              "image": "https://www.bing.com/th?id=ONUT.FaqNn9D-DbMgob7fFF43Ag"
+            },
+            {
               "news_id": "c7d36e422a495e03bff5e3f973fb2884",
               "url": "https://agenparl.eu/2026/12/18/disease-outbreak-news-mpox-clade-ia-germany/",
               "headline": "Disease Outbreak News: Mpox clade Ia, Germany - Agenparl",
@@ -772,146 +530,6 @@
               "published_date": "2026-12-18",
               "outlet": "Agenparl",
               "image": "https://www.bing.com/th?id=ONUT.a8nn1rXncPNYTitKB725Iw"
-            }
-          ]
-        }
-      ],
-      "logs_total": 1
-    },
-    {
-      "incident_id": "20261218-BF-DI",
-      "tree_id": "a9acb56027da497cbfdecf03e8ebf3e3",
-      "canonical_name": "Yellow fever Burkina Faso 2026-12-18",
-      "summary": "Yellow fever vaccination is being strengthened in West African border areas, with Burkina Faso and Côte d’Ivoire rolling out new campaigns and Ghana awaiting confirmation of planned operations in four districts. A WHO update cited at least 164 confirmed cases and 43 deaths across ten African countries since January, with Côte d’Ivoire, Burkina Faso, and Ghana accounting for 134 of the confirmed infections.",
-      "country": "Burkina Faso",
-      "iso2": "BF",
-      "lat": 12.2,
-      "lon": -1.6,
-      "country_group": "C",
-      "region": "Africa",
-      "incident_type": "Disease",
-      "incident_category": "Biological",
-      "is_disease": true,
-      "severity": "MEDIUM",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": "MEDIUM",
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "country",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": "Yellow Fever",
-      "event_date": "2026-12-18",
-      "first_reported_date": "2026-12-18",
-      "last_updated_date": "2026-12-20",
-      "days_since_event": 4,
-      "source_count": 1,
-      "should_report": false,
-      "search_keys": [
-        "Yellow fever update 2026"
-      ],
-      "sources": {
-        "who_don": 1,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 3
-      },
-      "source_links": [
-        {
-          "type": "WHO",
-          "label": "Yellow fever Burkina Faso 2026-12-18",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
-          "meta": "",
-          "date": "2026-12-18"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "Yellow fever Burkina Faso 2026-12-18",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
-          "source": "WHO",
-          "date": "2026-12-18",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "Yellow fever – vaccination strengthened in West African border areas",
-          "url": "https://beninwebtv.com/en/yellow-fever-vaccination-strengthened-in-west-african-border-areas/",
-          "source": "Benin Web TV",
-          "date": "2026-12-19",
-          "reason": "Latest log"
-        },
-        {
-          "kind": "news",
-          "label": "Yellow fever: 164 confirmed cases in ten African countries since January",
-          "url": "https://beninwebtv.bj/en/yellow-fever-164-confirmed-cases-in-ten-african-countries-since-january/",
-          "source": "beninwebtv",
-          "date": "2026-12-19",
-          "reason": "Latest log"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Yellow fever – vaccination strengthened in West African border areas",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Yellow fever: 164 confirmed cases in ten African countries since January",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Update on Yellow Fever Transmission in the WHO African Region",
-          "published_date": "2026-12-20T05:37:21+00:00"
-        }
-      ],
-      "news_total": 3,
-      "logs": [
-        {
-          "log_date": "2026-12-20",
-          "summary": "Yellow fever vaccination is being strengthened in West African border areas, with Burkina Faso and Côte d’Ivoire rolling out new campaigns and Ghana awaiting confirmation of planned operations in four districts. A WHO update cited at least 164 confirmed cases and 43 deaths across ten African countries since January, with Côte d’Ivoire, Burkina Faso, and Ghana accounting for 134 of the confirmed infections.",
-          "news": [
-            {
-              "news_id": "b63f9e342a195e4cbe660f32dbf3507d",
-              "url": "https://beninwebtv.com/en/yellow-fever-vaccination-strengthened-in-west-african-border-areas/",
-              "headline": "Yellow fever – vaccination strengthened in West African border areas",
-              "body": "Burkina Faso and Côte d’Ivoire are rolling out new campaigns, while Ghana is awaiting confirmation of planned operations in four districts.",
-              "published_date": "2026-12-19",
-              "outlet": "Benin Web TV",
-              "image": "https://www.bing.com/th?id=ONUT.rSrdhr2fII41710RERPDiA"
-            },
-            {
-              "news_id": "28979d862968517b874de176bcb8463e",
-              "url": "https://globalriskatlas.com/en/update-on-yellow-fever-transmission-in-the-who-african-region/",
-              "headline": "Update on Yellow Fever Transmission in the WHO African Region",
-              "body": "Advertisement cookies are used to provide visitors with customized advertisements based on the pages you visited previously ...",
-              "published_date": "2026-12-20T05:37:21+00:00",
-              "outlet": "globalriskatlas.com",
-              "image": "https://www.bing.com/th?id=ONUT.H9JXvJuaNgkOgZEos2q4xw"
-            },
-            {
-              "news_id": "763c855e076b512f8442f4e3288fb98f",
-              "url": "https://beninwebtv.bj/en/yellow-fever-164-confirmed-cases-in-ten-african-countries-since-january/",
-              "headline": "Yellow fever: 164 confirmed cases in ten African countries since January",
-              "body": "The latest WHO update reports at least 43 deaths. Ivory Coast, Burkina Faso, and Ghana account for 134 of the confirmed infections.",
-              "published_date": "2026-12-19",
-              "outlet": "beninwebtv",
-              "image": "https://www.bing.com/th?id=ONUT.xOcCEoNEnAjlShfwUbyqaw"
             }
           ]
         }
@@ -947,7 +565,7 @@
       "event_date": "2026-12-19",
       "first_reported_date": "2026-12-19",
       "last_updated_date": "2026-12-20",
-      "days_since_event": 3,
+      "days_since_event": 4,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -1009,19 +627,19 @@
       },
       "news": [
         {
-          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-          "published_date": "2026-12-19"
-        },
-        {
           "headline": "Magnitude 5.6 Quake Hits Sea Off Guatemala",
           "published_date": "2026-12-19"
         },
         {
           "headline": "Sismo de magnitud 5,5 se registra frente a Guatemala - teleSUR",
+          "published_date": "2026-12-19"
+        },
+        {
+          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
+          "published_date": "2026-12-19"
+        },
+        {
+          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
           "published_date": "2026-12-19"
         },
         {
@@ -1044,13 +662,13 @@
           "summary": "Multiple outlets reported a magnitude 5.1–5.6 earthquake near or offshore Champerico, Guatemala, on December 18, 2026, with differing USGS/INSIVUMEH magnitude estimates and reported depths of roughly 35–60 km. Guatemala’s CONRED listed no damage or victims, while authorities maintained monitoring in the seismically active region.",
           "news": [
             {
-              "news_id": "a1bec3cc87765aa1ab8993910f1b3f92",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K",
-              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km southeast of the community, with light shaking possibly felt in the area.",
+              "news_id": "0083222018555735a3ab4440caa5aaa0",
+              "url": "https://www.riotimesonline.com/guatemala-magnitude-5-6-pacific-earthquake-conred-usgs/",
+              "headline": "Magnitude 5.6 Quake Hits Sea Off Guatemala",
+              "body": "Guatemala quake of 18 December: INSIVUMEH says 5.6, USGS 5.5, 56 km off the coast. CONRED lists no damage; what visitors and expats should know.",
               "published_date": "2026-12-19",
-              "outlet": "afarTV",
-              "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUFJ6.img?w=404&h=227&q=60&m=6&f=jpg&u=t"
+              "outlet": "The Rio Times",
+              "image": "https://www.bing.com/th?id=ONUT.fGtbTbBJavKCqY9EXuurlg"
             },
             {
               "news_id": "ac1887406ed25f0fb9c75c97666d0cf2",
@@ -1062,22 +680,13 @@
               "image": "https://www.bing.com/th?id=ONUT.lEZBvsVSnVF8VEdNSaJ9Yg"
             },
             {
-              "news_id": "204fd191c9db5ac89cbf922b10596dd5",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K?ocid=BingNewsVerp",
-              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km ...",
-              "published_date": "2026-12-19",
+              "news_id": "7a70bfdb16405e05af2dabb1800b1d55",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-53-earthquake-strikes-offshore-guatemala/vi-AA2jUr6g?ocid=BingNewsVerp",
+              "headline": "Magnitude 5.3 earthquake strikes offshore Guatemala",
+              "body": "A magnitude 5.3 earthquake occurred off the coast of Guatemala, southeast of Champerico, at a depth of 60 km. This report ...",
+              "published_date": "2026-12-20",
               "outlet": "afarTV on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.NIsitRML7rVNYPXMw1w0OQ"
-            },
-            {
-              "news_id": "0083222018555735a3ab4440caa5aaa0",
-              "url": "https://www.riotimesonline.com/guatemala-magnitude-5-6-pacific-earthquake-conred-usgs/",
-              "headline": "Magnitude 5.6 Quake Hits Sea Off Guatemala",
-              "body": "Guatemala quake of 18 December: INSIVUMEH says 5.6, USGS 5.5, 56 km off the coast. CONRED lists no damage; what visitors and expats should know.",
-              "published_date": "2026-12-19",
-              "outlet": "The Rio Times",
-              "image": "https://www.bing.com/th?id=ONUT.fGtbTbBJavKCqY9EXuurlg"
+              "image": "https://www.bing.com/th?id=ONUT.lEZBvsVSnVF8VEdNSaJ9Yg"
             },
             {
               "news_id": "d33ee6be8dcc5a069edc6639056fc424",
@@ -1089,6 +698,24 @@
               "image": "https://www.bing.com/th?id=ONUT.L3fqNRYW4PTaKrQ03HcLjw"
             },
             {
+              "news_id": "204fd191c9db5ac89cbf922b10596dd5",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K?ocid=BingNewsVerp",
+              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
+              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km ...",
+              "published_date": "2026-12-19",
+              "outlet": "afarTV on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.NIsitRML7rVNYPXMw1w0OQ"
+            },
+            {
+              "news_id": "a1bec3cc87765aa1ab8993910f1b3f92",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K",
+              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
+              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km southeast of the community, with light shaking possibly felt in the area.",
+              "published_date": "2026-12-19",
+              "outlet": "afarTV",
+              "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUFJ6.img?w=404&h=227&q=60&m=6&f=jpg&u=t"
+            },
+            {
               "news_id": "7246537c3a195e94b3f5d3bde8df7e0d",
               "url": "https://cedarnews.net/newstasks/1304609/m5-2-earthquake-strikes-near-champerico-guatemala/",
               "headline": "M5.3 earthquake strikes near Champerico, Guatemala",
@@ -1096,15 +723,6 @@
               "published_date": "2026-12-19",
               "outlet": "Cedar News",
               "image": "https://www.bing.com/th?id=ONUT.nXcRkWbVKdk2ncIVN2p9kA"
-            },
-            {
-              "news_id": "7a70bfdb16405e05af2dabb1800b1d55",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-53-earthquake-strikes-offshore-guatemala/vi-AA2jUr6g?ocid=BingNewsVerp",
-              "headline": "Magnitude 5.3 earthquake strikes offshore Guatemala",
-              "body": "A magnitude 5.3 earthquake occurred off the coast of Guatemala, southeast of Champerico, at a depth of 60 km. This report ...",
-              "published_date": "2026-12-20",
-              "outlet": "afarTV on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.lEZBvsVSnVF8VEdNSaJ9Yg"
             }
           ]
         }
