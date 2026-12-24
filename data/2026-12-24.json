@@ -1,20 +1,20 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-24",
-  "generated_at": "2026-12-24T07:33:43Z",
+  "generated_at": "2026-12-24T19:36:11Z",
   "as_of": "2026-12-24",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
     "reportable_total": 20,
-    "new_today": 5,
+    "new_today": 10,
     "critical": 2,
     "high": 8,
     "medium": 8,
     "low": 2,
     "disease_outbreaks": 8,
     "countries_affected": 13,
-    "news_total": 6030,
+    "news_total": 6073,
     "max_magnitude": 7.1,
     "by_severity": {
       "CRITICAL": 2,
@@ -164,7 +164,7 @@
       "incident_id": "20240530-XX-DI",
       "tree_id": "f4579a0976695da8abd83ef84f8e0fb1",
       "canonical_name": "Dengue Global 2024-05-30",
-      "summary": "Florida's reported dengue cases have risen to 624, with 468 concentrated in Hillsborough County and 109 in Pinellas County. In Bangladesh, two more dengue deaths were reported, bringing the country's toll to 564, along with 269 new hospitalizations in the 24 hours ending at 8 am. Separately, the WHO warned that El Niño is increasing the health threat of dengue to southern India, urging early action to prevent climate hazards from escalating into public health emergencies.",
+      "summary": "PAHO warned of a possible increase in dengue and chikungunya cases across the Americas in 2027, linked to El Niño conditions. Preliminary results from the EVITA trial in Belo Horizonte, Brazil, reported roughly 69% fewer dengue infections among children over four years using Wolbachia mosquitoes. Espírito Santo, Brazil, has surpassed 20,000 probable dengue cases this year with six confirmed deaths, and officials expect a marked rise after the holidays.",
       "country": "",
       "iso2": "XX",
       "lat": null,
@@ -188,7 +188,7 @@
       "disease_name": null,
       "event_date": "2024-05-30",
       "first_reported_date": "2024-05-30",
-      "last_updated_date": "2026-12-23",
+      "last_updated_date": "2026-12-24",
       "days_since_event": 938,
       "source_count": 2,
       "should_report": true,
@@ -201,7 +201,7 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 249
+        "news": 251
       },
       "source_links": [
         {
@@ -230,19 +230,19 @@
         },
         {
           "kind": "news",
-          "label": "Dengue claims 2 more lives, death toll reaches 564",
-          "url": "https://www.dhakastream.net/health/dengue-claims-2-more-lives-death-toll-reaches-564-202537",
-          "source": "dhakastream.net",
-          "date": "2026-12-22T19:38:38+00:00",
+          "label": "Espírito Santo Dengue Cases Pass 20,000",
+          "url": "https://www.riotimesonline.com/espirito-santo-dengue-cases-deaths-holiday-warning/",
+          "source": "The Rio Times",
+          "date": "2026-12-24",
           "reason": "Latest log"
         },
         {
           "kind": "news",
-          "label": "Dengue toll rises to 532 as two more die",
-          "url": "https://www.dhakastream.net/health/dengue-toll-rises-532-two-more-die-201826",
-          "source": "dhakastream.net",
-          "date": "2026-11-29T20:53:46+00:00",
-          "reason": "Related article"
+          "label": "Brazil Wolbachia Trial Reports 69% Fewer Dengue Infections",
+          "url": "https://azat.tv/en/wolbachia-mosquito-trial-brazil-results/",
+          "source": "azat.tv",
+          "date": "2026-12-23",
+          "reason": "Latest log"
         }
       ],
       "physical": {
@@ -1241,6 +1241,10 @@
           "published_date": "2026-11-29T20:53:46+00:00"
         },
         {
+          "headline": "PAHO Warns of Possible Dengue, Chikungunya Surge in 2027",
+          "published_date": "2026-12-10"
+        },
+        {
           "headline": "From drought to dengue: WHO warns of El Niño's growing health threat to southern India",
           "published_date": "2026-12-22"
         },
@@ -1251,9 +1255,13 @@
         {
           "headline": "Brazil Wolbachia Trial Reports 69% Fewer Dengue Infections",
           "published_date": "2026-12-23"
+        },
+        {
+          "headline": "Espírito Santo Dengue Cases Pass 20,000",
+          "published_date": "2026-12-24"
         }
       ],
-      "news_total": 249,
+      "news_total": 251,
       "logs": [
         {
           "log_date": "2026-07-08",
@@ -1285,39 +1293,6 @@
               "published_date": "2026-07-08T14:57:06+00:00",
               "outlet": "Medical Xpress",
               "image": ""
-            }
-          ]
-        },
-        {
-          "log_date": "2026-11-26",
-          "summary": "Bangladesh's dengue death toll rose to 526 after two more fatalities were reported, with 1,152 new patients admitted to hospitals nationwide, according to the Directorate General of Health Services. A subsequent report recorded one additional death, bringing the toll to 527.",
-          "news": [
-            {
-              "news_id": "274ef4aeed945d2084c3a363cecdf8be",
-              "url": "https://www.dhakastream.net/health/dengue-claims-2-more-lives-toll-rises-526-201691",
-              "headline": "Dengue claims 2 more lives, toll rises to 526",
-              "body": "Two deaths from dengue fever were reported, while 1,152 new patients have been admitted to hospitals across the country in ...",
-              "published_date": "2026-11-26T08:54:36+00:00",
-              "outlet": "dhakastream.net",
-              "image": "https://www.bing.com/th?id=ONUT.4_CmbfRviibm0E3UdMnr3Q"
-            },
-            {
-              "news_id": "8db9c0f3cbc55455b0710d0d498735c0",
-              "url": "https://www.dhakastream.net/health/dengue-toll-rises-527-one-more-dies-201736",
-              "headline": "Dengue toll rises to 527 as one more dies",
-              "body": "According to a press release issued by the Directorate General of Health Services (DGHS), the latest death has taken this ...",
-              "published_date": "2026-11-25T21:57:25+00:00",
-              "outlet": "dhakastream.net",
-              "image": "https://www.bing.com/th?id=ONUT.hoqlTqpGhGMopfXZgQ1l0w"
-            },
-            {
-              "news_id": "050df82126a655f4b3fc5acd6b20965c",
-              "url": "https://cnm.mv/news/106156",
-              "headline": "Dengue vaccine aa medhu beleniveringe medhugai shakkaai vahum!",
-              "body": "Visit CNM for Latest news, photos and updates from Maldives",
-              "published_date": "2024-01-01",
-              "outlet": "Channel News Maldives",
-              "image": "https://www.bing.com/th?id=ONUT.X1pjjuYMsYx6rHrvVJsRgQ"
             }
           ]
         },
@@ -1386,9 +1361,42 @@
               "image": "https://www.bing.com/th?id=ONUT.qp0LIiq0sgdrWZ_Bu3X4NA"
             }
           ]
+        },
+        {
+          "log_date": "2026-12-24",
+          "summary": "PAHO warned of a possible increase in dengue and chikungunya cases across the Americas in 2027, linked to El Niño conditions. Preliminary results from the EVITA trial in Belo Horizonte, Brazil, reported roughly 69% fewer dengue infections among children over four years using Wolbachia mosquitoes. Espírito Santo, Brazil, has surpassed 20,000 probable dengue cases this year with six confirmed deaths, and officials expect a marked rise after the holidays.",
+          "news": [
+            {
+              "news_id": "9a05b1b948275b92b1a46ba749e2491c",
+              "url": "https://www.telesurenglish.net/paho-dengue-chikungunya-surge-in-2027/",
+              "headline": "PAHO Warns of Possible Dengue, Chikungunya Surge in 2027",
+              "body": "The Pan American Health Organization (PAHO) has warned of a possible increase in dengue and chikungunya cases across the Americas in 2027 as El Niño",
+              "published_date": "2026-12-10",
+              "outlet": "teleSUR English",
+              "image": ""
+            },
+            {
+              "news_id": "8a8a31e58b885daba273d75513e8886c",
+              "url": "https://azat.tv/en/wolbachia-mosquito-trial-brazil-results/",
+              "headline": "Brazil Wolbachia Trial Reports 69% Fewer Dengue Infections",
+              "body": "Preliminary EVITA trial results from Belo Horizonte report 68.5% efficacy against dengue infection in children over four years.",
+              "published_date": "2026-12-23",
+              "outlet": "azat.tv",
+              "image": "https://www.bing.com/th?id=ONUT.LxkCCTDz1-vV0W_15rRtFA"
+            },
+            {
+              "news_id": "0eeca43b9f0157c793dde30a38364a70",
+              "url": "https://www.riotimesonline.com/espirito-santo-dengue-cases-deaths-holiday-warning/",
+              "headline": "Espírito Santo Dengue Cases Pass 20,000",
+              "body": "Espírito Santo has passed 20,000 probable dengue cases this year with six deaths confirmed, and officials expect a marked rise after the holidays.",
+              "published_date": "2026-12-24",
+              "outlet": "The Rio Times",
+              "image": "https://www.bing.com/th?id=ONUT.qqMxJWdhthsPtQuMp8Jhsg"
+            }
+          ]
         }
       ],
-      "logs_total": 62
+      "logs_total": 63
     },
     {
       "incident_id": "20250905-CD-DI",
@@ -7587,7 +7595,7 @@
         "gdacs": 1,
         "ercc": 0,
         "healthmap": 0,
-        "news": 76
+        "news": 84
       },
       "source_links": [
         {
@@ -7601,26 +7609,26 @@
       "key_links": [
         {
           "kind": "news",
-          "label": "Karnataka identifies borewell sites as 226 taluks face drought, rural water shortage looms",
-          "url": "https://www.newindianexpress.com/states/karnataka/2026/Dec/24/karnataka-identifies-borewell-sites-as-226-taluks-face-drought-rural-water-shortage-looms",
-          "source": "The New Indian Express",
+          "label": "Drought Relief: 175 Days of Rural Employment Approved",
+          "url": "https://english.dainikjagranmpcg.com/top-stories/centre-grants-175-days-of-guaranteed-employment-in-drought-hit-areas/article-54074",
+          "source": "english.dainikjagranmpcg",
           "date": "2026-12-24",
           "reason": "News"
         },
         {
           "kind": "news",
-          "label": "Indonesia may need rice imports in 2027 as drought hits production",
-          "url": "https://www.reuters.com/markets/asia/indonesia-may-need-rice-imports-2027-drought-hits-production-2026-12-23/",
-          "source": "Reuters",
-          "date": "2026-12-23T08:18:21+00:00",
+          "label": "Centre raises job guarantee to 175 days in drought-hit areas of five States",
+          "url": "https://www.thehindu.com/news/national/centre-raises-job-guarantee-to-175-days-in-drought-hit-areas-of-five-states/article71853653.ece",
+          "source": "The Hindu",
+          "date": "2026-12-24",
           "reason": "News"
         },
         {
           "kind": "news",
-          "label": "Drought risk low in 2027 says WSA",
-          "url": "https://www.620ckrm.com/2026/12/23/drought-risk-low-in-2027-says-wsa/",
-          "source": "CKRM",
-          "date": "2026-12-23",
+          "label": "Drought improvement noticeable in recent months - High Plains Journal",
+          "url": "https://hpj.com/2026/12/24/drought-improvement-noticeable-in-recent-months/",
+          "source": "High Plains Journal",
+          "date": "2026-12-24",
           "reason": "News"
         }
       ],
@@ -7784,6 +7792,12 @@
           "url": "https://www.citizen.co.za/zululand-observer/news-headlines/local-news/2026/12/19/nspca-urges-animal-owners-to-prepare-for-extreme-heat-potential-drought/",
           "outlet": "The Citizen",
           "published_date": "2026-12-19"
+        },
+        {
+          "headline": "Drought-hit states get 50 extra days of work under VB G RAM G scheme",
+          "url": "https://www.business-standard.com/economy/news/drought-hit-states-get-50-extra-days-of-work-under-vb-g-ram-g-scheme-126122400931_1.html",
+          "outlet": "Business Standard",
+          "published_date": "2026-12-19T19:10:01+00:00"
         },
         {
           "headline": "Abhijeet Dipke calls Rs 2,000 farmer aid in Maharashtra an 'insult, mockery'",
@@ -8056,15 +8070,57 @@
           "published_date": "2026-12-23T08:18:21+00:00"
         },
         {
+          "headline": "Drought Relief: 175 Days of Rural Employment Approved",
+          "url": "https://english.dainikjagranmpcg.com/top-stories/centre-grants-175-days-of-guaranteed-employment-in-drought-hit-areas/article-54074",
+          "outlet": "english.dainikjagranmpcg",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "Centre raises job guarantee to 175 days in drought-hit areas of five States",
+          "url": "https://www.thehindu.com/news/national/centre-raises-job-guarantee-to-175-days-in-drought-hit-areas-of-five-states/article71853653.ece",
+          "outlet": "The Hindu",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "Govt approves 50 extra workdays in 5 states",
+          "url": "https://www.msn.com/en-in/news/other/govt-approves-50-extra-workdays-in-5-states/ar-AA2kgyed?ocid=BingNewsVerp",
+          "outlet": "The Economic Times on MSN",
+          "published_date": "2026-12-24"
+        },
+        {
           "headline": "Indonesia may need rice imports in 2027 as drought hits production",
           "url": "https://www.msn.com/en-us/news/other/indonesia-may-need-rice-imports-in-2027-as-drought-hits-production/ar-AA2kbdd0?ocid=BingNewsVerp",
           "outlet": "Reuters on MSN",
           "published_date": "2026-12-24"
         },
         {
+          "headline": "Bank of Maharashtra donates Rs 11 crore to CM relief fund amid statewide drought",
+          "url": "https://www.msn.com/en-in/news/other/bank-of-maharashtra-donates-rs-11-crore-to-cm-relief-fund-amid-statewide-drought/ar-AA2kh7OW?ocid=BingNewsVerp",
+          "outlet": "India Today on MSN",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "Drought improvement noticeable in recent months - High Plains Journal",
+          "url": "https://hpj.com/2026/12/24/drought-improvement-noticeable-in-recent-months/",
+          "outlet": "High Plains Journal",
+          "published_date": "2026-12-24"
+        },
+        {
           "headline": "Karnataka identifies borewell sites as 226 taluks face drought, rural water shortage looms",
           "url": "https://www.newindianexpress.com/states/karnataka/2026/Dec/24/karnataka-identifies-borewell-sites-as-226-taluks-face-drought-rural-water-shortage-looms",
           "outlet": "The New Indian Express",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "Drought slows growth for some North Carolina Christmas tree growers",
+          "url": "https://www.carolinajournal.com/282803-2/",
+          "outlet": "The Carolina Journal",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "Drought Monitor Update – December 24, 2026",
+          "url": "https://www.yahoo.com/news/weather-news/articles/drought-monitor-december-24-2026-162250395.html",
+          "outlet": "KCAU Sioux City · via Yahoo News",
           "published_date": "2026-12-24"
         },
         {
@@ -8092,7 +8148,7 @@
           "published_date": "2026-12-24T06:33:35+00:00"
         }
       ],
-      "news_total": 76,
+      "news_total": 84,
       "logs": [],
       "logs_total": 0
     },
@@ -8100,7 +8156,7 @@
       "incident_id": "20260726-IR-CF",
       "tree_id": "13763def03ab448898154124734fe728",
       "canonical_name": "Iran/US war",
-      "summary": "The killing of an Iranian scientist has drawn new attention to Tehran's suspected chemical weapons program, with reports that President Trump and Israeli Prime Minister Gadi Eisenkot agreed to widen their Iran strategy beyond nuclear weapons and that Eisenkot warned any chemical weapons use would be met with a price. Iranian officials again blamed the United States for a drone strike in Iraq that killed three Iranians and one Iraqi, a claim already reflected in earlier reporting. Remaining coverage was peripheral, including an opinion piece on Democratic priorities, a year-in-review retrospective, and a report on security forces deploying in Iran's Gorgan ahead of a protest anniversary.",
+      "summary": "The killing of an Iranian scientist has drawn new attention to Tehran's suspected chemical weapons program, with reports that President Trump and Israeli Prime Minister Gadi Eisenkot agreed to widen their Iran strategy beyond nuclear weapons and that Eisenkot warned any chemical weapons use would be met with a price. Iranian officials again blamed the United States for a drone strike in Iraq that killed three Iranians and one Iraqi, a claim already reflected in earlier reporting. Remaining coverage was peripheral, including an opinion piece on Democratic priorities, a year-in-review retrospective, and a report on security forces deploying in Iran's Gorgan ahead of a protest anniversary.\nIran's Revolutionary Guard claimed that four oil tankers struck sea mines and caught fire in the Strait of Hormuz, and said it destroyed a fourth unmanned U.S. vessel. The U.S. Navy ordered commands involved in Operation Epic Fury to document all Iran war injuries, including classified records, to support future VA claims. Separately, an Iranian MP threatened \"painful, devastating and agonizing\" retaliation against any renewed U.S. or Israeli action, while one report said the U.S. naval blockade has driven Iran's crude exports to zero.",
       "country": "Iran",
       "iso2": "IR",
       "lat": 32.4,
@@ -8124,7 +8180,7 @@
       "disease_name": null,
       "event_date": "2026-07-26",
       "first_reported_date": "2026-07-26",
-      "last_updated_date": "2026-12-23",
+      "last_updated_date": "2026-12-24",
       "days_since_event": 151,
       "source_count": 2,
       "should_report": true,
@@ -8139,7 +8195,7 @@
         "gdacs": 0,
         "ercc": 1,
         "healthmap": 0,
-        "news": 3998
+        "news": 4006
       },
       "source_links": [
         {
@@ -8161,17 +8217,17 @@
         },
         {
           "kind": "news",
-          "label": "US/Israel-Iran: Germany, France, UK, Six Others Call For End To Attacks On Civilian Infrastructure, Ships",
-          "url": "https://www.channelstv.com/2026/12/22/us-israel-iran-germany-france-uk-six-others-call-for-end-to-attacks-on-civilian-infrastructure-ships/",
-          "source": "Channels Television",
-          "date": "2026-12-22",
-          "reason": "Related article"
+          "label": "Frozen India ties, US-Iran mediation, political fault lines mark Pakistan's turbulent 2026 - CNBC TV18",
+          "url": "https://www.cnbctv18.com/world/frozen-india-ties-us-iran-mediation-political-fault-lines-mark-pakistans-turbulent-2026-20060161.htm",
+          "source": "CNBCTV18",
+          "date": "2026-12-24",
+          "reason": "Latest log"
         },
         {
           "kind": "news",
-          "label": "Hegseth summoned to testify before Congress on Iran war",
-          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/12/22/hegseth-summoned-to-testify-before-congress-on-iran-war/",
-          "source": "ABC17 NEWS",
+          "label": "US/Israel-Iran: Germany, France, UK, Six Others Call For End To Attacks On Civilian Infrastructure, Ships",
+          "url": "https://www.channelstv.com/2026/12/22/us-israel-iran-germany-france-uk-six-others-call-for-end-to-attacks-on-civilian-infrastructure-ships/",
+          "source": "Channels Television",
           "date": "2026-12-22",
           "reason": "Related article"
         }
@@ -24093,6 +24149,10 @@
         },
         {
           "headline": "Iran blames US for rare drone strike in Iraq that killed 3 Iranians, 1 Iraqi",
+          "published_date": "2026-12-22T19:10:15+00:00"
+        },
+        {
+          "headline": "Iran blames US for rare drone strike in Iraq that killed 3 Iranians, 1 Iraqi",
           "published_date": "2026-12-22T19:18:55+00:00"
         },
         {
@@ -24178,9 +24238,37 @@
         {
           "headline": "Why Israel must keep regime change in Iran as a long-term goal",
           "published_date": "2026-12-23T18:18:58+00:00"
+        },
+        {
+          "headline": "US Blockade Crushes Iran’s Crude Exports to Zero As the Regime’s Cash Flow Dies",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "U.S. Navy Orders Commands to Document All Iran War Injuries — Including Classified Records — to Support Future VA Claims",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "Iranian MP threatens US and Israel with ‘painful’ retaliation",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "Frozen India ties, US-Iran mediation, political fault lines mark Pakistan's turbulent 2026 - CNBC TV18",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "How Khamenei’s Assassination Ushered In A New Era Of Uncertainty For Iran – Analysis",
+          "published_date": "2026-12-24T00:10:19+00:00"
+        },
+        {
+          "headline": "Viewpoint: EMEA VLCCs guided by war, China in 2027",
+          "published_date": "2026-12-24T19:10:15+00:00"
         }
       ],
-      "news_total": 3998,
+      "news_total": 4006,
       "logs": [
         {
           "log_date": "2026-07-27",
@@ -25030,8 +25118,26 @@
         },
         {
           "log_date": "2026-12-24",
-          "summary": "The killing of an Iranian scientist has drawn new attention to Tehran's suspected chemical weapons program, with reports that President Trump and Israeli Prime Minister Gadi Eisenkot agreed to widen their Iran strategy beyond nuclear weapons and that Eisenkot warned any chemical weapons use would be met with a price. Iranian officials again blamed the United States for a drone strike in Iraq that killed three Iranians and one Iraqi, a claim already reflected in earlier reporting. Remaining coverage was peripheral, including an opinion piece on Democratic priorities, a year-in-review retrospective, and a report on security forces deploying in Iran's Gorgan ahead of a protest anniversary.",
+          "summary": "The killing of an Iranian scientist has drawn new attention to Tehran's suspected chemical weapons program, with reports that President Trump and Israeli Prime Minister Gadi Eisenkot agreed to widen their Iran strategy beyond nuclear weapons and that Eisenkot warned any chemical weapons use would be met with a price. Iranian officials again blamed the United States for a drone strike in Iraq that killed three Iranians and one Iraqi, a claim already reflected in earlier reporting. Remaining coverage was peripheral, including an opinion piece on Democratic priorities, a year-in-review retrospective, and a report on security forces deploying in Iran's Gorgan ahead of a protest anniversary.\nIran's Revolutionary Guard claimed that four oil tankers struck sea mines and caught fire in the Strait of Hormuz, and said it destroyed a fourth unmanned U.S. vessel. The U.S. Navy ordered commands involved in Operation Epic Fury to document all Iran war injuries, including classified records, to support future VA claims. Separately, an Iranian MP threatened \"painful, devastating and agonizing\" retaliation against any renewed U.S. or Israeli action, while one report said the U.S. naval blockade has driven Iran's crude exports to zero.",
           "news": [
+            {
+              "news_id": "30b643d2de88592aaa0d76ef11608cb9",
+              "url": "https://www.eurasiareview.com/24122026-how-khameneis-assassination-ushered-in-a-new-era-of-uncertainty-for-iran-analysis/",
+              "headline": "How Khamenei’s Assassination Ushered In A New Era Of Uncertainty For Iran – Analysis",
+              "body": "But in July, The New York Times, citing unnamed US officials, reported that “American intelligence agencies believe that … ...",
+              "published_date": "2026-12-24T00:10:19+00:00",
+              "outlet": "Eurasia Review",
+              "image": "https://www.bing.com/th?id=ONUT.Js59kjc7KikQ1oOLH-rEjw"
+            },
+            {
+              "news_id": "d48463a2c22d53fabb6efc4053455567",
+              "url": "https://redstate.com/streiff/2026/12/24/us-blockade-crushes-irans-crude-exports-to-zero-as-the-regimes-cash-flow-dies-n2210848",
+              "headline": "US Blockade Crushes Iran’s Crude Exports to Zero As the Regime’s Cash Flow Dies",
+              "body": "US naval blockade halts Iran’s crude exports, devastating its oil revenue and economy in 2026.",
+              "published_date": "2026-12-24",
+              "outlet": "RedState",
+              "image": "https://www.bing.com/th?id=ONUT.rEwhRAS_GRT10AVNDuyBGw"
+            },
             {
               "news_id": "9d4e476255e052d898db2f820b365247",
               "url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
@@ -25042,6 +25148,24 @@
               "image": "https://www.bing.com/th?id=ONUT.yQl3F3izIdDFfwkZnqY-0A"
             },
             {
+              "news_id": "c62e2899cbd5530c9c34e12687065bf2",
+              "url": "https://www.military.com/navy-orders-commands-to-detail-every-iran-war-injury-in-records-that-could-back-future-va-claims",
+              "headline": "U.S. Navy Orders Commands to Document All Iran War Injuries — Including Classified Records — to Support Future VA Claims",
+              "body": "The U.S. Navy ordered units involved in Operation Epic Fury to document all war injuries in annual command reports to support future VA claims.",
+              "published_date": "2026-12-24",
+              "outlet": "Military.com",
+              "image": "https://www.bing.com/th?id=ONUT.NRGC6JyCYaSUIG6Acxp0EQ"
+            },
+            {
+              "news_id": "3bb69b8d058e5c05a8e34a75c639d5db",
+              "url": "https://www.kiiitv.com/article/news/nation-world/attack-on-iran/iran-blames-united-states-drone-strike-iraq-killed-iranians-iraqi/507-5cdbedb4-f0e3-4b1e-bb7d-6d98a9e0da61",
+              "headline": "Iran blames US for rare drone strike in Iraq that killed 3 Iranians, 1 Iraqi",
+              "body": "Iran's foreign ministry has blamed the U.S. for a drone strike in Iraq that killed three Iranians...",
+              "published_date": "2026-12-22T19:10:15+00:00",
+              "outlet": "KIII Corpus Christi",
+              "image": "https://s.yimg.com/bo/fd880e01-28df-52a1-b035-cbbf66121264_1797944707408.jpg"
+            },
+            {
               "news_id": "cfb6e937f355590abd4b34cfbf5125ce",
               "url": "https://www.9news.com/article/news/nation-world/attack-on-iran/iran-blames-united-states-drone-strike-iraq-killed-iranians-iraqi/507-5cdbedb4-f0e3-4b1e-bb7d-6d98a9e0da61",
               "headline": "Iran blames US for rare drone strike in Iraq that killed 3 Iranians, 1 Iraqi",
@@ -25049,6 +25173,24 @@
               "published_date": "2026-12-22T06:37:15+00:00",
               "outlet": "9 News Denver",
               "image": "https://s.yimg.com/bo/765ea492-fe0d-5567-9364-b25d351b926a_1797944727639.jpg"
+            },
+            {
+              "news_id": "87b3dc1f1036545dac42385773686187",
+              "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2921225-viewpoint-emea-vlccs-guided-by-war-china-in-2027",
+              "headline": "Viewpoint: EMEA VLCCs guided by war, China in 2027",
+              "body": "The market for very large crude carriers (VLCC) in 2027 looks likely to be shaped by the same geopolitical shocks as in 2026, with much riding on the direction of the US-Iran war and Chinese buying.",
+              "published_date": "2026-12-24T19:10:15+00:00",
+              "outlet": "Argus Media",
+              "image": ""
+            },
+            {
+              "news_id": "6b8680a8e3295b8a8807f63ad67ab821",
+              "url": "https://www.iranintl.com/en/202612241835",
+              "headline": "Iranian MP threatens US and Israel with ‘painful’ retaliation",
+              "body": "Iran’s response to any renewed action by the United States and Israel would be “painful, devastating and agonizing,” the head ...",
+              "published_date": "2026-12-24",
+              "outlet": "Iran International",
+              "image": "https://www.bing.com/th?id=ONUT.yWuNa8Lf5fNWu945HCBdVA"
             },
             {
               "news_id": "a3e27fdb217f57ea8535724330193aea",
@@ -25069,6 +25211,15 @@
               "image": "https://www.bing.com/th?id=ONUT.WeIF5HwnxLEA5VhJILh0NA"
             },
             {
+              "news_id": "87cb42e36f5a5d81b7f088b33c74e06f",
+              "url": "https://www.cnbctv18.com/world/frozen-india-ties-us-iran-mediation-political-fault-lines-mark-pakistans-turbulent-2026-20060161.htm",
+              "headline": "Frozen India ties, US-Iran mediation, political fault lines mark Pakistan's turbulent 2026 - CNBC TV18",
+              "body": "Explore Pakistan's turbulent 2026 marked by political turmoil, Imran Khan's detention, strained ties with India, and its mediation in the US-Iran conflict.",
+              "published_date": "2026-12-24",
+              "outlet": "CNBCTV18",
+              "image": "https://www.bing.com/th?id=ONUT.lVdciFgCk2Jf_aVdKXQLBQ"
+            },
+            {
               "news_id": "75eae2c9fd955949a147693f00446762",
               "url": "https://www.iranintl.com/en/202612230564",
               "headline": "Video: Security forces deployed in Iran's Gorgan ahead of protest anniversary",
@@ -25076,6 +25227,15 @@
               "published_date": "2026-12-23",
               "outlet": "Iran International",
               "image": "https://www.bing.com/th?id=ONUT.F2GUvLBtyFUC24PMTecFnw"
+            },
+            {
+              "news_id": "533fb049ff3c5706885269de7893f251",
+              "url": "https://www.msn.com/en-us/news/other/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz/ar-AA2kfSAF?ocid=BingNewsVerp",
+              "headline": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
+              "body": "Iran's Revolutionary Guards also announced in the early hours of Thursday the \"destruction of the fourth unmanned US vessel\" ...",
+              "published_date": "2026-12-24",
+              "outlet": "Euronews on MSN",
+              "image": "https://www.bing.com/th?id=ORMS.5f56f609fb25ddb2515abfcd2d222b16"
             }
           ]
         }
@@ -25110,7 +25270,7 @@
       "disease_name": null,
       "event_date": "2026-09-17",
       "first_reported_date": "2026-09-17",
-      "last_updated_date": "2026-12-23",
+      "last_updated_date": "2026-12-24",
       "days_since_event": 98,
       "source_count": 1,
       "should_report": false,
@@ -25124,7 +25284,7 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 30
+        "news": 32
       },
       "source_links": [],
       "key_links": [
@@ -25283,9 +25443,17 @@
         {
           "headline": "Super El Niño's Effects to Last Through 2027",
           "published_date": "2026-12-23T06:30:06+00:00"
+        },
+        {
+          "headline": "[WMO 보고서] “극심한 엘니뇨(El Niño) 현상, 정점…영향은 2027년까지 지속될 전망”",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "How El Niño and La Niña affect floods and drought in Thailand",
+          "published_date": "2026-12-24"
         }
       ],
-      "news_total": 30,
+      "news_total": 32,
       "logs": [
         {
           "log_date": "2026-09-17",
@@ -25462,7 +25630,7 @@
       "incident_id": "20261023-MY-MS",
       "tree_id": "85a1b2c3d4e5f60718293a4b5c6d7e8f",
       "canonical_name": "Northeast Monsoon — Malaysia",
-      "summary": "The Kuching South City Council (MBKS) estimates that a comprehensive study to assess flooding and flash-flood problems across Kuching South would cost about RM5 million and take two years to complete. The study is being proposed as a step toward addressing the city's recurring flood issues.",
+      "summary": "The Kuching South City Council (MBKS) estimates that a comprehensive study to assess flooding and flash-flood problems across Kuching South would cost about RM5 million and take two years to complete. The study is being proposed as a step toward addressing the city's recurring flood issues.\nCoca-Cola Bottlers Malaysia has partnered with Yayasan Ikhlas on a flood preparedness initiative aimed at reaching more than 70,000 individuals in flood-prone states, including Kelantan, Pahang and Sabah. The programme adds a private-sector component to ongoing Northeast Monsoon readiness efforts.",
       "country": "Malaysia",
       "iso2": "MY",
       "lat": 4.2,
@@ -25500,10 +25668,18 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 20
+        "news": 21
       },
       "source_links": [],
       "key_links": [
+        {
+          "kind": "news",
+          "label": "Coca-Cola Bottlers Malaysia Partners With Yayasan Ikhlas To Strengthen Flood Preparedness",
+          "url": "https://pokde.net/lifestyle/food-travel/coca-cola-bottlers-malaysia-yayasan",
+          "source": "Pokde.Net",
+          "date": "2026-12-24",
+          "reason": "Latest log"
+        },
         {
           "kind": "news",
           "label": "El Nino raises water fears in Malaysia",
@@ -25611,9 +25787,13 @@
         {
           "headline": "MBKS estimates RM5 mln needed for comprehensive flood study in Kuching South",
           "published_date": "2026-12-24"
+        },
+        {
+          "headline": "Coca-Cola Bottlers Malaysia Partners With Yayasan Ikhlas To Strengthen Flood Preparedness",
+          "published_date": "2026-12-24"
         }
       ],
-      "news_total": 20,
+      "news_total": 21,
       "logs": [
         {
           "log_date": "2026-10-23",
@@ -25671,7 +25851,7 @@
         },
         {
           "log_date": "2026-12-24",
-          "summary": "The Kuching South City Council (MBKS) estimates that a comprehensive study to assess flooding and flash-flood problems across Kuching South would cost about RM5 million and take two years to complete. The study is being proposed as a step toward addressing the city's recurring flood issues.",
+          "summary": "The Kuching South City Council (MBKS) estimates that a comprehensive study to assess flooding and flash-flood problems across Kuching South would cost about RM5 million and take two years to complete. The study is being proposed as a step toward addressing the city's recurring flood issues.\nCoca-Cola Bottlers Malaysia has partnered with Yayasan Ikhlas on a flood preparedness initiative aimed at reaching more than 70,000 individuals in flood-prone states, including Kelantan, Pahang and Sabah. The programme adds a private-sector component to ongoing Northeast Monsoon readiness efforts.",
           "news": [
             {
               "news_id": "e139ae917a975e08a302c9470ce96561",
@@ -25690,6 +25870,15 @@
               "published_date": "2026-12-23",
               "outlet": "Asia News Network",
               "image": ""
+            },
+            {
+              "news_id": "60593f0bff295380b226cd531efa4818",
+              "url": "https://pokde.net/lifestyle/food-travel/coca-cola-bottlers-malaysia-yayasan",
+              "headline": "Coca-Cola Bottlers Malaysia Partners With Yayasan Ikhlas To Strengthen Flood Preparedness",
+              "body": "Coca-Cola Bottlers Malaysia flood preparedness initiative with Yayasan Ikhlas targets over 70,000 individuals in flood-prone states including Kelantan, Pahang and Sabah.",
+              "published_date": "2026-12-24",
+              "outlet": "Pokde.Net",
+              "image": "https://www.bing.com/th?id=ONUT.FJW-LOqHs80LQM1bfj8JHw"
             }
           ]
         }
@@ -25700,7 +25889,7 @@
       "incident_id": "20261204-CD-DI",
       "tree_id": "a523db48af1c485682201578320d3e67",
       "canonical_name": "Ebola Ituri, DR Congo 2026-12-04",
-      "summary": "WHO and Africa CDC relocated Ebola response coordination to Kinshasa and renewed calls for a truce after 138 verified attacks in eastern DR Congo, where the outbreak has killed nearly 6,900 people. Uganda’s health ministry halted Faith of Unity mass gatherings over cross-border Ebola risk, and reporting said the DR Congo outbreak is spreading faster than the 2014 West African epidemic.",
+      "summary": "WHO and Africa CDC relocated Ebola response coordination to Kinshasa and renewed calls for a truce after 138 verified attacks in eastern DR Congo, where the outbreak has killed nearly 6,900 people. Uganda’s health ministry halted Faith of Unity mass gatherings over cross-border Ebola risk, and reporting said the DR Congo outbreak is spreading faster than the 2014 West African epidemic.\nDocuments show that health authorities in rebel-held eastern DR Congo have recorded four times the official Ebola case count, suggesting significant underreporting in areas outside government control. Separately, Nairobi Hospital is seeking nearly Sh100 million in reimbursement from Kenya’s Ministry of Health for Ebola treatment costs, and a person in Israel was hospitalized for suspected Ebola after traveling from the DR Congo–Uganda border region.",
       "country": "DR Congo",
       "iso2": "CD",
       "lat": -4.0,
@@ -25738,7 +25927,7 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 99
+        "news": 110
       },
       "source_links": [
         {
@@ -25942,6 +26131,10 @@
           "published_date": "2026-12-19T05:39:45+00:00"
         },
         {
+          "headline": "Person hospitalized in Israel for possible Ebola after trip to DR Congo",
+          "published_date": "2026-12-19T19:11:08+00:00"
+        },
+        {
           "headline": "IMF unlocks $755 million for Congo as Ebola outbreak spreads",
           "published_date": "2026-12-20"
         },
@@ -26078,6 +26271,10 @@
           "published_date": "2026-12-23"
         },
         {
+          "headline": "Kenya declares end to Ebola outbreak after 42 days with no new cases",
+          "published_date": "2026-12-23"
+        },
+        {
           "headline": "World Health Organization (WHO) congratulates Kenya on ending Ebola, but upholds need for vigilance - Pan African Visions",
           "published_date": "2026-12-23"
         },
@@ -26087,6 +26284,10 @@
         },
         {
           "headline": "Kenya Declares Ebola Outbreak Over After 42 Days Without New Cases",
+          "published_date": "2026-12-23"
+        },
+        {
+          "headline": "Kenya Declares End of Ebola Outbreak as Regional Preparedness Holds Firm",
           "published_date": "2026-12-23"
         },
         {
@@ -26182,15 +26383,47 @@
           "published_date": "2026-12-23T19:16:31+00:00"
         },
         {
+          "headline": "Explainer: How Kenya Won Its Fight Against Ebola Outbreak",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "Rebel-Held Congo Ebola Cases Reportedly Fourfold Official Count",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "NTV Kenya: Nairobi Hospital seeks Sh100m refund for Ebola treatment",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "Weekly Health Update | WHO Calls for Ebola Ceasefire, Côte d’Ivoire Expands HIV Coverage",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "WHO Declares Kenya Ebola-free",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "Kenya ends Ebola outbreak after 42 days without new case",
+          "published_date": "2026-12-24"
+        },
+        {
           "headline": "Kenya Declared Ebola-Free After 42 Days Without a New Case",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "WHO chief congratulates Kenya on swift containment of Ebola outbreak",
           "published_date": "2026-12-24"
         },
         {
           "headline": "Health ministry halts Faith of Unity mass gatherings citing cross-border Ebola risk",
           "published_date": "2026-12-24T06:34:40+00:00"
+        },
+        {
+          "headline": "Ebola Cases in Rebel-Held Congo Exceed Official Figures, Documents Show",
+          "published_date": "2026-12-24T19:11:08+00:00"
         }
       ],
-      "news_total": 99,
+      "news_total": 110,
       "logs": [
         {
           "log_date": "2026-12-17",
@@ -26626,8 +26859,17 @@
         },
         {
           "log_date": "2026-12-24",
-          "summary": "WHO and Africa CDC relocated Ebola response coordination to Kinshasa and renewed calls for a truce after 138 verified attacks in eastern DR Congo, where the outbreak has killed nearly 6,900 people. Uganda’s health ministry halted Faith of Unity mass gatherings over cross-border Ebola risk, and reporting said the DR Congo outbreak is spreading faster than the 2014 West African epidemic.",
+          "summary": "WHO and Africa CDC relocated Ebola response coordination to Kinshasa and renewed calls for a truce after 138 verified attacks in eastern DR Congo, where the outbreak has killed nearly 6,900 people. Uganda’s health ministry halted Faith of Unity mass gatherings over cross-border Ebola risk, and reporting said the DR Congo outbreak is spreading faster than the 2014 West African epidemic.\nDocuments show that health authorities in rebel-held eastern DR Congo have recorded four times the official Ebola case count, suggesting significant underreporting in areas outside government control. Separately, Nairobi Hospital is seeking nearly Sh100 million in reimbursement from Kenya’s Ministry of Health for Ebola treatment costs, and a person in Israel was hospitalized for suspected Ebola after traveling from the DR Congo–Uganda border region.",
           "news": [
+            {
+              "news_id": "0b884230a4e85e4f87fa28d810e3407f",
+              "url": "https://www.dawan.africa/news/explainer-how-kenya-won-its-fight-against-ebola-outbreak",
+              "headline": "Explainer: How Kenya Won Its Fight Against Ebola Outbreak",
+              "body": "How Kenya contained Ebola, where it nearly failed, and what it must fix before the next outbreak.",
+              "published_date": "2026-12-24",
+              "outlet": "dawan",
+              "image": "https://www.bing.com/th?id=ONUT.6OOynZI4rkIV3VkGQ5r99Q"
+            },
             {
               "news_id": "9f6b5862fed4565da6d736644598742e",
               "url": "https://www.channelstv.com/2026/12/23/kenya-officially-ebola-free/",
@@ -26656,6 +26898,24 @@
               "image": "https://www.bing.com/th?id=ONUT.lbjnv692I7lrsu18W5EPwA"
             },
             {
+              "news_id": "61bbe8b0c3d4555c90083408c8b8d02f",
+              "url": "https://ijr.com/discover/rebel-held-congo-ebola-cases-reportedly-fourfold-official-count-aeff2e9c",
+              "headline": "Rebel-Held Congo Ebola Cases Reportedly Fourfold Official Count",
+              "body": "The DRC’s Bundibugyo Ebola outbreak has killed nearly 6,900 people among more than 13,700 confirmed cases, with eastern ...",
+              "published_date": "2026-12-24",
+              "outlet": "Independent Journal Review",
+              "image": "https://www.bing.com/th?id=ONUT.kmXtpyaAJRKmc2YjxKlQnw"
+            },
+            {
+              "news_id": "bf8325c92a3d5b5c901c899231165b3c",
+              "url": "https://ntvkenya.co.ke/news/nairobi-hospital-seeks-sh100m-refund-for-ebola-treatment/",
+              "headline": "NTV Kenya: Nairobi Hospital seeks Sh100m refund for Ebola treatment",
+              "body": "The Nairobi Hospital wants the Ministry of Health to reimburse nearly Sh100 million it spent",
+              "published_date": "2026-12-24",
+              "outlet": "NTV Kenya",
+              "image": "https://www.bing.com/th?id=ONUT.i5d9lg8wZL30c4dhEqecYQ"
+            },
+            {
               "news_id": "f85282a833935fc2a39eba08e2ef2255",
               "url": "https://www.monitor.co.ug/uganda/news/national/health-ministry-halts-faith-of-unity-mass-gatherings-citing-cross-border-ebola-risk-11259450",
               "headline": "Health ministry halts Faith of Unity mass gatherings citing cross-border Ebola risk",
@@ -26663,6 +26923,51 @@
               "published_date": "2026-12-24T06:34:40+00:00",
               "outlet": "Monitor",
               "image": "https://www.bing.com/th?id=ONUT.fyOKuB1_sEmyk6J_OWTMag"
+            },
+            {
+              "news_id": "e656e75c4e8559298132bef279e7e878",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-24/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show",
+              "headline": "Ebola Cases in Rebel-Held Congo Exceed Official Figures, Documents Show",
+              "body": "DAKAR, Dec 24 (Reuters) - Health authorities in rebel-held eastern Democratic Republic of Congo have recorded four times ...",
+              "published_date": "2026-12-24T19:11:08+00:00",
+              "outlet": "U.S. News & World Report",
+              "image": "https://www.bing.com/th?id=ONUT.NrPH69aa6cuoPDP6osZiAg"
+            },
+            {
+              "news_id": "7340ef8a270157ffbea055f7e96c9854",
+              "url": "https://www.ecofinagency.com/news-services/2412-62100-weekly-health-update-who-calls-for-ebola-ceasefire-cote-d-ivoire-expands-hiv-coverage",
+              "headline": "Weekly Health Update | WHO Calls for Ebola Ceasefire, Côte d’Ivoire Expands HIV Coverage",
+              "body": "This week in African health news, an outbreak of Bundibugyo Ebola virus disease in the Democratic Republic of the Congo, a surge in cholera cases in Mozambique and anthrax-related deaths in Kenya dominate the headlines. On health financing, the World Health Organization (WHO) warns of the financial strain healthcare costs...",
+              "published_date": "2026-12-24",
+              "outlet": "Ecofin Agency",
+              "image": ""
+            },
+            {
+              "news_id": "549f523e70725a0eb4f35e8f061bc39c",
+              "url": "https://www.rttnews.com/3725428/who-declares-kenya-ebola-free.aspx",
+              "headline": "WHO Declares Kenya Ebola-free",
+              "body": "The World Health Organization on Wednesday declared Kenya being free of Ebola after completing 42 days without a confirmed case, while underlining the need to remain alert amid ongoing transmission in the region.",
+              "published_date": "2026-12-24",
+              "outlet": "RTTNews",
+              "image": "https://www.bing.com/th?id=ONUT.pMsHfNj7iRsUA0utSNwJyw"
+            },
+            {
+              "news_id": "f819909dcf9b5d2e8f7a61380c6f3f6a",
+              "url": "https://www.timesofisrael.com/liveblog_entry/person-hospitalized-in-israel-for-possible-ebola-after-trip-to-dr-congo/",
+              "headline": "Person hospitalized in Israel for possible Ebola after trip to DR Congo",
+              "body": "An individual who developed a fever after returning to Israel from the border region between Uganda and the Democratic ...",
+              "published_date": "2026-12-19T19:11:08+00:00",
+              "outlet": "The Times of Israel",
+              "image": "https://www.bing.com/th?id=ONUT.-W8RV3eQ75SvXRa5-U_dWA"
+            },
+            {
+              "news_id": "5e25af67170a5341b9cec020e879840f",
+              "url": "https://www.gbcghanaonline.com/africa/kenya-declares-end-to-ebola-outbreak-after-42-days-with-no-new-cases/2026/",
+              "headline": "Kenya declares end to Ebola outbreak after 42 days with no new cases",
+              "body": "Kenyan health officials have declared the country free of Ebola. The announcement follows 42 consecutive days without a new infection. It closes a tense",
+              "published_date": "2026-12-23",
+              "outlet": "GBC Ghana Online",
+              "image": "https://www.bing.com/th?id=ONUT.urCl1FE55VPssKgL4bN9Yw"
             },
             {
               "news_id": "1bf40fb0cb805355b8c84c38fdba68d8",
@@ -26683,6 +26988,15 @@
               "image": "https://www.bing.com/th?id=ONUT.qaLOuhRhmEpQewkyJt2LoA"
             },
             {
+              "news_id": "f9076e36fd095ab5918282792fe66b2e",
+              "url": "https://streamlinefeed.co.ke/news/kenya-ends-ebola-outbreak-after-42-days-without-new-case",
+              "headline": "Kenya ends Ebola outbreak after 42 days without new case",
+              "body": "Kenya declared its Ebola outbreak over on 23 December after 42 days without a new case; all nine infections and two deaths stayed within one linked cluster.",
+              "published_date": "2026-12-24",
+              "outlet": "streamlinefeed",
+              "image": "https://www.bing.com/th?id=ONUT.hfYMLMiQZaY3OdFUT-NBSA"
+            },
+            {
               "news_id": "02ee27f26aa6556c935949caafee0b22",
               "url": "https://www.tvcnews.tv/kenya-declares-ebola-outbreak-over-after-42-days-without-new-cases/",
               "headline": "Kenya Declares Ebola Outbreak Over After 42 Days Without New Cases",
@@ -26699,6 +27013,24 @@
               "published_date": "2026-12-24",
               "outlet": "allAfrica.com on MSN",
               "image": ""
+            },
+            {
+              "news_id": "040e00a5d8c050509d4c7e79cbc000b8",
+              "url": "https://www.kbc.co.ke/who-chief-congratulates-kenya-on-swift-containment-of-ebola-outbreak/",
+              "headline": "WHO chief congratulates Kenya on swift containment of Ebola outbreak",
+              "body": "The World Health Organisation (WHO) Director-General, Tedros Ghebreyesus has congratulated Kenya for swiftly containing the Bundibugyo Ebola outbreak following the country’s official declara…",
+              "published_date": "2026-12-24",
+              "outlet": "KBC",
+              "image": "https://www.bing.com/th?id=ONUT.6THSDa3QzcQQ2oT9xhYuSw"
+            },
+            {
+              "news_id": "b425378248ff5de09a74f31ccfbd80a3",
+              "url": "https://www.talkafrica.co.ke/kenya-declares-end-of-ebola-outbreak-as-regional-preparedness-holds-firm/",
+              "headline": "Kenya Declares End of Ebola Outbreak as Regional Preparedness Holds Firm",
+              "body": "By Winnie Kamau Nairobi, Kenya: Kenya has officially declared the end of its first recorded Ebola Bundibugyo virus outbreak after 42 consecutive days",
+              "published_date": "2026-12-23",
+              "outlet": "talkafrica",
+              "image": "https://www.bing.com/th?id=ONUT.6FzFgrAD3HaLjRFod1Q_sA"
             },
             {
               "news_id": "cc21e37708115db591a29cb53f5ec8bd",
@@ -26877,7 +27209,7 @@
       "incident_id": "20261215-XX-DI",
       "tree_id": "a787f0cb552a457cb66caa9ea57dd39a",
       "canonical_name": "WHO’s Global 2026-12-15",
-      "summary": "China confirmed three cases of MERS-CoV infection and one death, and WHO issued an update on the event. WHO also said current COVID-19 vaccines still provide good protection against severe disease and death following a review. A separate NPR roundup listed measles, AI and robots, and unspent HIV money among the top global health stories of 2026.",
+      "summary": "WHO reported that the PJ.2.1 “Perijove” COVID-19 variant has been detected in more than 30 countries, including the United States, and issued a vaccine advisory. The agency said existing vaccines still protect against severe disease and death.",
       "country": "",
       "iso2": "XX",
       "lat": null,
@@ -26901,7 +27233,7 @@
       "disease_name": null,
       "event_date": "2026-12-15",
       "first_reported_date": "2026-12-15",
-      "last_updated_date": "2026-12-23",
+      "last_updated_date": "2026-12-24",
       "days_since_event": 9,
       "source_count": 1,
       "should_report": false,
@@ -26914,7 +27246,7 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 3
+        "news": 6
       },
       "source_links": [
         {
@@ -26940,7 +27272,7 @@
           "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
           "source": "NPR",
           "date": "2026-12-18",
-          "reason": "Latest log"
+          "reason": "Related article"
         }
       ],
       "physical": {
@@ -26963,11 +27295,23 @@
           "published_date": "2026-12-22"
         },
         {
+          "headline": "World 2026 in review: Nations grapple with AI, protests",
+          "published_date": "2026-12-23"
+        },
+        {
           "headline": "WHO says Covid jabs still effective",
           "published_date": "2026-12-23T18:21:32+00:00"
+        },
+        {
+          "headline": "COVID’s ‘Perijove’ Variant Detected In 30 Countries, WHO Issues Vaccine Advisory | Outlook India",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "WORLD IN BRIEF: Uganda backs Museveni’s son for 2031 race, Kenya ends Ebola outbreak, Ukraine, Russia begin Christmas truce and other stories - Businessday NG",
+          "published_date": "2026-12-24"
         }
       ],
-      "news_total": 3,
+      "news_total": 6,
       "logs": [
         {
           "log_date": "2026-12-23",
@@ -27001,9 +27345,42 @@
               "image": "https://s.yimg.com/fz/api/res/1.2/78IK54KN64FM.Nq_9BWq_g--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/afp.com/f6d991ad85914273251273152c5c463d.jpg_up.jpg"
             }
           ]
+        },
+        {
+          "log_date": "2026-12-24",
+          "summary": "WHO reported that the PJ.2.1 “Perijove” COVID-19 variant has been detected in more than 30 countries, including the United States, and issued a vaccine advisory. The agency said existing vaccines still protect against severe disease and death.",
+          "news": [
+            {
+              "news_id": "4f01ce11371b5dd182c901fd33d64da9",
+              "url": "https://www.outlookindia.com/international/covids-perijove-variant-detected-in-30-countries-who-issues-vaccine-advisory",
+              "headline": "COVID’s ‘Perijove’ Variant Detected In 30 Countries, WHO Issues Vaccine Advisory | Outlook India",
+              "body": "WHO says the PJ.2.1 or Perijove COVID-19 variant is spreading in more than 30 countries, including the US, but existing vaccines still protect against severe disease and death.",
+              "published_date": "2026-12-24",
+              "outlet": "Outlook India",
+              "image": "https://www.bing.com/th?id=ONUT.sySFYhnJfMXedpd7GkmOnQ"
+            },
+            {
+              "news_id": "5efec92661725545ae1b5c79199dd746",
+              "url": "https://businessday.ng/africa/article/world-in-brief-uganda-backs-musevenis-son-for-2031-race-kenya-ends-ebola-outbreak-ukraine-russia-begin-christmas-truce-and-other-stories/",
+              "headline": "WORLD IN BRIEF: Uganda backs Museveni’s son for 2031 race, Kenya ends Ebola outbreak, Ukraine, Russia begin Christmas truce and other stories - Businessday NG",
+              "body": "A two-day Christmas ceasefire between Ukraine and Russia has begun, following a wave of Russian air strikes that killed at...",
+              "published_date": "2026-12-24",
+              "outlet": "Business Day",
+              "image": "https://www.bing.com/th?id=ONUT.DGkVeeOL6qkcZqgyjtfNJg"
+            },
+            {
+              "news_id": "da5de11abbea5166a3a2825de7500a58",
+              "url": "https://www.yahoo.com/news/world/articles/world-2026-review-nations-grapple-150442157.html",
+              "headline": "World 2026 in review: Nations grapple with AI, protests",
+              "body": "The top stories in the world in 2026 including the international efforts to rein in AI, an Ebola outbreak, elections and protests in Iran.",
+              "published_date": "2026-12-23",
+              "outlet": "United Press International · via Yahoo News",
+              "image": "https://media.zenfs.com/en/united_press_international_articles_356/23ae249073fbed6a39e0ba880514bf37.jpg_up.jpg"
+            }
+          ]
         }
       ],
-      "logs_total": 1
+      "logs_total": 2
     },
     {
       "incident_id": "20261216-XX-EQ",
@@ -28786,7 +29163,7 @@
       "disease_name": null,
       "event_date": "2026-12-19",
       "first_reported_date": "2026-12-19",
-      "last_updated_date": "2026-12-22",
+      "last_updated_date": "2026-12-24",
       "days_since_event": 5,
       "source_count": 2,
       "should_report": true,
@@ -28800,7 +29177,7 @@
         "gdacs": 1,
         "ercc": 0,
         "healthmap": 0,
-        "news": 31
+        "news": 32
       },
       "source_links": [
         {
@@ -28978,9 +29355,13 @@
         {
           "headline": "Officials receives 166 reports following earthquake in Van, Interior Minister says",
           "published_date": "2026-12-22T19:42:50+00:00"
+        },
+        {
+          "headline": "Armenia highlights importance of seismic monitoring amid regional earthquakes",
+          "published_date": "2026-12-24"
         }
       ],
-      "news_total": 31,
+      "news_total": 32,
       "logs": [
         {
           "log_date": "2026-12-20",
@@ -29315,7 +29696,7 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 14
+        "news": 15
       },
       "source_links": [
         {
@@ -29418,9 +29799,13 @@
         {
           "headline": "3 coronaviruses, Nipah, multiple variants in 24 years: Experts call viral infections the biggest man-made crisis",
           "published_date": "2026-12-24"
+        },
+        {
+          "headline": "పల్నాడు జిల్లాలో నిపా వైరస్ కలకలం, ఏపీలో హైఅలర్ట్..!",
+          "published_date": "2026-12-24"
         }
       ],
-      "news_total": 14,
+      "news_total": 15,
       "logs": [
         {
           "log_date": "2026-12-22",
@@ -29742,7 +30127,7 @@
       "incident_id": "20261220-CN-DI",
       "tree_id": "3fd4ff54afca4e648677277fb19eaa8a",
       "canonical_name": "Middle China 2026-12-20",
-      "summary": "In this batch, Pakistan’s PMA raised concerns about the country’s preparedness to detect MERS-CoV, while Vietnam warned of the risk of epidemic intrusion and said it was strengthening measures. The Philippines’ health department said no cases had been recorded there and the public need not be alarmed. Other coverage was largely explanatory or recapped the outbreak without adding new investigation findings.",
+      "summary": "In this batch, Pakistan’s PMA raised concerns about the country’s preparedness to detect MERS-CoV, while Vietnam warned of the risk of epidemic intrusion and said it was strengthening measures. The Philippines’ health department said no cases had been recorded there and the public need not be alarmed. Other coverage was largely explanatory or recapped the outbreak without adding new investigation findings.\nIndia has tightened airport surveillance for international passengers following the MERS-CoV outbreak in China, with an immunization advisory member urging vigilance while ruling out panic. Tajikistan has strengthened sanitary and epidemiological controls at its borders, and experts in Catalonia assessed the local risk as very low as WHO continues investigating the origin of the three infections.",
       "country": "China",
       "iso2": "CN",
       "lat": 35.9,
@@ -29780,7 +30165,7 @@
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 88
+        "news": 94
       },
       "source_links": [
         {
@@ -29828,6 +30213,10 @@
         "gdacs_population": null
       },
       "news": [
+        {
+          "headline": "One dead as China reports first MERS coronavirus cases since 2015",
+          "published_date": "2024-01-26"
+        },
         {
           "headline": "CDC monitoring China MERS outbreak - Taipei Times",
           "published_date": "2026-12-01"
@@ -30153,6 +30542,10 @@
           "published_date": "2026-12-23"
         },
         {
+          "headline": "Deadly MERS Outbreak in China Raises New Fears",
+          "published_date": "2026-12-23T00:00:00+00:00"
+        },
+        {
           "headline": "Deadly MERS virus returns to China after 11 years. Should Americans worry?",
           "published_date": "2026-12-23T06:25:46+00:00"
         },
@@ -30165,7 +30558,19 @@
           "published_date": "2026-12-23T19:15:51+00:00"
         },
         {
+          "headline": "'Stay Alert': India Tightens Airport Surveillance After MERS-CoV Outbreak In China",
+          "published_date": "2026-12-24"
+        },
+        {
           "headline": "New 'camel Covid' found in China has 1-in-3 kill rate - all we know about crisis",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "Virus concerns in China: Tajikistan tightens border controls",
+          "published_date": "2026-12-24"
+        },
+        {
+          "headline": "The appearance of MERS in China awakens the ghosts of covid-19: are there reasons to worry?",
           "published_date": "2026-12-24"
         },
         {
@@ -30177,11 +30582,15 @@
           "published_date": "2026-12-24"
         },
         {
+          "headline": "WHO Monitors MERS Outbreak in China After Three Cases and One Death",
+          "published_date": "2026-12-24"
+        },
+        {
           "headline": "China records 3 cases of MERS-CoV, Vietnam warns of the risk of epidemic intrusion",
           "published_date": "2026-12-24T06:33:57+00:00"
         }
       ],
-      "news_total": 88,
+      "news_total": 94,
       "logs": [
         {
           "log_date": "2026-12-21",
@@ -30914,8 +31323,17 @@
         },
         {
           "log_date": "2026-12-24",
-          "summary": "In this batch, Pakistan’s PMA raised concerns about the country’s preparedness to detect MERS-CoV, while Vietnam warned of the risk of epidemic intrusion and said it was strengthening measures. The Philippines’ health department said no cases had been recorded there and the public need not be alarmed. Other coverage was largely explanatory or recapped the outbreak without adding new investigation findings.",
+          "summary": "In this batch, Pakistan’s PMA raised concerns about the country’s preparedness to detect MERS-CoV, while Vietnam warned of the risk of epidemic intrusion and said it was strengthening measures. The Philippines’ health department said no cases had been recorded there and the public need not be alarmed. Other coverage was largely explanatory or recapped the outbreak without adding new investigation findings.\nIndia has tightened airport surveillance for international passengers following the MERS-CoV outbreak in China, with an immunization advisory member urging vigilance while ruling out panic. Tajikistan has strengthened sanitary and epidemiological controls at its borders, and experts in Catalonia assessed the local risk as very low as WHO continues investigating the origin of the three infections.",
           "news": [
+            {
+              "news_id": "0f8f602c65095488b959823653214787",
+              "url": "https://www.etvbharat.com/en/bharat/stay-alert-india-tightens-airport-surveillance-after-mers-cov-outbreak-in-china-international-passengers-enn26122403118",
+              "headline": "'Stay Alert': India Tightens Airport Surveillance After MERS-CoV Outbreak In China",
+              "body": "National Technical Advisory Group on Immunization member, Dr NK Arora, has advised vigilance but ruled out need for panic as WHO investigates source of infections.",
+              "published_date": "2026-12-24",
+              "outlet": "ETV Bharat",
+              "image": "https://www.bing.com/th?id=ONUT.v_QQ8_YtCVKH1Yna4rZ4Ow"
+            },
             {
               "news_id": "9fc432346f9556949688d0198f90bca6",
               "url": "https://www.msn.com/en-us/news/other/chinas-deadly-mystery-virus-explained-and-how-to-stop-spread/ar-AA2kc3Z8?ocid=BingNewsVerp",
@@ -30924,6 +31342,24 @@
               "published_date": "2026-12-24",
               "outlet": "Daily Express US on MSN",
               "image": "https://www.bing.com/th?id=ONUT.ZJiFAedn44rVJPyAN1R3BQ"
+            },
+            {
+              "news_id": "b0118197584954e1821821586fda10a9",
+              "url": "https://zamin.uz/en/world/230714-virus-concerns-in-china-tajikistan-tightens-border-controls.html",
+              "headline": "Virus concerns in China: Tajikistan tightens border controls",
+              "body": "Tajikistan has strengthened sanitary and epidemiological controls at its national borders following reports of MERS-CoV infections in the Chinese city of…",
+              "published_date": "2026-12-24",
+              "outlet": "Zamin.uz",
+              "image": "https://www.bing.com/th?id=ONUT.-lZN2XzUqGWOhIf6U84IuQ"
+            },
+            {
+              "news_id": "bf401eceabf756499c11127ec9902bc5",
+              "url": "https://en.ara.cat/society/the-appearance-of-mers-in-china-awakens-the-ghosts-of-covid-19-are-there-reasons-to-worry_1_5952901.html",
+              "headline": "The appearance of MERS in China awakens the ghosts of covid-19: are there reasons to worry?",
+              "body": "Experts assure that the risk in Catalonia is very low while Chinese authorities and the WHO investigate the origin of the three infections",
+              "published_date": "2026-12-24",
+              "outlet": "en.ara",
+              "image": "https://www.bing.com/th?id=ONUT.A4CGXU33eCDkBHrPxyy5kg"
             },
             {
               "news_id": "e78b405fbb4157e1b42ac3f8107fc4ac",
@@ -30971,6 +31407,15 @@
               "image": "https://www.bing.com/th?id=ORMS.e4a70a68b3586f569f7a38802af986d7"
             },
             {
+              "news_id": "fc5102f5d2075f63a17a58b73783e30d",
+              "url": "https://www.newsmax.com/world/globaltalk/mers-china-artificial-intelligence/2026/12/23/id/1280563/",
+              "headline": "Deadly MERS Outbreak in China Raises New Fears",
+              "body": "Three unexplained cases of Middle East respiratory syndrome (MERS) in China, including one death, are drawing renewed ...",
+              "published_date": "2026-12-23T00:00:00+00:00",
+              "outlet": "Newsmax",
+              "image": "https://www.bing.com/th?id=ONUT.vIQf3lcCbI9whrLog_CTJQ"
+            },
+            {
               "news_id": "7f12ee5cff65504bbba8393b2949279c",
               "url": "https://www.yahoo.com/news/science/articles/deadly-mers-outbreak-china-raises-192856257.html",
               "headline": "Deadly MERS Outbreak in China Raises New Fears",
@@ -30996,6 +31441,24 @@
               "published_date": "2026-12-23",
               "outlet": "AOL",
               "image": "https://www.bing.com/th?id=ONUT._DO5TlE8jFOSzaVSfdnLmQ"
+            },
+            {
+              "news_id": "e1d76ae776275f308e16519257ecc117",
+              "url": "https://mx.ibtimes.com/mers-outbreak-china-urumqi-8805",
+              "headline": "WHO Monitors MERS Outbreak in China After Three Cases and One Death",
+              "body": "The WHO is monitoring a MERS outbreak in Urumqi involving three cases and one death, while China investigates the source of the infections and says there is no evidence of sustained transmission.",
+              "published_date": "2026-12-24",
+              "outlet": "International Business Times",
+              "image": "https://www.bing.com/th?id=ONUT.BZEmxp603fq0bYAdzo51bQ"
+            },
+            {
+              "news_id": "2d400b891d6856bbadb000cae94a9a59",
+              "url": "https://thekenyandiaspora.com/stories/10286/One-dead-as-China-reports-first-MERS-coronavirus-cases-since-2015",
+              "headline": "One dead as China reports first MERS coronavirus cases since 2015",
+              "body": "MERS is a respiratory disease caused by a coronavirus first identified in Saudi Arabia in 2012. It is different from SARS-CoV-2, the virus responsible for COVID-19.",
+              "published_date": "2024-01-26",
+              "outlet": "thekenyandiaspora",
+              "image": "https://www.bing.com/th?id=ONUT.x_qQvbU83R9ty5L1mKoWeA"
             }
           ]
         }
