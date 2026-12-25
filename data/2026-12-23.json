@@ -1,36 +1,36 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-23",
-  "generated_at": "2026-12-25T07:47:18Z",
+  "generated_at": "2026-12-25T19:23:34Z",
   "as_of": "2026-12-23",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 9,
-    "new_today": 1,
-    "critical": 1,
+    "reportable_total": 8,
+    "new_today": 0,
+    "critical": 0,
     "high": 3,
     "medium": 5,
     "low": 0,
     "disease_outbreaks": 2,
-    "countries_affected": 7,
-    "news_total": 107,
-    "max_magnitude": 7.1,
+    "countries_affected": 6,
+    "news_total": 22,
+    "max_magnitude": 5.9,
     "by_severity": {
-      "CRITICAL": 1,
+      "CRITICAL": 0,
       "HIGH": 3,
       "MEDIUM": 5,
       "LOW": 0
     },
     "by_type": {
-      "Earthquake": 7,
+      "Earthquake": 6,
       "Disease": 2
     },
     "by_region": {
       "Europe": 2,
       "Unknown": 2,
       "Americas": 2,
-      "Asia": 2,
+      "Asia": 1,
       "Africa": 1
     }
   },
@@ -88,15 +88,6 @@
       "region": "Europe",
       "country_group": "C",
       "max_severity": "HIGH"
-    },
-    {
-      "country": "Japan",
-      "count": 1,
-      "max_sev_rank": 4,
-      "iso2": "JP",
-      "region": "Asia",
-      "country_group": "A",
-      "max_severity": "LOW"
     }
   ],
   "incidents": [
@@ -210,15 +201,6 @@
           "summary": "News reports describe earthquakes on Russia's Kamchatka Peninsula near Ossora, including a magnitude 5.0 event roughly 55 km east-northeast of the locality and a magnitude 5.4 event about 54 km east-northeast of Ossora dated December 18. No damage or casualty information is provided, and the reported magnitudes and dates differ from the M5.7 figure, so the items may reflect revised magnitude estimates or a separate nearby event.",
           "news": [
             {
-              "news_id": "2395588074f053b192483bbdd3d5a681",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-5-0-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jJafn?ocid=BingNewsVerp",
-              "headline": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
-              "body": "A magnitude 5.0 earthquake occurred near the Kamchatka Peninsula in Russia. The epicenter was about 55 km east-northeast of ...",
-              "published_date": "2026-12-17",
-              "outlet": "afarTV on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.h-AyxkfKyCknO_-SeD-kaA"
-            },
-            {
               "news_id": "63666cbbd2bc5bda9707094bb6006565",
               "url": "https://www.msn.com/en-us/news/other/m54-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jPLaL?ocid=BingNewsVerp",
               "headline": "M5.4 earthquake strikes Kamchatka Peninsula, Russia",
@@ -233,6 +215,15 @@
               "headline": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
               "body": "A magnitude 5.0 earthquake occurred near the Kamchatka Peninsula in Russia, about 55 km east-northeast of Ossora. The video ...",
               "published_date": "2026-12-20",
+              "outlet": "afarTV on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.h-AyxkfKyCknO_-SeD-kaA"
+            },
+            {
+              "news_id": "2395588074f053b192483bbdd3d5a681",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-5-0-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jJafn?ocid=BingNewsVerp",
+              "headline": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
+              "body": "A magnitude 5.0 earthquake occurred near the Kamchatka Peninsula in Russia. The epicenter was about 55 km east-northeast of ...",
+              "published_date": "2026-12-17",
               "outlet": "afarTV on MSN",
               "image": "https://www.bing.com/th?id=ONUT.h-AyxkfKyCknO_-SeD-kaA"
             }
@@ -539,1318 +530,6 @@
       "logs_total": 0
     },
     {
-      "incident_id": "20261218-DE-DI",
-      "tree_id": "e7658aa0daae42889b1abd286fa1d8a3",
-      "canonical_name": "Mpox Hamburg, Germany 2026-12-18",
-      "summary": "Germany reported five cases of mpox clade Ia in Hamburg and Schleswig-Holstein, marking the first detections of this clade in the country. WHO was notified of the cases and has said additional infections cannot be excluded, while one report links the cases to heterosexual contact.",
-      "country": "Germany",
-      "iso2": "DE",
-      "lat": 51.2,
-      "lon": 10.5,
-      "country_group": "C",
-      "region": "Europe",
-      "incident_type": "Disease",
-      "incident_category": "Biological",
-      "is_disease": true,
-      "severity": "HIGH",
-      "priority": "HIGH",
-      "priority_rank": 1,
-      "pandemic_potential": "HIGH",
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "country",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": "Mpox",
-      "event_date": "2026-12-18",
-      "first_reported_date": "2026-12-18",
-      "last_updated_date": "2026-12-19",
-      "days_since_event": 7,
-      "source_count": 1,
-      "should_report": true,
-      "search_keys": [
-        "Mpox Germany update 2026",
-        "Mpox Germany 2026"
-      ],
-      "sources": {
-        "who_don": 1,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 3
-      },
-      "source_links": [
-        {
-          "type": "WHO",
-          "label": "Mpox Hamburg, Germany 2026-12-18",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-          "meta": "",
-          "date": "2026-12-18"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "Mpox Hamburg, Germany 2026-12-18",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-          "source": "WHO",
-          "date": "2026-12-18",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "Mpox: Five cases in Germany linked to heterosexual contact",
-          "url": "https://www.notizie.it/en/Five-cases-in-Germany-linked-to-heterosexual-contacts/",
-          "source": "Notizie.it",
-          "date": "2026-12-19T05:35:39+00:00",
-          "reason": "Latest log"
-        },
-        {
-          "kind": "news",
-          "label": "Disease Outbreak News: Mpox clade Ia, Germany - Agenparl",
-          "url": "https://agenparl.eu/2026/12/18/disease-outbreak-news-mpox-clade-ia-germany/",
-          "source": "Agenparl",
-          "date": "2026-12-18",
-          "reason": "Latest log"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Disease Outbreak News: Mpox clade Ia, Germany - Agenparl",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "ВОЗ оценила угрозу вспышки оспы обезьян клады Ia в Германии",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Mpox: Five cases in Germany linked to heterosexual contact",
-          "published_date": "2026-12-19T05:35:39+00:00"
-        }
-      ],
-      "news_total": 3,
-      "logs": [
-        {
-          "log_date": "2026-12-20",
-          "summary": "Germany reported five cases of mpox clade Ia in Hamburg and Schleswig-Holstein, marking the first detections of this clade in the country. WHO was notified of the cases and has said additional infections cannot be excluded, while one report links the cases to heterosexual contact.",
-          "news": [
-            {
-              "news_id": "f2b8c29f3b0659f7911b025624377582",
-              "url": "https://medvestnik.ru/content/news/voz-ocenila-ugrozu-vspyshki-ospy-obezyan-klady-ia-v-germanii.html",
-              "headline": "ВОЗ оценила угрозу вспышки оспы обезьян клады Ia в Германии",
-              "body": "Власти Германии сообщили о выявлении пяти случаев оспы обезьян вирулентной клады Ia. В ВОЗ не исключают новых случаев заражения.",
-              "published_date": "2026-12-19",
-              "outlet": "Медвестник",
-              "image": "https://www.bing.com/th?id=ONUT.FaqNn9D-DbMgob7fFF43Ag"
-            },
-            {
-              "news_id": "2a69156e0ba5543e8b083fe9e2fb3075",
-              "url": "https://www.notizie.it/en/Five-cases-in-Germany-linked-to-heterosexual-contacts/",
-              "headline": "Mpox: Five cases in Germany linked to heterosexual contact",
-              "body": "Five cases of Mpox clade Ia have been reported in Germany, in Hamburg and Schleswig-Holstein. What is known and what remains ...",
-              "published_date": "2026-12-19T05:35:39+00:00",
-              "outlet": "Notizie.it",
-              "image": "https://www.bing.com/th?id=ONUT.9QMBic2lfeUzepZHm0tzbg"
-            },
-            {
-              "news_id": "c7d36e422a495e03bff5e3f973fb2884",
-              "url": "https://agenparl.eu/2026/12/18/disease-outbreak-news-mpox-clade-ia-germany/",
-              "headline": "Disease Outbreak News: Mpox clade Ia, Germany - Agenparl",
-              "body": "Friday, 18 December 2026 Mpox clade Ia, Germany Situation at a glance On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the State of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany. Symptom onset",
-              "published_date": "2026-12-18",
-              "outlet": "Agenparl",
-              "image": "https://www.bing.com/th?id=ONUT.a8nn1rXncPNYTitKB725Iw"
-            }
-          ]
-        }
-      ],
-      "logs_total": 1
-    },
-    {
-      "incident_id": "20261218-JP-EQ",
-      "tree_id": "6bcb91d624314ef9aab02373d9dee846",
-      "canonical_name": "Earthquake M7.1 Hokkaido, Japan 2026-12-18",
-      "summary": "Club Tourism announced that it will decide whether to operate tours in Hokkaido and the Sanriku region after confirming the earthquake’s impact on destinations and transportation, and said unaffected tours will run as scheduled. The company added that it will continue monitoring announcements from the Japanese government and other authorities.",
-      "country": "Japan",
-      "iso2": "JP",
-      "lat": 44.0264,
-      "lon": 147.6085,
-      "country_group": "A",
-      "region": "Asia",
-      "incident_type": "Earthquake",
-      "incident_category": "Natural",
-      "is_disease": false,
-      "severity": "CRITICAL",
-      "priority": "HIGH",
-      "priority_rank": 1,
-      "pandemic_potential": null,
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "country",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": null,
-      "event_date": "2026-12-18",
-      "first_reported_date": "2026-12-18",
-      "last_updated_date": "2026-12-23",
-      "days_since_event": 7,
-      "source_count": 1,
-      "should_report": true,
-      "search_keys": [
-        "Japan Earthquake latest 2026",
-        "Japan Earthquake 2026"
-      ],
-      "sources": {
-        "who_don": 0,
-        "usgs": 1,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 85
-      },
-      "source_links": [
-        {
-          "type": "USGS",
-          "label": "M 7.1 - East of Hokkaido, Japan",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-          "meta": "79.744 km depth",
-          "date": "2026-12-18"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "M 7.1 - East of Hokkaido, Japan",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-          "source": "USGS",
-          "date": "2026-12-18",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "7.2-Magnitude Earthquake Strikes Off Eastern Hokkaido in Japan",
-          "url": "https://www.republicworld.com/global-news/72-magnitude-earthquake-jolts-japan-2026-12-18-143622",
-          "source": "Republic World",
-          "date": "2026-12-18",
-          "reason": "Related article"
-        },
-        {
-          "kind": "news",
-          "label": "Japan: Strong Earthquake Strikes Off Eastern Hokkaido 2",
-          "url": "https://www.msn.com/en-us/news/other/japan-strong-earthquake-strikes-off-eastern-hokkaido-2/vi-AA2jScwB",
-          "source": "Amazon S3",
-          "date": "2026-12-18",
-          "reason": "Related article"
-        }
-      ],
-      "physical": {
-        "max_magnitude": 7.1,
-        "max_depth_km": 79.744,
-        "place": "East of Hokkaido, Japan",
-        "felt": 35,
-        "sig": 797,
-        "tsunami": true,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Earthquake of 7.2 magnitude hits Japan's Hokkaido, tremors felt across the region",
-          "published_date": "2026-12-15T17:55:35+00:00"
-        },
-        {
-          "headline": "Japan Issues Hokkaido–Sanriku Offshore Subsequent Earthquake Advisory - TRAICY Global",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Magnitude 7.2 quake strikes off Japan's Hokkaido with no tsunami risk - Newswire",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Russia's Shikotan Island hit by 7.2-magnitude earthquake; Japan also records tremors",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Magnitude 7.2 earthquake strikes off Hokkaido, Japan; Tsunami threat lifted",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Magnitude 7.2 quake strikes off north Japan, no tsunami alert",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "7.2 earthquake rocks Hokkaido, Japan; tsunami threat passed",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Magnitude 7.2 quake strikes off northern Japan, no tsunami alert issued, says weather agency",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Tsunami alert as 7.2-mag earthquake strikes near Hokkaido and Kuril Islands",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Large earthquake rocks Japan coast",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Japan Earthquake Today: 7.1 Quake Near Hokkaido, Tsunami Threat Lifted | Outlook India",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "7.2 magnitude earthquake rattles Japan; no tsunami warning issued",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Japan Meteorological Agency says a magnitude 8-class quake is more likely than usual after a 7.1 east of Hokkaido",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Magnitude 7.2 earthquake hits off Japan's Hokkaido coast, tsunami advisory issued; PM Takaichi urges vigilance",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "7.2 Magnitude Earthquake Strikes Off Northern Japan, No Tsu…",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Magnitude-7.1 offshore earthquake shakes parts of Japan",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Japan earthquake: Magnitude 7.2 earthquake hits off Hokkaido coast, tsunami alert issued",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "7.2 quake strikes Hokkaido; tsunami alerts reported",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Strong Quake Hits Hokkaido, No Tsunami Alert",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "7.2 Magnitude Earthquake Strikes Off Japan's Hokkaido Coast; No Tsunami Threat",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Japan: Strong Earthquake Strikes Off Eastern Hokkaido 2",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "7.2-magnitude earthquake strikes northern Japan",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says - WSVN 7News | Miami News, Weather, Sports | Fort Lauderdale",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Magnitude 7.2 earthquake strikes off Northern Japan",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "7.2-Magnitude Earthquake Strikes Off Eastern Hokkaido in Japan",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "7.2 earthquake rocks Hokkaido, Japan; tsunami threat passed",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Horror tsunami warning for hotspot loved by Brits as 7.2 earthquake strikes",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Large earthquake rocks Japan coast",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Magnitude 7.2 earthquake strikes off Japan",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Magnitude 7.2 Earthquake Shakes Japan",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "M7.4 quake hits off eastern Hokkaido, agency warns of major temblor risk - The Mainichi",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Japan's earthquake warning systems explained after a Hokkaido quake",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Japan's 3 major 2026 earthquakes hit Sanriku, Kumamoto and Hokkaido",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-          "published_date": "2026-12-18T07:01:38+00:00"
-        },
-        {
-          "headline": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency ...",
-          "published_date": "2026-12-18T07:01:38+00:00"
-        },
-        {
-          "headline": "Magnitude 7.2 earthquake strikes off Hokkaido with no tsunami threat",
-          "published_date": "2026-12-18T08:04:00+00:00"
-        },
-        {
-          "headline": "Tsunami Threat Lifted After Magnitude 7.1 Earthquake Strikes Near Hokkaido, Japan",
-          "published_date": "2026-12-18T08:32:00+00:00"
-        },
-        {
-          "headline": "Magnitude 7.1 earthquake felt in Russia, Japan",
-          "published_date": "2026-12-18T13:55:32+00:00"
-        },
-        {
-          "headline": "Magnitude 7.1 earthquake strikes near Russia's Kuril Islands, causing shaking...",
-          "published_date": "2026-12-18T13:55:32+00:00"
-        },
-        {
-          "headline": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
-          "published_date": "2026-12-18T14:23:00+00:00"
-        },
-        {
-          "headline": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-          "published_date": "2026-12-18T19:22:03+00:00"
-        },
-        {
-          "headline": "Japan warns of heightened risk of magnitude 8 earthquake after Hokkaido tremor",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Magnitude 7.4 quake strikes off Japan; no tsunami threat, but officials warn of major-temblor risk",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Japan warns of risk of further quakes after magnitude 7.2 tremor",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Japan warns of further major quakes after magnitude 7,2 tremor",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Urgent ‘megaquake’ warning & tsunami fears after huge 7.4-magnitude earthquake",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Magnitude of 7.2 earthquake in Japan, locals shocked and scared",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Japan Issues Major Earthquake Advisory After M7.4 Quake Off Hokkaido",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "7.4-magnitude earthquake strikes Japan: warning issued of even stronger tremors (video)",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "تحذير من زلزال هائل في اليابان",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Magnitude 7.4 earthquake strikes off Japan's Hokkaido coast; no tsunami damage expected",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Japan Issues 'Megaquake' Advisory after 7.4 Magnitude quake",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Japan Urges Residents to Prepare for Possible Major Earthquake | Qatar Living",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Major Magnitude 7.1 Earthquake Strikes Off Northern Japanese Coast - Charisma Magazine Online",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Japan issues advisory after magnitude 7.2 earthquake off Hokkaido",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
-          "published_date": "2026-12-19T05:33:21+00:00"
-        },
-        {
-          "headline": "A magnitude 7.2 earthquake strikes between Russia and Japan, prompting a tsunami warning.",
-          "published_date": "2026-12-19T05:33:21+00:00"
-        },
-        {
-          "headline": "Japan warns of further quake risk after 7.2-magnitude tremor",
-          "published_date": "2026-12-20"
-        },
-        {
-          "headline": "Japan warns a bigger quake is now more likely after a major one struck off Hokkaido",
-          "published_date": "2026-12-20"
-        },
-        {
-          "headline": "Watch: Hundreds of birds fly under dark sky before Japan earthquake",
-          "published_date": "2026-12-20T05:28:24+00:00"
-        },
-        {
-          "headline": "What Japan's Hokkaido Earthquake Warning Means for Residents on the Coast",
-          "published_date": "2026-12-20T05:28:24+00:00"
-        },
-        {
-          "headline": "बार-बार जापान में ही क्यों आते हैं खतरनाक भूकंप और सुनामी, क्या है इसकी वजह?",
-          "published_date": "2026-12-21"
-        },
-        {
-          "headline": "Japan Issues Special Earthquake Advisory: What It Means for Your Trip",
-          "published_date": "2026-12-22"
-        },
-        {
-          "headline": "Japan issues megaquake advisory after magnitude 7.2 quake",
-          "published_date": "2026-12-22"
-        },
-        {
-          "headline": "Club Tourism Announces Tour Policy for Hokkaido and Sanriku Offshore Subsequent Earthquake Advisory - TRAICY Global",
-          "published_date": "2026-12-22"
-        },
-        {
-          "headline": "Pacific Ring of Fire on alert, Japan warns of megaquake as New Zealand faces M8 threat",
-          "published_date": "2026-12-22"
-        },
-        {
-          "headline": "CCTV footage of Japanese earthquake caught a rare glimpse of how Earth's crust breaks",
-          "published_date": "2026-12-22"
-        },
-        {
-          "headline": "Japan Earthquake 2026: बार-बार जापान में ही क्यों आते हैं खतरनाक भूकंप और सुनामी, क्या है इसकी वजह?",
-          "published_date": "2026-12-22"
-        },
-        {
-          "headline": "Rare Security Footage Catches Quake Splitting Earth in Japan",
-          "published_date": "2026-12-22"
-        },
-        {
-          "headline": "Japan megaquake could send tsunami to Hawaii, California",
-          "published_date": "2026-12-22"
-        },
-        {
-          "headline": "Magnitude 7.2 quake brings Japan megaquake advisory",
-          "published_date": "2026-12-23"
-        },
-        {
-          "headline": "Japan quake could send tsunami to Hawaii, California",
-          "published_date": "2026-12-23"
-        },
-        {
-          "headline": "Japan issues megaquake advisory after magnitude 7.2 quake",
-          "published_date": "2026-12-23"
-        },
-        {
-          "headline": "Year Ender 2026: ఈ ఏడాది ప్రపంచవ్యాప్తంగా సంభవించిన భారీ భూకంపాలివే..",
-          "published_date": "2026-12-23"
-        }
-      ],
-      "news_total": 85,
-      "logs": [
-        {
-          "log_date": "2026-12-18",
-          "summary": "A powerful offshore earthquake struck eastern Hokkaido, Japan, late on December 18, 2026, with preliminary magnitudes reported between 7.1 and 7.4 and maximum shaking reaching upper 5 on Japan’s intensity scale in Betsukai. Initial tsunami threats or advisories were issued by U.S. and Japanese authorities but were later lifted or described as posing no tsunami danger. Japan’s Meteorological Agency also issued a Hokkaido–Sanriku Offshore Subsequent Earthquake Advisory, urging about a week of disaster preparedness because the chance of a magnitude 8-class quake was higher than usual.",
-          "news": [
-            {
-              "news_id": "3b4b1e2d81d852668bd6b1e1762b72c6",
-              "url": "https://www.usatoday.com/story/news/world/2026/12/18/earthquake-japan-russa-at-magnitude-tsunami-threat/93292557007/",
-              "headline": "Magnitude 7.1 earthquake felt in Russia, Japan",
-              "body": "A major earthquake measuring magnitude 7.1 struck on Friday, Dec. 18 and was felt in Russia and Japan. A tsunami threat was issued and later canceled.",
-              "published_date": "2026-12-18T13:55:32+00:00",
-              "outlet": "USA Today",
-              "image": "https://s.yimg.com/bo/2d505b50-8916-5d15-84eb-9d45e790a6c6_1797604482597.jpg"
-            },
-            {
-              "news_id": "c1d4e44bdd3955428e133cc579036f85",
-              "url": "https://en.traicy.com/posts/2026121943630/",
-              "headline": "Japan Issues Hokkaido–Sanriku Offshore Subsequent Earthquake Advisory - TRAICY Global",
-              "body": "The Japan Meteorological Agency (JMA) and the Disaster Management Agency have issued a Hokkaido–Sanriku Offshore Subsequent Earthquake Advisory. The advisory follows an earthquake that occurred at around 9:54 p.m. on December 18, with its epicenter off eastern Hokkaido. A maximum seismic intensity of lower 5 on Japan’s seismic intensity scale was recorded in Betsukai, Hokkaido. The earthquake had a magnitude of 7.4. The advisory calls for approximately one week of disaster preparedness measures, notifying the public that the likelihood of a subsequent major earthquake is relatively higher than usual when an earthquake of magnitude 7.0 or greater occurs in or around the anticipated source area along the Kuril Trench and […]",
-              "published_date": "2026-12-18",
-              "outlet": "en.traicy",
-              "image": "https://www.traicy.com/wp-content/uploads/2026/12/jma.jpg"
-            },
-            {
-              "news_id": "ceb5b0e501fc576c9860f7d0c33f4337",
-              "url": "https://www.newswire.lk/2026/12/18/magnitude-7-2-quake-strikes-off-japans-hokkaido-with-no-tsunami-risk/",
-              "headline": "Magnitude 7.2 quake strikes off Japan's Hokkaido with no tsunami risk - Newswire",
-              "body": "Magnitude 7.2 quake strikes off Japan's Hokkaido with no tsunami risk News - Newswire",
-              "published_date": "2026-12-18",
-              "outlet": "Newswire",
-              "image": "https://www.newswire.lk/wp-content/uploads/2025/04/istockphoto-1477081099-612x612-1.jpg"
-            },
-            {
-              "news_id": "12794091e69a5d4dbdabf21fe8edac22",
-              "url": "https://www.msn.com/en-us/news/other/major-magnitude-71-earthquake-strikes-off-coast-of-northern-japan-along-the-pacific-ring-of-fire/ar-AA2jRHeY?ocid=BingNewsVerp",
-              "headline": "Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire",
-              "body": "A magnitude 7.1 earthquake struck offshore about 110 miles east of Japan's northernmost main island of Hokkaido just before ...",
-              "published_date": "2026-12-18",
-              "outlet": "FOX Weather on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.JM510cOmU5U8IrdgzjVrAA"
-            },
-            {
-              "news_id": "08b69429e39e526f85ef7f7f1c9c90fb",
-              "url": "https://www.msn.com/en-in/news/other/russias-shikotan-island-hit-by-72-magnitude-earthquake-japan-also-records-tremors/ar-AA2jRRYb?ocid=BingNewsVerp",
-              "headline": "Russia's Shikotan Island hit by 7.2-magnitude earthquake; Japan also records tremors",
-              "body": "A magnitude 7.2 earthquake struck in the Pacific Ocean east of Shikotan Island in Russia-administered Sakhalin Oblast, with ...",
-              "published_date": "2026-12-18",
-              "outlet": "Times Now on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.EckgZFexuDDdgE1RDw9vlA"
-            },
-            {
-              "news_id": "f3ed26b59a265ceaa0224a2dfc6dee9f",
-              "url": "https://www.thenews.com.pk/latest/1428198-magnitude-72-earthquake-strikes-off-hokkaido-japan-tsunami-threat-lifted",
-              "headline": "Magnitude 7.2 earthquake strikes off Hokkaido, Japan; Tsunami threat lifted",
-              "body": "A strong offshore earthquake struck near Japan’s northernmost island of Hokkaido on Friday night, December 18, 2026, prompting an initial tsunami alert from U.S. authorities before that threat...",
-              "published_date": "2026-12-18",
-              "outlet": "The News International",
-              "image": "https://www.thenews.com.pk/assets/uploads/updates/2026-12-18/1428198_8383961_updates.jpg"
-            },
-            {
-              "news_id": "5376db07cb7d5525a116abb9c8d0b46e",
-              "url": "https://www.usnews.com/news/world/articles/2026-12-18/magnitude-7-1-earthquake-strikes-russias-shikotan-region-usgs-says",
-              "headline": "Tsunami Threat Lifted After Magnitude 7.1 Earthquake Strikes Near Hokkaido, Japan",
-              "body": "A magnitude 7.1 earthquake struck Russia's Shikotan region on Friday, the U.S. Geological Survey said. The quake was at a depth of 79.7 km (49 miles), the USGS added. The US Tsunami Warning System issued a tsunami warning following the quake.",
-              "published_date": "2026-12-18T08:32:00+00:00",
-              "outlet": "U.S. News & World Report",
-              "image": "https://www.usnews.com/object/image/000001a0-eed3-d311-a9b9-efd7eca10000/september-29-pyss-u03.jpg?update-time=1790713388743&amp;size=responsive640"
-            },
-            {
-              "news_id": "bc3c7f5d3b1a5281a441c499f0f50985",
-              "url": "https://www.newindianexpress.com/world/2026/Dec/18/earthquake-recording-magnitude-72-shakes-eastern-hokkaido-japans-weather-agency-says",
-              "headline": "Magnitude 7.2 quake strikes off north Japan, no tsunami alert",
-              "body": "A 7.2 magnitude earthquake struck off Japan's northern coast on Friday, the country's weather agency said, but no tsunami alert was issued.The quake hit at 9:55",
-              "published_date": "2026-12-18",
-              "outlet": "The New Indian Express",
-              "image": "https://www.bing.com/th?id=ONUT.pZqbJ1hZxFn1hoSn0wg8kg"
-            },
-            {
-              "news_id": "bc9bec5bee7f55cf91fe714685d6b608",
-              "url": "https://www.msn.com/en-in/news/other/7-2-earthquake-rocks-hokkaido-japan-tsunami-threat-passed/ar-AA2jS670?ocid=BingNewsVerp",
-              "headline": "7.2 earthquake rocks Hokkaido, Japan; tsunami threat passed",
-              "body": "A powerful 7.2-magnitude earthquake struck off the eastern coast of Hokkaido, Japan, late on Friday, December 18, 2026, ...",
-              "published_date": "2026-12-18",
-              "outlet": "Newspoint on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.sgMX7idvstrlwWot8ae32Q"
-            },
-            {
-              "news_id": "904fb875bd935456aae036971b8ddac5",
-              "url": "https://www.msn.com/en-my/news/other/magnitude-72-quake-strikes-off-northern-japan-no-tsunami-alert-issued-says-weather-agency/ar-AA2jSmMK?ocid=BingNewsVerp",
-              "headline": "Magnitude 7.2 quake strikes off northern Japan, no tsunami alert issued, says weather agency",
-              "body": "The earthquake hit at a depth of about 40km off the eastern coast of Hokkaido, according to the Japan Meteorological Agency.",
-              "published_date": "2026-12-18",
-              "outlet": "Free Malaysia Today on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.yYMp-OuAX48wxymhIgpqdQ"
-            },
-            {
-              "news_id": "eccef6d1e0d15e2abb6500d0f1c4608f",
-              "url": "https://www.indiatvnews.com/news/world/earthquake-of-72-magnitude-hits-japans-hokkaido-tremors-felt-across-the-region-2026-12-18-1062262",
-              "headline": "Earthquake of 7.2 magnitude hits Japan's Hokkaido, tremors felt across the region",
-              "body": "The Japan Meteorological Agency said the quake Friday night struck off the eastern coast of Hokkaido at a depth of 40 ...",
-              "published_date": "2026-12-15T17:55:35+00:00",
-              "outlet": "India TV News",
-              "image": "https://www.bing.com/th?id=ONUT.sE0utaSnaiRN9Z5mDlhivg"
-            },
-            {
-              "news_id": "229222f96f965d6cbb8805897dd165aa",
-              "url": "https://www.mirror.co.uk/news/world-news/japan-earthquake-tsunami-hokkaido-russia-37992227",
-              "headline": "Tsunami alert as 7.2-mag earthquake strikes near Hokkaido and Kuril Islands",
-              "body": "The US Tsunami Warning System issued a tsunami threat alert following a 7.2-magnitude earthquake off the eastern coast of Japan's northern island of Hokkaido, close to Russia's Kuril Islands",
-              "published_date": "2026-12-18",
-              "outlet": "The Mirror",
-              "image": "https://www.bing.com/th?id=ONUT.xr_sXgrYxqGTOd3fT9pvIw"
-            },
-            {
-              "news_id": "520af6b2932557338a28a59cda8559cd",
-              "url": "https://www.yahoo.com/news/world/articles/large-earthquake-rocks-japan-coast-130748406.html",
-              "headline": "Large earthquake rocks Japan coast",
-              "body": "The U.S. Geological Survey said it was initially rated 7.1. It's too early to know if there was any significant damage.",
-              "published_date": "2026-12-18",
-              "outlet": "The Weather Channel · via Yahoo News",
-              "image": "https://media.zenfs.com/en/the_weather_channel_articles_180/47a2dbab54822e6bb9c30e9ca4a2f6fd.gif"
-            },
-            {
-              "news_id": "5f9726ef2b2f5140a35634366099e93f",
-              "url": "https://www.outlookindia.com/international/japan-earthquake-today-71-magnitude-hokkaido-tsunami-threat-lifted",
-              "headline": "Japan Earthquake Today: 7.1 Quake Near Hokkaido, Tsunami Threat Lifted | Outlook India",
-              "body": "A magnitude 7.1 earthquake struck near Japan's Hokkaido region, prompting an initial tsunami alert from the US warning system before authorities confirmed that the threat had passed",
-              "published_date": "2026-12-18",
-              "outlet": "Outlook India",
-              "image": "https://cf-images.assettype.com/outlookindia/2026-12-18/ji6godth/ANI-20261218143518.jpg?w=800&auto=format,compress&fit=max&format=webp&quality=75&dpr=1.0"
-            },
-            {
-              "news_id": "0b79f5d14ac250d7873b1531b1f9c55c",
-              "url": "https://www.msn.com/en-in/news/other/72-magnitude-earthquake-rattles-japan-no-tsunami-warning-issued/ar-AA2jRCAd?ocid=BingNewsVerp",
-              "headline": "7.2 magnitude earthquake rattles Japan; no tsunami warning issued",
-              "body": "A powerful earthquake measuring 7.2 on the preliminary magnitude scale struck off Japan's northern island of Hokkaido on ...",
-              "published_date": "2026-12-18",
-              "outlet": "India Today on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.a67b5a9bb9c1142ee4d1405e373d7840"
-            },
-            {
-              "news_id": "38ef258f3b2a524bb6dcb7af987c50e7",
-              "url": "https://www.ecoticias.com/en/japan-earthquake-hokkaido-magnitude-7-1-follow-up-advisory/54914/",
-              "headline": "Japan Meteorological Agency says a magnitude 8-class quake is more likely than usual after a 7.1 east of Hokkaido",
-              "body": "Japan says the chance of a magnitude 8-class earthquake is higher than usual after a 7.1 east of Hokkaido. Past cases put it at about 1% within a week.",
-              "published_date": "2026-12-18",
-              "outlet": "Ecoticias",
-              "image": "https://www.ecoticias.com/media/1688-usgs-shakemap-star-marking-epicenter-sea-east-shikotan-kuril-1200.webp"
-            },
-            {
-              "news_id": "a3733237745b52c1abfe02e8f02383e5",
-              "url": "https://www.accuweather.com/en/weather-news/magnitude-7-1-earthquake-strikes-near-russias-kuril-islands-causing-shaking-across-japan/1976327",
-              "headline": "Magnitude 7.1 earthquake strikes near Russia's Kuril Islands, causing shaking...",
-              "body": "The Pacific Tsunami Warning Center stated that hazardous tsunami waves are possible for coasts...",
-              "published_date": "2026-12-18T13:55:32+00:00",
-              "outlet": "AccuWeather",
-              "image": "https://s.yimg.com/bo/6e5b47ab-21ec-58c9-ac40-00a482c9ab46_1797603162794.png.cf.jpg"
-            },
-            {
-              "news_id": "93d53d44351252b0b8d4ccbf2eb21246",
-              "url": "https://timesofoman.com/article/180537-magnitude-72-earthquake-hits-off-japans-hokkaido-coast-tsunami-advisory-issued-pm-takaichi-urges-vigilance",
-              "headline": "Magnitude 7.2 earthquake hits off Japan's Hokkaido coast, tsunami advisory issued; PM Takaichi urges vigilance",
-              "body": "A powerful earthquake of magnitude 7.2 struck off the eastern coast of Japan's Hokkaido on Friday, prompting a tsunami forecast for slight sea-level changes",
-              "published_date": "2026-12-18",
-              "outlet": "Times of Oman",
-              "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1797611561-1797611561-lc9xqmfq2nak-700x400.jpg"
-            },
-            {
-              "news_id": "68a6871851c15160a663cb47dce34bd2",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-71-earthquake-felt-in-russia-japan-tsunami-threat-issued/ar-AA2jRK97",
-              "headline": "Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued",
-              "body": "A major earthquake measuring magnitude 7.1 struck on Friday, Dec. 18 and was felt in Russia and Japan.",
-              "published_date": "2026-12-18",
-              "outlet": "USA TODAY",
-              "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/18/USAT/93292650007-russia-earthquake.png?width=660&height=404&fit=crop&format=pjpg&auto=webp"
-            },
-            {
-              "news_id": "e299eecbc9b65606a3e7c3b7f5fae403",
-              "url": "https://english.gujaratsamachar.com/news/international/72-magnitude-earthquake-strikes-off-northern-japan-no-tsunami-alert-issued-53814033354",
-              "headline": "7.2 Magnitude Earthquake Strikes Off Northern Japan, No Tsu…",
-              "body": "A powerful 7.2 magnitude earthquake struck off the coast of Hokkaido, northern Japan, at a depth of 40 kilometers. Authorities confirmed that no tsunami alert…",
-              "published_date": "2026-12-18",
-              "outlet": "english.gujaratsamachar",
-              "image": "https://cdn.gs-now.com/cdn-cgi/image/width=1060,format=auto,q=90/media/post/2026/12/3d623aa8487b8003de1557a282f105a9.jpg"
-            },
-            {
-              "news_id": "449afce623645240b3884f0e1c4cb4aa",
-              "url": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68",
-              "headline": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
-              "body": "A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan's northern main island of Hokkaido, the meteorological agency said.",
-              "published_date": "2026-12-18T14:23:00+00:00",
-              "outlet": "Associated Press News",
-              "image": "https://dims.apnews.com/dims4/default/813e45c/2147483647/strip/true/crop/1281x854+0+0/resize/1200x800!/quality/90/?url=https://assets.apnews.com/0c/94/cbc970464ba8bfbc6042dd7cdd78/the-ap-default-image-2026.png"
-            },
-            {
-              "news_id": "1a5f82e7fa3553dea91f91d3955874c7",
-              "url": "https://www.nbclosangeles.com/news/earthquakes/japan-earthquake-hokkaido/3984368/",
-              "headline": "Magnitude-7.1 offshore earthquake shakes parts of Japan",
-              "body": "The quake Friday night was off the eastern coast of Hokkaido",
-              "published_date": "2026-12-18",
-              "outlet": "NBC Los Angeles",
-              "image": ""
-            },
-            {
-              "news_id": "e0c907b3059a5826acc5f0964bc194ee",
-              "url": "https://www.msn.com/en-us/news/other/major-magnitude-7-1-earthquake-strikes-off-coast-of-northern-japan-along-the-pacific-ring-of-fire/ar-AA2jRHeY",
-              "headline": "Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire",
-              "body": "A magnitude 7.1 earthquake struck offshore about 110 miles east of Japan's northernmost main island of Hokkaido just before 10 p.m. local time, according to the USGS.",
-              "published_date": "2026-12-18",
-              "outlet": "Fox Weather",
-              "image": "https://s.yimg.com/uu/api/res/1.2/THu3wb5v9biN17KvSL5lnQ--~B/Zmk9c3RyaW07aD0zNDQ7dz02MTI7c209MTthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/fox_weather_videos_202/80ed04d5734cc13aaca4843159736877.jpg"
-            },
-            {
-              "news_id": "72f6c090f2e557dda7136f2862bbae62",
-              "url": "https://www.msn.com/en-in/news/other/japan-earthquake-magnitude-72-earthquake-hits-off-hokkaido-coast-tsunami-alert-issued/ar-AA2jSkEl?ocid=BingNewsVerp",
-              "headline": "Japan earthquake: Magnitude 7.2 earthquake hits off Hokkaido coast, tsunami alert issued",
-              "body": "A magnitude 7.2 earthquake struck off eastern Hokkaido, prompting a tsunami forecast for slight sea-level changes. Japan's ...",
-              "published_date": "2026-12-18",
-              "outlet": "The Economic Times on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.9kEWx04AJHEpvTDRU60-Tw"
-            },
-            {
-              "news_id": "3ee57ae4621f5fd0add7cb1f3ebb1042",
-              "url": "https://ijr.com/discover/weather-2026-12-18-72-quake-strikes-hokkaido-tsunami-alerts-reported-fdd0d4be",
-              "headline": "7.2 quake strikes Hokkaido; tsunami alerts reported",
-              "body": "A magnitude 7.2 earthquake struck offshore eastern Hokkaido on Friday night, with shaking reaching upper 5 on Japan’s seismic intensity scale in parts of...",
-              "published_date": "2026-12-18",
-              "outlet": "IJR",
-              "image": "https://s.yimg.com/bo/ee4e07c6-a057-5659-9a7e-4f6c70fdb8ef_1797602426893.png.cf.jpg"
-            },
-            {
-              "news_id": "707c0e9e9f9b50b3bf4d12613b3d3f50",
-              "url": "https://www.yahoo.com/news/world/articles/quake-recording-magnitude-7-2-130823284.html",
-              "headline": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-              "body": "TOKYO (AP) — A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, but there was no danger of a tsunami, the country's meteorologic...",
-              "published_date": "2026-12-18",
-              "outlet": "Yahoo",
-              "image": "https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200;quality_80;format_jpg/https://s.yimg.com/cv/apiv2/social/images/yahoo_default_logo-1200x1200.png"
-            },
-            {
-              "news_id": "0989e2d569805b239be1cc14c4c9499f",
-              "url": "https://www.riotimesonline.com/hokkaido-earthquake-japan-no-tsunami-alert-2026/",
-              "headline": "Strong Quake Hits Hokkaido, No Tsunami Alert",
-              "body": "A magnitude 7.2 quake (US Geological Survey: 7.1) shook eastern Hokkaido on 18 December 2026; the US tsunami centre lists no warning or threat.",
-              "published_date": "2026-12-18",
-              "outlet": "The Rio Times",
-              "image": "https://www.riotimesonline.com/wp-content/uploads/2026/10/cape-nosappu-nemuro-hokkaido-japan-northern-territories-2026-inline.jpg"
-            },
-            {
-              "news_id": "cf5254fa513b5d1ea84f6a1851344f50",
-              "url": "https://english.dainikjagranmpcg.com/top-stories/72-magnitude-earthquake-hits-japans-hokkaido-coast-no-tsunami-warning/article-52342",
-              "headline": "7.2 Magnitude Earthquake Strikes Off Japan's Hokkaido Coast; No Tsunami Threat",
-              "body": "A 7.2 magnitude earthquake struck off Japan's Hokkaido coast on December 18. The tremor occurred at 40 km depth, with no tsunami threat reported.",
-              "published_date": "2026-12-18",
-              "outlet": "english.dainikjagranmpcg",
-              "image": "https://english.dainikjagranmpcg.com/media-webp/c300x200/2026-12/18dec53.jpg"
-            },
-            {
-              "news_id": "e418c74819a65a57af630277f4941e10",
-              "url": "https://www.dimsumdaily.hk/magnitude-7-2-earthquake-strikes-off-hokkaido-with-no-tsunami-threat/",
-              "headline": "Magnitude 7.2 earthquake strikes off Hokkaido with no tsunami threat",
-              "body": "A magnitude 7.2 earthquake struck waters off the eastern coast of Hokkaido tonight at about 9.54pm local time, according to the Japan Meteorological Agency (JMA).",
-              "published_date": "2026-12-18T08:04:00+00:00",
-              "outlet": "Dimsum Daily",
-              "image": "https://cdn.dimsumdaily.hk/wp-content/uploads/2026/12/18220348/Hokkaido-earthquake-34.webp"
-            },
-            {
-              "news_id": "65d43789ca275615bb567c378c7a2689",
-              "url": "https://www.whio.com/news/world/quake-recording/NV6FAQA4HI3OXKH5MSYUXZU4RM/",
-              "headline": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-              "body": "A powerful offshore quake with a magnitude of 7.2 has struck near Japan’s northern island of Hokkaido",
-              "published_date": "2026-12-18",
-              "outlet": "WHIO-TV 7 Dayton",
-              "image": "https://s.yimg.com/bo/69e030b0-7831-55ed-84d8-61b9aff7332b_1797615381012.jpg"
-            },
-            {
-              "news_id": "c25c793c50b1574cb29d8e0d832fd34a",
-              "url": "https://www.msn.com/en-us/news/other/japan-strong-earthquake-strikes-off-eastern-hokkaido-2/vi-AA2jScwB",
-              "headline": "Japan: Strong Earthquake Strikes Off Eastern Hokkaido 2",
-              "body": "A strong earthquake with a preliminary magnitude of 7.2 struck off eastern Hokkaido in northern Japan at around 9:55 p.m. on Friday, December 18. The quake hit at a depth of about 40 kilometers, according to the Japan Meteorological Agency (JMA).",
-              "published_date": "2026-12-18",
-              "outlet": "Amazon S3",
-              "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jScxh.img?w=1920&h=1080&m=4&q=80"
-            },
-            {
-              "news_id": "703fdf48eb30501bb0b5789b7bd15984",
-              "url": "https://www.mercurynews.com/2026/12/18/hokkaido-japan-earthquake/",
-              "headline": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-              "body": "The Japan Meteorological Agency says there is no tsunami danger.",
-              "published_date": "2026-12-18",
-              "outlet": "The Mercury News",
-              "image": "https://www.bing.com/th?id=ONUT.ChRUD2aofJMz9E1qf68Oaw"
-            },
-            {
-              "news_id": "4644a7cce07b55a3b6a0daf225a21a36",
-              "url": "https://deultimominuto.com/en/world/7-2-magnitude-earthquake-strikes-northern-japan/",
-              "headline": "7.2-magnitude earthquake strikes northern Japan",
-              "body": "A magnitude 7.2 earthquake struck Japan's northern prefecture of Hokkaido on Friday, the Japan Meteorological Agency (JMA) reported. No tsunami warning was issued, and no damage had been reported at the time of the announcement. The earthquake occurred at around 9:55 p.m. local time (12:55 GMT),",
-              "published_date": "2026-12-18",
-              "outlet": "deultimominuto",
-              "image": "https://cdn.deultimominuto.com/en/wp-content/uploads/sites/2/2026/12/Temblor-terremoto-728x427-1.webp"
-            },
-            {
-              "news_id": "255faf58b2a85819a0f2f03c0e192470",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-71-earthquake-felt-in-russia-japan-tsunami-threat-issued/ar-AA2jRK97?ocid=BingNewsVerp",
-              "headline": "Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued",
-              "body": "A major earthquake measuring magnitude 7.1 struck on Friday, Dec. 18 and was felt in Russia and Japan.",
-              "published_date": "2026-12-18",
-              "outlet": "USA TODAY on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.11abfa429def4a4f1368b5be45bbb476"
-            },
-            {
-              "news_id": "6a30fd5fab255a2586db2a7ee96bf8b5",
-              "url": "https://wsvn.com/news/us-world/offshore-quake-hits-hokkaido/",
-              "headline": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says - WSVN 7News | Miami News, Weather, Sports | Fort Lauderdale",
-              "body": "TOKYO (AP) — A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological agency said.The<a class=\"excerpt-read-more\" href=\"https://wsvn.com/news/us-world/offshore-quake-hits-hokkaido/\">Read More</a>",
-              "published_date": "2026-12-18",
-              "outlet": "7 News Miami",
-              "image": "https://s.yimg.com/bo/7d4481bf-ca66-57aa-85f2-ee52ca2c812b_1797602236885.png.cf.jpg"
-            },
-            {
-              "news_id": "d58af29cf1f55b80a2d420a4a830fd87",
-              "url": "https://tob.news/magnitude-7-2-earthquake-strikes-off-northern-japan/",
-              "headline": "Magnitude 7.2 earthquake strikes off Northern Japan",
-              "body": "A magnitude 7.2 earthquake hit off the eastern coast of Japan’s northern island of Hokkaido on Friday. The quake struck at around 9:55 pm local time at a depth of roughly 40 kilometres, according to the Japan Meteorological Agency (JMA). The JMA recorded a maximum seismic intensity of “upper 5” in the town of Betsukai, […]",
-              "published_date": "2026-12-18",
-              "outlet": "tob",
-              "image": "https://tob.news/wp-content/uploads/2026/12/Japan-quake-900x506.jpg"
-            },
-            {
-              "news_id": "839a3921cf6f53d88b505f81763525d6",
-              "url": "https://www.republicworld.com/global-news/72-magnitude-earthquake-jolts-japan-2026-12-18-143622",
-              "headline": "7.2-Magnitude Earthquake Strikes Off Eastern Hokkaido in Japan",
-              "body": "The Japan Meteorological Agency recorded a maximum seismic intensity of 5-upper in Betsukai, with intensity 5-lower registered in Nemuro, Nakashibetsu, Shibetsu, and Hamanaka. The quake was also felt in northern Honshu, including in Hachinohe and Morioka, as well as across parts of the Kuril Islands",
-              "published_date": "2026-12-18",
-              "outlet": "Republic World",
-              "image": "https://www.bing.com/th?id=ONUT.934DVskrEP6IZGeg3P-lig"
-            },
-            {
-              "news_id": "817f47e41b9856298075348972647fa0",
-              "url": "https://www.msn.com/en-in/news/other/7-2-earthquake-rocks-hokkaido-japan-tsunami-threat-passed/ar-AA2jS670",
-              "headline": "7.2 earthquake rocks Hokkaido, Japan; tsunami threat passed",
-              "body": "A powerful 7.2-magnitude earthquake struck off the eastern coast of Hokkaido, Japan, late on Friday, December 18, 2026, rattling coastal communities and sending strong tremors surging across northern Japan.",
-              "published_date": "2026-12-18",
-              "outlet": "Newspoint",
-              "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jS36f.img?w=640&h=480&m=6"
-            },
-            {
-              "news_id": "d7ff89b765ed5f7a9b9bd6af42bad8c7",
-              "url": "https://www.express.co.uk/news/world/2275353/japan-earthquake-live-tsunami-warning",
-              "headline": "Horror tsunami warning for hotspot loved by Brits as 7.2 earthquake strikes",
-              "body": "That’s a terrifying situation",
-              "published_date": "2026-12-18",
-              "outlet": "Daily Express",
-              "image": ""
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-19",
-          "summary": "Reports added that the USGS measured the quake at magnitude 7.1 and a depth of 79.7 km, while Australia’s Bureau of Meteorology said there was no tsunami threat to Australia. Japanese officials called on residents in seven prefectures from Chiba to Hokkaido to be ready to evacuate quickly, and raised the estimated likelihood of a magnitude 8-or-stronger quake in northern Japan to 1% over the coming week.",
-          "news": [
-            {
-              "news_id": "caa0524b1b02596e984d6bfe90c114f2",
-              "url": "https://weather.com/2026/12/18/news/large-earthquake-hits-japan-coast",
-              "headline": "Large earthquake rocks Japan coast",
-              "body": "The U.S. Geological Survey said it was initially rated 7.1. It's too early to know if there was any significant damage.",
-              "published_date": "2026-12-18",
-              "outlet": "The Weather Channel",
-              "image": "https://www.bing.com/th?id=ONUT.R6Lbq1SCLmu5ww6cpKL2_Q"
-            },
-            {
-              "news_id": "c8366813c00a5f5793caee5c52c6f20b",
-              "url": "https://www.newsobserver.com/news/nation-world/world/article318621356.html",
-              "headline": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
-              "body": "A magnitude 7.1 earthquake struck Japan's Hokkaido region on Friday, the US Geological Survey said. The quake was at a depth of 79.7 km (49 miles), the agency added.",
-              "published_date": "2026-12-19T05:33:21+00:00",
-              "outlet": "The News & Observer",
-              "image": ""
-            },
-            {
-              "news_id": "7eefddc0f50a5e099a08458f91a6292c",
-              "url": "https://www.thevibes.com/articles/world/130946/japan-warns-of-heightened-risk-of-magnitude-8-earthquake-after-hokkaido-tremor",
-              "headline": "Japan warns of heightened risk of magnitude 8 earthquake after Hokkaido tremor",
-              "body": "Authorities raise the estimated likelihood of a magnitude 8 or stronger earthquake in northern Japan to one per cent over the coming week",
-              "published_date": "2026-12-19",
-              "outlet": "The Vibes",
-              "image": "https://www.bing.com/th?id=ONUT.0Pa1qawsmnX-5JIs3McHCA"
-            },
-            {
-              "news_id": "d7fb656c1f565040bddeeb81164e2b6a",
-              "url": "https://www.notizie.it/en/A-magnitude-72-earthquake-struck-Russia-and-Japan--triggering-a-tsunami-warning./",
-              "headline": "A magnitude 7.2 earthquake strikes between Russia and Japan, prompting a tsunami warning.",
-              "body": "A strong earthquake struck Japan on Friday, December 18: magnitude 7.2 according to the JMA, with no reports of injuries or ...",
-              "published_date": "2026-12-19T05:33:21+00:00",
-              "outlet": "Notizie.it",
-              "image": "https://www.bing.com/th?id=ONUT.N97kxOexHcG6bqrrkNNF4A"
-            },
-            {
-              "news_id": "ffacb0daa34d5dc0b2aa485382be797d",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-74-quake-strikes-off-japan-no-tsunami-threat-but-officials-warn-of-major-temblor-risk/ar-AA2jUdnE?ocid=BingNewsVerp",
-              "headline": "Magnitude 7.4 quake strikes off Japan; no tsunami threat, but officials warn of major-temblor risk",
-              "body": "A powerful offshore quake with a magnitude of 7.4 has struck Friday near Japan's northern island of Hokkaido. Officials said ...",
-              "published_date": "2026-12-19",
-              "outlet": "Los Angeles Times on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.hT_5qb3uvDS4h4olYoTm2Q"
-            },
-            {
-              "news_id": "88bb0435a2bb57a0940d4b9874079204",
-              "url": "https://www.smh.com.au/world/asia/magnitude-7-2-earthquake-strikes-off-japan-20261219-p61nob.html",
-              "headline": "Magnitude 7.2 earthquake strikes off Japan",
-              "body": "The Japan Meteorological Agency said the quake struck off the eastern coast of Hokkaido. The Bureau of Meteorology said there was no tsunami threat to Australia.",
-              "published_date": "2026-12-18",
-              "outlet": "The Sydney Morning Herald",
-              "image": "https://www.bing.com/th?id=ONUT.r4LLEASsRBBYQNoBGHXX4w"
-            },
-            {
-              "news_id": "ac4340041be450d897e75b906d2351db",
-              "url": "https://www.msn.com/en-us/news/other/tsunami-threat-lifted-after-magnitude-71-earthquake-strikes-near-hokkaido-japan/ar-AA2jRiA6?ocid=BingNewsVerp",
-              "headline": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
-              "body": "Dec 18 (Reuters) - A magnitude 7.1 earthquake struck Japan's Hokkaido region on Friday, the US Geological Survey said. The quake was at a depth of 79.7 km (49 miles), the agency added. The US Tsunami ...",
-              "published_date": "2026-12-19",
-              "outlet": "Reuters on MSN",
-              "image": ""
-            },
-            {
-              "news_id": "e4d22c01a442541a90e8a19416fac071",
-              "url": "https://www.msn.com/en-my/news/other/japan-warns-of-risk-of-further-quakes-after-magnitude-72-tremor/ar-AA2jUioQ?ocid=BingNewsVerp",
-              "headline": "Japan warns of risk of further quakes after magnitude 7.2 tremor",
-              "body": "Officials called on residents in seven prefectures from Chiba to Hokkaido to stay ready to quickly evacuate and maintain ...",
-              "published_date": "2026-12-19",
-              "outlet": "Free Malaysia Today on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.TzkShXkAbYiambkJvh26bQ"
-            },
-            {
-              "news_id": "914a2a0f8ff4538d9ef102967cb05ad3",
-              "url": "https://www.ntd.com/magnitude-7-2-earthquake-shakes-japan_1192043.html",
-              "headline": "Magnitude 7.2 Earthquake Shakes Japan",
-              "body": "The earthquake struck of the eastern coast of Hokkaido on Friday.",
-              "published_date": "2026-12-18",
-              "outlet": "NTD News",
-              "image": "https://www.bing.com/th?id=ONUT.n-fjz6s7mQZiqZzqhLrf4w"
-            },
-            {
-              "news_id": "984d67b5ae9851ba8ee7d6db52c164b3",
-              "url": "https://mainichi.jp/english/articles/20261218/p2g/00m/0na/048000c",
-              "headline": "M7.4 quake hits off eastern Hokkaido, agency warns of major temblor risk - The Mainichi",
-              "body": "TOKYO (Kyodo) -- An earthquake with a preliminary magnitude of 7.4 hit off eastern Hokkaido on Friday, Japan's weather agency said, and later warned o",
-              "published_date": "2026-12-18",
-              "outlet": "The Mainichi",
-              "image": "https://www.bing.com/th?id=ONUT.LmFKBl1Z-F4NfU1V_drqcw"
-            },
-            {
-              "news_id": "728bdd16d96154088160a0a11e43e00e",
-              "url": "https://www.orlandosentinel.com/2026/12/18/hokkaido-japan-earthquake/",
-              "headline": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
-              "body": "There was no danger of a tsunami.",
-              "published_date": "2026-12-18",
-              "outlet": "Orlando Sentinel",
-              "image": "https://www.bing.com/th?id=ONUT.mtGRuIdNoCTZpRx8Qy3bQA"
-            },
-            {
-              "news_id": "cce0cf93b5d95777ae11239a64b98656",
-              "url": "https://www.brandonsun.com/world/2026/12/18/a-quake-recording-magnitude-7-2-shakes-eastern-hokkaido-japans-weather-agency-says",
-              "headline": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
-              "body": "TOKYO (AP) — A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological agency said.",
-              "published_date": "2026-12-18",
-              "outlet": "Brandon Sun",
-              "image": ""
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-20",
-          "summary": "Several reports indicated the Hokkaido earthquake caused no injuries or tsunami damage. One outlet also noted an emergency meeting held on Saturday, and another cited a depth of about 40 km for the quake.",
-          "news": [
-            {
-              "news_id": "4d78f381ad1358aaa1872fdf71a1535b",
-              "url": "https://qz.com/how-japan-measures-and-warns-about-earthquakes-what-to-know",
-              "headline": "Japan's earthquake warning systems explained after a Hokkaido quake",
-              "body": "Japan's shindo intensity scale, early warning alerts, tsunami levels, megaquake advisories, and GPS ground tracking, with past quakes as examples",
-              "published_date": "2026-12-18",
-              "outlet": "Quartz",
-              "image": "https://s.yimg.com/bo/f11d2802-d049-5230-8a91-63d81aa555a4_1797632865634.jpg"
-            },
-            {
-              "news_id": "ed08329a01af56629e61141e69e36944",
-              "url": "https://novanews.co.za/japan-warns-of-further-major-quakes-after-magnitude-72-tremor/",
-              "headline": "Japan warns of further major quakes after magnitude 7,2 tremor",
-              "body": "Japan has warned of the risk of further major earthquakes after a magnitude 7,2 tremor off Hokkaido. Authorities urge residents to stay ready to evacuate.",
-              "published_date": "2026-12-19",
-              "outlet": "novanews",
-              "image": "https://www.bing.com/th?id=ONUT.xUhmvz4I5csBSpMrpYsG8Q"
-            },
-            {
-              "news_id": "55dc64417877593783e68f0a79893a91",
-              "url": "https://www.thesun.co.uk/news/41443265/megaquake-warning-tsunami-fears-japan/",
-              "headline": "Urgent ‘megaquake’ warning & tsunami fears after huge 7.4-magnitude earthquake",
-              "body": "A WEEK-LONG “megaquake” warning has been issued after a powerful 7.4-magnitude earthquake rocked Japan. Officials at an emergency meeting on Saturday warned that a megaquake could spark powerful sh…",
-              "published_date": "2026-12-19",
-              "outlet": "The Sun",
-              "image": "https://www.bing.com/th?id=ONUT.CBawizb8SJRVleCjDrPxpQ"
-            },
-            {
-              "news_id": "e46b3751a2515fcfb8cefd84aec3cc1a",
-              "url": "https://www.utkalpost.com/magnitude-of-7-2-earthquake-in-japan-locals-shocked-and-scared/",
-              "headline": "Magnitude of 7.2 earthquake in Japan, locals shocked and scared",
-              "body": "A magnitude 7.2 earthquake in Japan has shocked the resident. It has struck off the coast of Hokkaido, said reliable reports",
-              "published_date": "2026-12-19",
-              "outlet": "utkalpost",
-              "image": "https://www.bing.com/th?id=ONUT.rWe9bwSWFKoxg_2fatRiZA"
-            },
-            {
-              "news_id": "c541c97aa51c5fde8f2d1e03f06b6cec",
-              "url": "https://qna.org.qa/en/news/news-details?id=japan-issues-major-earthquake-advisory-after-m74-quake-off-hokkaido&date=19/12/2026",
-              "headline": "Japan Issues Major Earthquake Advisory After M7.4 Quake Off Hokkaido",
-              "body": "Tokyo, December 19 (QNA) - Japanese authorities have issued an advisory warning of an elevated risk of a major earthquake following a magnitude 7.4 earthquake that struck off the eastern coast of Hokkaido on Friday.",
-              "published_date": "2026-12-19",
-              "outlet": "Qatar News Agency",
-              "image": "https://www.bing.com/th?id=ONUT.enLKr2SVWHgtHP6FIUxFSQ"
-            },
-            {
-              "news_id": "1ad8ad78c37c5f4288a2b0d4f3eabf49",
-              "url": "https://zamin.uz/en/world/230197-7-4-magnitude-earthquake-strikes-japan-warning-issued-of-even-stronger-tremors-video.html",
-              "headline": "7.4-magnitude earthquake strikes Japan: warning issued of even stronger tremors (video)",
-              "body": "A powerful earthquake struck near the eastern coast of Japan’s Hokkaido island. While its magnitude was initially estimated at 7.2, subsequent analysis…",
-              "published_date": "2026-12-19",
-              "outlet": "Zamin.uz",
-              "image": "https://www.bing.com/th?id=ONUT.Ek55RYUk0x3Y_-sJmj8AEg"
-            },
-            {
-              "news_id": "48688f7bed6f5322aa64f17a7b06fc09",
-              "url": "https://www.imlebanon.org/2026/12/19/earthquake-japan-19/",
-              "headline": "تحذير من زلزال هائل في اليابان",
-              "body": "ضرب زلزال قوي قبالة السواحل اليابانية، بلغت قوته 7.4 درجات، منطقة قريبة من جزيرة هوكايدو الرئيسية شمالي البلاد، لكن وكالة الأرصاد الجوية اليابانية أكدت عدم وجود",
-              "published_date": "2026-12-19",
-              "outlet": "IMLebanon",
-              "image": "https://www.bing.com/th?id=ONUT.Mx0LmSSXREXyHBKCC1Lbbg"
-            },
-            {
-              "news_id": "8c4c3f47d1c95e8b9048342ec96c531c",
-              "url": "https://www.newdelhitimes.com/magnitude-7-4-earthquake-strikes-off-japans-hokkaido-coast-no-tsunami-damage-expected/",
-              "headline": "Magnitude 7.4 earthquake strikes off Japan's Hokkaido coast; no tsunami damage expected",
-              "body": "Magnitude 7.4 earthquake strikes off Japan's Hokkaido coast; no tsunami damage expected",
-              "published_date": "2026-12-19",
-              "outlet": "New Delhi Times",
-              "image": "https://www.bing.com/th?id=ONUT.td6S-MAQ0CwwcEfu7IZhLQ"
-            },
-            {
-              "news_id": "271d26b7b3d35b54af0a159a554083e0",
-              "url": "https://www.newsbricks.com/world-news/japan-issues-megaquake-advisory-after-74m-quake",
-              "headline": "Japan Issues 'Megaquake' Advisory after 7.4 Magnitude quake",
-              "body": "Japan has issued a one-week megaquake advisory after a 7.4-magnitude earthquake struck off eastern Hokkaido. Authorities have warned of an increased possibility",
-              "published_date": "2026-12-19",
-              "outlet": "newsbricks.com",
-              "image": "https://www.bing.com/th?id=ONUT.H6CjInAX-eP-Zh8LRwhNug"
-            },
-            {
-              "news_id": "045b763dfae651b5a10810d41283cd85",
-              "url": "https://indianexpress.com/article/trending/trending-globally/watch-hundreds-of-birds-fly-under-dark-sky-before-japan-earthquake-11012651/",
-              "headline": "Watch: Hundreds of birds fly under dark sky before Japan earthquake",
-              "body": "The Japan Meteorological Agency said the earthquake struck on Friday, at a depth of about 40 km off the eastern coast of ...",
-              "published_date": "2026-12-20T05:28:24+00:00",
-              "outlet": "The Indian Express",
-              "image": "https://www.bing.com/th?id=ONUT.ord4M30pn4CexKgQ_-qHPQ"
-            },
-            {
-              "news_id": "c24cf3695ef256f2af1dbc52854210ea",
-              "url": "https://www.qatarliving.com/en/article/japan-urges-residents-prepare-possible-major-earthquake",
-              "headline": "Japan Urges Residents to Prepare for Possible Major Earthquake | Qatar Living",
-              "body": "Japanese authorities urge residents to prepare for a possible major earthquake after a 7.4 magnitude quake strikes off eastern Hokkaido.",
-              "published_date": "2026-12-19",
-              "outlet": "Qatar Living",
-              "image": "https://www.bing.com/th?id=ONUT.OPchWRwIyqvmPEKAbzvglg"
-            },
-            {
-              "news_id": "6faeeab7a0f75fdfaffc126bfa34d05b",
-              "url": "https://qz.com/japans-major-earthquakes-of-2026-in-order",
-              "headline": "Japan's 3 major 2026 earthquakes hit Sanriku, Kumamoto and Hokkaido",
-              "body": "Japan's 2026 quakes off Sanriku and Hokkaido and in Kumamoto, with magnitudes, tsunami warnings, evacuations, casualties and ground shifts",
-              "published_date": "2026-12-18",
-              "outlet": "Quartz",
-              "image": "https://s.yimg.com/bo/1e1f642d-b01f-5933-af11-8d25dd616b8b_1797632867706.jpg"
-            },
-            {
-              "news_id": "ec9a1b2680fb5214b6d68439943bef42",
-              "url": "https://mycharisma.com/news/major-magnitude-7-1-earthquake-strikes-off-northern-japanese-coast/",
-              "headline": "Major Magnitude 7.1 Earthquake Strikes Off Northern Japanese Coast - Charisma Magazine Online",
-              "body": "A powerful earthquake off northern Japan shook Hokkaido and triggered a tsunami alert, but no tsunami or injuries were reported.",
-              "published_date": "2026-12-19",
-              "outlet": "Charisma Magazine Online",
-              "image": "https://www.bing.com/th?id=ONUT.w3vXuz9EbaiKm5bnnXX4uQ"
-            },
-            {
-              "news_id": "416a370081b15a6fa314f11ea73b73de",
-              "url": "https://www.hirunews.lk/goldfmnews/508294/japan-warns-of-further-quake-risk-after-7-2-magnitude-tremor",
-              "headline": "Japan warns of further quake risk after 7.2-magnitude tremor",
-              "body": "Japan warns of further quake risk after 7.2-magnitude tremor. Most visited website in Sri Lanka.",
-              "published_date": "2026-12-20",
-              "outlet": "Hiru News",
-              "image": "https://www.bing.com/th?id=ONUT.u3BxbY_agevMpS9Aiiu5gQ"
-            },
-            {
-              "news_id": "850d211ead335685bfdfd36f3d0448cc",
-              "url": "https://abc7news.com/post/japan-today-country-warns-possible-major-earthquake-magnitude-72-quake-off-hokkaido-no-tsunami-threat/20176287/",
-              "headline": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-              "body": "A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan's northern main island of Hokkaido, but there was no danger of a tsunami, the country's meteorological agency said Friday.",
-              "published_date": "2026-12-18",
-              "outlet": "ABC7 News",
-              "image": "https://s.yimg.com/bo/03db51bd-aff8-5776-a00e-5d1490819b58_1797631330961.jpg"
-            },
-            {
-              "news_id": "cbb27fe6a7115f3699919fc732861b4b",
-              "url": "https://tribune.net.ph/2026/12/19/japan-issues-advisory-after-magnitude-72-earthquake-off-hokkaido",
-              "headline": "Japan issues advisory after magnitude 7.2 earthquake off Hokkaido",
-              "body": "Japan issued a special earthquake advisory after a magnitude 7.2 tremor off Hokkaido, warning of an increased possibility of a magnitude 8 or stronger earthquake.",
-              "published_date": "2026-12-19",
-              "outlet": "Daily Tribune",
-              "image": "https://www.bing.com/th?id=ONUT.eRO8Gql7wJU-LQEhSwJXIw"
-            },
-            {
-              "news_id": "1ff58aecf2d05a2f8972abb9df55fc68",
-              "url": "https://aroundprague.cz/en/news/world/what-japan-s-hokkaido-earthquake-warning-means-for-residents-on-the-coast",
-              "headline": "What Japan's Hokkaido Earthquake Warning Means for Residents on the Coast",
-              "body": "A magnitude 7.4 quake off Hokkaido caused no tsunami, but Japan issued a week-long advisory for seven prefectures warning of ...",
-              "published_date": "2026-12-20T05:28:24+00:00",
-              "outlet": "Around Prague",
-              "image": "https://www.bing.com/th?id=ONUT.p1VmaN15B2_x9Enbq1TqjQ"
-            },
-            {
-              "news_id": "627cd5aa1de3561f8671a00ce7e487dd",
-              "url": "https://www.msn.com/en-us/news/other/japan-warns-a-bigger-quake-is-now-more-likely-after-a-major-one-struck-off-hokkaido/ar-AA2jWfPO?ocid=BingNewsVerp",
-              "headline": "Japan warns a bigger quake is now more likely after a major one struck off Hokkaido",
-              "body": "Late on Friday night, people along Japan’s northern Pacific coast were told something no one wants to hear after a strong ...",
-              "published_date": "2026-12-20",
-              "outlet": "Morning Overview on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.FL-Xt0ovwcx2shodMnIChw"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-22",
-          "summary": "Club Tourism announced that it will decide whether to operate tours in Hokkaido and the Sanriku region after confirming the earthquake’s impact on destinations and transportation, and said unaffected tours will run as scheduled. The company added that it will continue monitoring announcements from the Japanese government and other authorities.",
-          "news": [
-            {
-              "news_id": "67cab96361d9517aac47aa3955b232af",
-              "url": "https://www.msn.com/en-us/news/other/japan-issues-megaquake-advisory-after-magnitude-72-quake/vi-AA2k7UEn?ocid=BingNewsVerp",
-              "headline": "Japan issues megaquake advisory after magnitude 7.2 quake",
-              "body": "Japan's weather agency issued a megaquake advisory after a magnitude 7.2 earthquake struck off eastern Hokkaido on Friday ...",
-              "published_date": "2026-12-22",
-              "outlet": "Amazon S3 on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.ayqJKaPhRwB0iJy5ogV4yQ"
-            },
-            {
-              "news_id": "6962fcdb7534520287f8d3dfc78b68c4",
-              "url": "https://www.ktsm.com/news/international/ap-a-quake-recording-magnitude-7-2-shakes-eastern-hokkaido-japans-weather-agency-says/",
-              "headline": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-              "body": "TOKYO (AP) — A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’...",
-              "published_date": "2026-12-18T07:01:38+00:00",
-              "outlet": "KTSM 9 El Paso",
-              "image": "https://s.yimg.com/bo/f99077b6-f1e5-5f3e-b6b3-5f9c9742ef96_1797618920889.jpg"
-            },
-            {
-              "news_id": "7f0df7e076e35c599e9afecc3f3ae4c5",
-              "url": "https://en.traicy.com/posts/2026122243946/",
-              "headline": "Club Tourism Announces Tour Policy for Hokkaido and Sanriku Offshore Subsequent Earthquake Advisory - TRAICY Global",
-              "body": "Club Tourism has clarified its policy for tours in relation to the Hokkaido and Sanriku Offshore Subsequent Earthquake Advisory. Decisions on whether to operate tours will be made after confirming the impact of the earthquake on destinations, transportation, and other factors. If there is no impact on a tour due to the earthquake, it will operate as scheduled. The company said it will continue to closely monitor announcements from the Japanese government and other authorities and gather local information, and will promptly contact customers should a cancellation or itinerary change be necessary. ⇒For more information",
-              "published_date": "2026-12-22",
-              "outlet": "en.traicy",
-              "image": "https://www.bing.com/th?id=ONUT._YLhW4lZoscB-OMo4fJQiQ"
-            },
-            {
-              "news_id": "088cd08da97c5d49ab0fa735033fa66d",
-              "url": "https://www.msn.com/en-in/news/other/pacific-ring-of-fire-on-alert-japan-warns-of-megaquake-as-new-zealand-faces-m8-threat/vi-AA2k40NU?ocid=BingNewsVerp",
-              "headline": "Pacific Ring of Fire on alert, Japan warns of megaquake as New Zealand faces M8 threat",
-              "body": "Two Earthquake Warnings Are Putting the Pacific on Alert. Japan Has Issued a Megaquake Advisory After a Magnitude 7.4 ...",
-              "published_date": "2026-12-22",
-              "outlet": "WION on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.z-G4mQ7DJlszy-wJQmPjZA"
-            },
-            {
-              "news_id": "f567b02c0a0b5ad499df000c8f304b9e",
-              "url": "https://www.msn.com/en-in/news/other/cctv-footage-of-japanese-earthquake-caught-a-rare-glimpse-of-how-earths-crust-breaks/ar-AA2k6SHn?ocid=BingNewsVerp",
-              "headline": "CCTV footage of Japanese earthquake caught a rare glimpse of how Earth's crust breaks",
-              "body": "Researchers from the University of Tokyo said the footage was rare, only the second time an earthquake’s rupturing fault was ...",
-              "published_date": "2026-12-22",
-              "outlet": "The Print on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.too-RNtBhTa0IJtsVjWB1w"
-            },
-            {
-              "news_id": "3b60142c902c568f955a9c418140e3a8",
-              "url": "https://www.abplive.com/gk/why-japan-gets-frequent-earthquakes-and-tsunamis-pacific-ring-of-fire-tectonic-plates-3229789",
-              "headline": "बार-बार जापान में ही क्यों आते हैं खतरनाक भूकंप और सुनामी, क्या है इसकी वजह?",
-              "body": "Why Japan Gets So Many Tsunamis: जापान दुनिया के सबसे खतरनाक भूकंपीय क्षेत्र रिंग ऑफ फायर पर बसा है, जानिए चार टेक्टोनिक प्लेटों के टकराव से यहां बार-बार भूकंप और सुनामी आने की असली वजह क्या है",
-              "published_date": "2026-12-21",
-              "outlet": "एबीपी न्यूज़",
-              "image": "https://www.bing.com/th?id=ONUT.Boq1B-m2EvZWoWj24cupGA"
-            },
-            {
-              "news_id": "f7dabd002384567e83f9f683c4a94323",
-              "url": "https://www.msn.com/hi-in/news/other/japan-earthquake-2026-ब-र-ब-र-ज-प-न-में-ह-क्य-ं-आते-हैं-खतरन-क-भूकंप-और-सुन-म-क्य-है-इसक-वजह/ar-AA2k5gzU?ocid=BingNewsVerp",
-              "headline": "Japan Earthquake 2026: बार-बार जापान में ही क्यों आते हैं खतरनाक भूकंप और सुनामी, क्या है इसकी वजह?",
-              "body": "Why Do Earthquakes Happen In Japan: जापान की धरती एक बार फिर जोरदार झटकों से दहल उठी है. शुक्रवार, 18 दिसंबर 2026 की रात ...",
-              "published_date": "2026-12-22",
-              "outlet": "ABP न्यूज़ on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.JynKkKPDsqzTlUekEKW9AQ"
-            },
-            {
-              "news_id": "dfd35a20b82c5695a5270fa1f8689a3e",
-              "url": "https://gizmodo.com/a-security-camera-caught-the-ground-splitting-open-in-japan-and-scientists-spotted-something-rare-2000855285",
-              "headline": "Rare Security Footage Catches Quake Splitting Earth in Japan",
-              "body": "In a lucky moment, security cameras caught the moment that an earthquake ruptured the ground in Kumamoto, Japan.",
-              "published_date": "2026-12-22",
-              "outlet": "Gizmodo",
-              "image": "https://s.yimg.com/bo/92ac153d-2fd1-50f5-aa94-9eb4f0eefcab_1797961673618.jpg"
-            },
-            {
-              "news_id": "e142a88375e4523ea0798d0c1b45ea04",
-              "url": "https://www.msn.com/en-us/news/other/japan-megaquake-could-send-tsunami-to-hawaii-california/vi-AA2k8BC1?ocid=BingNewsVerp",
-              "headline": "Japan megaquake could send tsunami to Hawaii, California",
-              "body": "A large earthquake off Japan can send a tsunami across the Pacific within hours, as happened in 2011. That tsunami pushed ...",
-              "published_date": "2026-12-22",
-              "outlet": "Amazon S3 on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.AK_QA0bBjYkUawgB4IvNnQ"
-            },
-            {
-              "news_id": "b99bb380227a5738a1325c64172f0f6c",
-              "url": "https://www.wlns.com/news/international/ap-international/ap-a-quake-recording-magnitude-7-2-shakes-eastern-hokkaido-japans-weather-agency-says/",
-              "headline": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency ...",
-              "body": "TOKYO (AP) — A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’...",
-              "published_date": "2026-12-18T07:01:38+00:00",
-              "outlet": "WLNS Lansing",
-              "image": "https://s.yimg.com/bo/1feb9815-a30c-5d7e-9d02-972109b9231b_1795523711390.png.cf.jpg"
-            }
-          ]
-        }
-      ],
-      "logs_total": 4
-    },
-    {
       "incident_id": "20261218-BF-DI",
       "tree_id": "a9acb56027da497cbfdecf03e8ebf3e3",
       "canonical_name": "Yellow fever Burkina Faso 2026-12-18",
@@ -1995,6 +674,147 @@
       "logs_total": 1
     },
     {
+      "incident_id": "20261218-DE-DI",
+      "tree_id": "e7658aa0daae42889b1abd286fa1d8a3",
+      "canonical_name": "Mpox Hamburg, Germany 2026-12-18",
+      "summary": "Germany reported five cases of mpox clade Ia in Hamburg and Schleswig-Holstein, marking the first detections of this clade in the country. WHO was notified of the cases and has said additional infections cannot be excluded, while one report links the cases to heterosexual contact.",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.2,
+      "lon": 10.5,
+      "country_group": "C",
+      "region": "Europe",
+      "incident_type": "Disease",
+      "incident_category": "Biological",
+      "is_disease": true,
+      "severity": "HIGH",
+      "priority": "HIGH",
+      "priority_rank": 1,
+      "pandemic_potential": "HIGH",
+      "event_status": null,
+      "extended_monitoring": false,
+      "scope": "country",
+      "region_code": "",
+      "region_name": "",
+      "monitoring_status": "",
+      "tracking_window_days": 0,
+      "disease_name": "Mpox",
+      "event_date": "2026-12-18",
+      "first_reported_date": "2026-12-18",
+      "last_updated_date": "2026-12-19",
+      "days_since_event": 7,
+      "source_count": 1,
+      "should_report": true,
+      "search_keys": [
+        "Mpox Germany update 2026",
+        "Mpox Germany 2026"
+      ],
+      "sources": {
+        "who_don": 1,
+        "usgs": 0,
+        "gdacs": 0,
+        "ercc": 0,
+        "healthmap": 0,
+        "news": 3
+      },
+      "source_links": [
+        {
+          "type": "WHO",
+          "label": "Mpox Hamburg, Germany 2026-12-18",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+          "meta": "",
+          "date": "2026-12-18"
+        }
+      ],
+      "key_links": [
+        {
+          "kind": "official",
+          "label": "Mpox Hamburg, Germany 2026-12-18",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+          "source": "WHO",
+          "date": "2026-12-18",
+          "reason": "Newest official"
+        },
+        {
+          "kind": "news",
+          "label": "Mpox: Five cases in Germany linked to heterosexual contact",
+          "url": "https://www.notizie.it/en/Five-cases-in-Germany-linked-to-heterosexual-contacts/",
+          "source": "Notizie.it",
+          "date": "2026-12-19T05:35:39+00:00",
+          "reason": "Latest log"
+        },
+        {
+          "kind": "news",
+          "label": "Disease Outbreak News: Mpox clade Ia, Germany - Agenparl",
+          "url": "https://agenparl.eu/2026/12/18/disease-outbreak-news-mpox-clade-ia-germany/",
+          "source": "Agenparl",
+          "date": "2026-12-18",
+          "reason": "Latest log"
+        }
+      ],
+      "physical": {
+        "max_magnitude": null,
+        "max_depth_km": null,
+        "place": "",
+        "felt": null,
+        "sig": null,
+        "tsunami": false,
+        "gdacs_alertlevel": null,
+        "gdacs_population": null
+      },
+      "news": [
+        {
+          "headline": "Disease Outbreak News: Mpox clade Ia, Germany - Agenparl",
+          "published_date": "2026-12-18"
+        },
+        {
+          "headline": "ВОЗ оценила угрозу вспышки оспы обезьян клады Ia в Германии",
+          "published_date": "2026-12-19"
+        },
+        {
+          "headline": "Mpox: Five cases in Germany linked to heterosexual contact",
+          "published_date": "2026-12-19T05:35:39+00:00"
+        }
+      ],
+      "news_total": 3,
+      "logs": [
+        {
+          "log_date": "2026-12-20",
+          "summary": "Germany reported five cases of mpox clade Ia in Hamburg and Schleswig-Holstein, marking the first detections of this clade in the country. WHO was notified of the cases and has said additional infections cannot be excluded, while one report links the cases to heterosexual contact.",
+          "news": [
+            {
+              "news_id": "2a69156e0ba5543e8b083fe9e2fb3075",
+              "url": "https://www.notizie.it/en/Five-cases-in-Germany-linked-to-heterosexual-contacts/",
+              "headline": "Mpox: Five cases in Germany linked to heterosexual contact",
+              "body": "Five cases of Mpox clade Ia have been reported in Germany, in Hamburg and Schleswig-Holstein. What is known and what remains ...",
+              "published_date": "2026-12-19T05:35:39+00:00",
+              "outlet": "Notizie.it",
+              "image": "https://www.bing.com/th?id=ONUT.9QMBic2lfeUzepZHm0tzbg"
+            },
+            {
+              "news_id": "f2b8c29f3b0659f7911b025624377582",
+              "url": "https://medvestnik.ru/content/news/voz-ocenila-ugrozu-vspyshki-ospy-obezyan-klady-ia-v-germanii.html",
+              "headline": "ВОЗ оценила угрозу вспышки оспы обезьян клады Ia в Германии",
+              "body": "Власти Германии сообщили о выявлении пяти случаев оспы обезьян вирулентной клады Ia. В ВОЗ не исключают новых случаев заражения.",
+              "published_date": "2026-12-19",
+              "outlet": "Медвестник",
+              "image": "https://www.bing.com/th?id=ONUT.FaqNn9D-DbMgob7fFF43Ag"
+            },
+            {
+              "news_id": "c7d36e422a495e03bff5e3f973fb2884",
+              "url": "https://agenparl.eu/2026/12/18/disease-outbreak-news-mpox-clade-ia-germany/",
+              "headline": "Disease Outbreak News: Mpox clade Ia, Germany - Agenparl",
+              "body": "Friday, 18 December 2026 Mpox clade Ia, Germany Situation at a glance On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the State of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany. Symptom onset",
+              "published_date": "2026-12-18",
+              "outlet": "Agenparl",
+              "image": "https://www.bing.com/th?id=ONUT.a8nn1rXncPNYTitKB725Iw"
+            }
+          ]
+        }
+      ],
+      "logs_total": 1
+    },
+    {
       "incident_id": "20261219-GT-EQ",
       "tree_id": "1399947b5cfc421fb92fd762c0af1437",
       "canonical_name": "Earthquake M5.5 Champerico, Guatemala 2026-12-19",
@@ -2085,19 +905,19 @@
       },
       "news": [
         {
-          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-          "published_date": "2026-12-19"
-        },
-        {
           "headline": "Magnitude 5.6 Quake Hits Sea Off Guatemala",
           "published_date": "2026-12-19"
         },
         {
           "headline": "Sismo de magnitud 5,5 se registra frente a Guatemala - teleSUR",
+          "published_date": "2026-12-19"
+        },
+        {
+          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
+          "published_date": "2026-12-19"
+        },
+        {
+          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
           "published_date": "2026-12-19"
         },
         {
@@ -2120,13 +940,13 @@
           "summary": "Multiple outlets reported a magnitude 5.1–5.6 earthquake near or offshore Champerico, Guatemala, on December 18, 2026, with differing USGS/INSIVUMEH magnitude estimates and reported depths of roughly 35–60 km. Guatemala’s CONRED listed no damage or victims, while authorities maintained monitoring in the seismically active region.",
           "news": [
             {
-              "news_id": "a1bec3cc87765aa1ab8993910f1b3f92",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K",
-              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km southeast of the community, with light shaking possibly felt in the area.",
+              "news_id": "0083222018555735a3ab4440caa5aaa0",
+              "url": "https://www.riotimesonline.com/guatemala-magnitude-5-6-pacific-earthquake-conred-usgs/",
+              "headline": "Magnitude 5.6 Quake Hits Sea Off Guatemala",
+              "body": "Guatemala quake of 18 December: INSIVUMEH says 5.6, USGS 5.5, 56 km off the coast. CONRED lists no damage; what visitors and expats should know.",
               "published_date": "2026-12-19",
-              "outlet": "afarTV",
-              "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUFJ6.img?w=404&h=227&q=60&m=6&f=jpg&u=t"
+              "outlet": "The Rio Times",
+              "image": "https://www.bing.com/th?id=ONUT.fGtbTbBJavKCqY9EXuurlg"
             },
             {
               "news_id": "ac1887406ed25f0fb9c75c97666d0cf2",
@@ -2138,22 +958,13 @@
               "image": "https://www.bing.com/th?id=ONUT.lEZBvsVSnVF8VEdNSaJ9Yg"
             },
             {
-              "news_id": "204fd191c9db5ac89cbf922b10596dd5",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K?ocid=BingNewsVerp",
-              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km ...",
-              "published_date": "2026-12-19",
+              "news_id": "7a70bfdb16405e05af2dabb1800b1d55",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-53-earthquake-strikes-offshore-guatemala/vi-AA2jUr6g?ocid=BingNewsVerp",
+              "headline": "Magnitude 5.3 earthquake strikes offshore Guatemala",
+              "body": "A magnitude 5.3 earthquake occurred off the coast of Guatemala, southeast of Champerico, at a depth of 60 km. This report ...",
+              "published_date": "2026-12-20",
               "outlet": "afarTV on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.NIsitRML7rVNYPXMw1w0OQ"
-            },
-            {
-              "news_id": "0083222018555735a3ab4440caa5aaa0",
-              "url": "https://www.riotimesonline.com/guatemala-magnitude-5-6-pacific-earthquake-conred-usgs/",
-              "headline": "Magnitude 5.6 Quake Hits Sea Off Guatemala",
-              "body": "Guatemala quake of 18 December: INSIVUMEH says 5.6, USGS 5.5, 56 km off the coast. CONRED lists no damage; what visitors and expats should know.",
-              "published_date": "2026-12-19",
-              "outlet": "The Rio Times",
-              "image": "https://www.bing.com/th?id=ONUT.fGtbTbBJavKCqY9EXuurlg"
+              "image": "https://www.bing.com/th?id=ONUT.lEZBvsVSnVF8VEdNSaJ9Yg"
             },
             {
               "news_id": "d33ee6be8dcc5a069edc6639056fc424",
@@ -2165,6 +976,24 @@
               "image": "https://www.bing.com/th?id=ONUT.L3fqNRYW4PTaKrQ03HcLjw"
             },
             {
+              "news_id": "204fd191c9db5ac89cbf922b10596dd5",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K?ocid=BingNewsVerp",
+              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
+              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km ...",
+              "published_date": "2026-12-19",
+              "outlet": "afarTV on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.NIsitRML7rVNYPXMw1w0OQ"
+            },
+            {
+              "news_id": "a1bec3cc87765aa1ab8993910f1b3f92",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K",
+              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
+              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km southeast of the community, with light shaking possibly felt in the area.",
+              "published_date": "2026-12-19",
+              "outlet": "afarTV",
+              "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUFJ6.img?w=404&h=227&q=60&m=6&f=jpg&u=t"
+            },
+            {
               "news_id": "7246537c3a195e94b3f5d3bde8df7e0d",
               "url": "https://cedarnews.net/newstasks/1304609/m5-2-earthquake-strikes-near-champerico-guatemala/",
               "headline": "M5.3 earthquake strikes near Champerico, Guatemala",
@@ -2172,15 +1001,6 @@
               "published_date": "2026-12-19",
               "outlet": "Cedar News",
               "image": "https://www.bing.com/th?id=ONUT.nXcRkWbVKdk2ncIVN2p9kA"
-            },
-            {
-              "news_id": "7a70bfdb16405e05af2dabb1800b1d55",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-53-earthquake-strikes-offshore-guatemala/vi-AA2jUr6g?ocid=BingNewsVerp",
-              "headline": "Magnitude 5.3 earthquake strikes offshore Guatemala",
-              "body": "A magnitude 5.3 earthquake occurred off the coast of Guatemala, southeast of Champerico, at a depth of 60 km. This report ...",
-              "published_date": "2026-12-20",
-              "outlet": "afarTV on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.lEZBvsVSnVF8VEdNSaJ9Yg"
             }
           ]
         }
