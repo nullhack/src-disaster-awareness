@@ -1,36 +1,35 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-23",
-  "generated_at": "2026-12-26T07:28:03Z",
+  "generated_at": "2026-12-26T18:14:25Z",
   "as_of": "2026-12-23",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 7,
+    "reportable_total": 6,
     "new_today": 0,
     "critical": 0,
     "high": 3,
-    "medium": 4,
+    "medium": 3,
     "low": 0,
-    "disease_outbreaks": 2,
-    "countries_affected": 5,
-    "news_total": 20,
+    "disease_outbreaks": 1,
+    "countries_affected": 4,
+    "news_total": 16,
     "max_magnitude": 5.7,
     "by_severity": {
       "CRITICAL": 0,
       "HIGH": 3,
-      "MEDIUM": 4,
+      "MEDIUM": 3,
       "LOW": 0
     },
     "by_type": {
       "Earthquake": 5,
-      "Disease": 2
+      "Disease": 1
     },
     "by_region": {
       "Europe": 2,
       "Unknown": 2,
-      "Americas": 2,
-      "Africa": 1
+      "Americas": 2
     }
   },
   "by_country": [
@@ -49,15 +48,6 @@
       "max_sev_rank": 2,
       "iso2": "US",
       "region": "Americas",
-      "country_group": "C",
-      "max_severity": "MEDIUM"
-    },
-    {
-      "country": "Burkina Faso",
-      "count": 1,
-      "max_sev_rank": 2,
-      "iso2": "BF",
-      "region": "Africa",
       "country_group": "C",
       "max_severity": "MEDIUM"
     },
@@ -540,150 +530,6 @@
               "published_date": "2026-12-18",
               "outlet": "Agenparl",
               "image": "https://www.bing.com/th?id=ONUT.a8nn1rXncPNYTitKB725Iw"
-            }
-          ]
-        }
-      ],
-      "logs_total": 1
-    },
-    {
-      "incident_id": "20261218-BF-DI",
-      "tree_id": "a9acb56027da497cbfdecf03e8ebf3e3",
-      "canonical_name": "Yellow fever Burkina Faso 2026-12-18",
-      "summary": "Yellow fever vaccination is being strengthened in West African border areas, with Burkina Faso and Côte d’Ivoire rolling out new campaigns and Ghana awaiting confirmation of planned operations in four districts. A WHO update cited at least 164 confirmed cases and 43 deaths across ten African countries since January, with Côte d’Ivoire, Burkina Faso, and Ghana accounting for 134 of the confirmed infections.",
-      "country": "Burkina Faso",
-      "iso2": "BF",
-      "lat": 12.2,
-      "lon": -1.6,
-      "country_group": "C",
-      "region": "Africa",
-      "incident_type": "Disease",
-      "incident_category": "Biological",
-      "is_disease": true,
-      "severity": "MEDIUM",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": "MEDIUM",
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "country",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": "Yellow Fever",
-      "event_date": "2026-12-18",
-      "first_reported_date": "2026-12-18",
-      "last_updated_date": "2026-12-22",
-      "days_since_event": 8,
-      "source_count": 1,
-      "should_report": false,
-      "search_keys": [
-        "Yellow fever update 2026"
-      ],
-      "sources": {
-        "who_don": 1,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 4
-      },
-      "source_links": [
-        {
-          "type": "WHO",
-          "label": "Yellow fever Burkina Faso 2026-12-18",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
-          "meta": "",
-          "date": "2026-12-18"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "Yellow fever Burkina Faso 2026-12-18",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
-          "source": "WHO",
-          "date": "2026-12-18",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "Yellow fever – vaccination strengthened in West African border areas",
-          "url": "https://beninwebtv.com/en/yellow-fever-vaccination-strengthened-in-west-african-border-areas/",
-          "source": "Benin Web TV",
-          "date": "2026-12-19",
-          "reason": "Latest log"
-        },
-        {
-          "kind": "news",
-          "label": "Yellow fever: 164 confirmed cases in ten African countries since January",
-          "url": "https://beninwebtv.bj/en/yellow-fever-164-confirmed-cases-in-ten-african-countries-since-january/",
-          "source": "beninwebtv",
-          "date": "2026-12-19",
-          "reason": "Latest log"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Yellow fever – vaccination strengthened in West African border areas",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Yellow fever: 164 confirmed cases in ten African countries since January",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Update on Yellow Fever Transmission in the WHO African Region",
-          "published_date": "2026-12-20T05:37:21+00:00"
-        },
-        {
-          "headline": "Ghana vaccinates over 400,000 people as yellow fever outbreak kills 29 - Peoples Gazette Nigeria",
-          "published_date": "2026-12-22"
-        }
-      ],
-      "news_total": 4,
-      "logs": [
-        {
-          "log_date": "2026-12-20",
-          "summary": "Yellow fever vaccination is being strengthened in West African border areas, with Burkina Faso and Côte d’Ivoire rolling out new campaigns and Ghana awaiting confirmation of planned operations in four districts. A WHO update cited at least 164 confirmed cases and 43 deaths across ten African countries since January, with Côte d’Ivoire, Burkina Faso, and Ghana accounting for 134 of the confirmed infections.",
-          "news": [
-            {
-              "news_id": "b63f9e342a195e4cbe660f32dbf3507d",
-              "url": "https://beninwebtv.com/en/yellow-fever-vaccination-strengthened-in-west-african-border-areas/",
-              "headline": "Yellow fever – vaccination strengthened in West African border areas",
-              "body": "Burkina Faso and Côte d’Ivoire are rolling out new campaigns, while Ghana is awaiting confirmation of planned operations in four districts.",
-              "published_date": "2026-12-19",
-              "outlet": "Benin Web TV",
-              "image": "https://www.bing.com/th?id=ONUT.rSrdhr2fII41710RERPDiA"
-            },
-            {
-              "news_id": "28979d862968517b874de176bcb8463e",
-              "url": "https://globalriskatlas.com/en/update-on-yellow-fever-transmission-in-the-who-african-region/",
-              "headline": "Update on Yellow Fever Transmission in the WHO African Region",
-              "body": "Advertisement cookies are used to provide visitors with customized advertisements based on the pages you visited previously ...",
-              "published_date": "2026-12-20T05:37:21+00:00",
-              "outlet": "globalriskatlas.com",
-              "image": "https://www.bing.com/th?id=ONUT.H9JXvJuaNgkOgZEos2q4xw"
-            },
-            {
-              "news_id": "763c855e076b512f8442f4e3288fb98f",
-              "url": "https://beninwebtv.bj/en/yellow-fever-164-confirmed-cases-in-ten-african-countries-since-january/",
-              "headline": "Yellow fever: 164 confirmed cases in ten African countries since January",
-              "body": "The latest WHO update reports at least 43 deaths. Ivory Coast, Burkina Faso, and Ghana account for 134 of the confirmed infections.",
-              "published_date": "2026-12-19",
-              "outlet": "beninwebtv",
-              "image": "https://www.bing.com/th?id=ONUT.xOcCEoNEnAjlShfwUbyqaw"
             }
           ]
         }
