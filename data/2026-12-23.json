@@ -1,36 +1,35 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-23",
-  "generated_at": "2026-12-25T19:23:34Z",
+  "generated_at": "2026-12-26T07:28:03Z",
   "as_of": "2026-12-23",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 8,
+    "reportable_total": 7,
     "new_today": 0,
     "critical": 0,
     "high": 3,
-    "medium": 5,
+    "medium": 4,
     "low": 0,
     "disease_outbreaks": 2,
-    "countries_affected": 6,
-    "news_total": 22,
-    "max_magnitude": 5.9,
+    "countries_affected": 5,
+    "news_total": 20,
+    "max_magnitude": 5.7,
     "by_severity": {
       "CRITICAL": 0,
       "HIGH": 3,
-      "MEDIUM": 5,
+      "MEDIUM": 4,
       "LOW": 0
     },
     "by_type": {
-      "Earthquake": 6,
+      "Earthquake": 5,
       "Disease": 2
     },
     "by_region": {
       "Europe": 2,
       "Unknown": 2,
       "Americas": 2,
-      "Asia": 1,
       "Africa": 1
     }
   },
@@ -51,15 +50,6 @@
       "iso2": "US",
       "region": "Americas",
       "country_group": "C",
-      "max_severity": "MEDIUM"
-    },
-    {
-      "country": "Indonesia",
-      "count": 1,
-      "max_sev_rank": 2,
-      "iso2": "ID",
-      "region": "Asia",
-      "country_group": "A",
       "max_severity": "MEDIUM"
     },
     {
@@ -120,7 +110,7 @@
       "event_date": "2026-12-14",
       "first_reported_date": "2026-12-14",
       "last_updated_date": "2026-12-20",
-      "days_since_event": 11,
+      "days_since_event": 12,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -201,6 +191,15 @@
           "summary": "News reports describe earthquakes on Russia's Kamchatka Peninsula near Ossora, including a magnitude 5.0 event roughly 55 km east-northeast of the locality and a magnitude 5.4 event about 54 km east-northeast of Ossora dated December 18. No damage or casualty information is provided, and the reported magnitudes and dates differ from the M5.7 figure, so the items may reflect revised magnitude estimates or a separate nearby event.",
           "news": [
             {
+              "news_id": "2395588074f053b192483bbdd3d5a681",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-5-0-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jJafn?ocid=BingNewsVerp",
+              "headline": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
+              "body": "A magnitude 5.0 earthquake occurred near the Kamchatka Peninsula in Russia. The epicenter was about 55 km east-northeast of ...",
+              "published_date": "2026-12-17",
+              "outlet": "afarTV on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.h-AyxkfKyCknO_-SeD-kaA"
+            },
+            {
               "news_id": "63666cbbd2bc5bda9707094bb6006565",
               "url": "https://www.msn.com/en-us/news/other/m54-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jPLaL?ocid=BingNewsVerp",
               "headline": "M5.4 earthquake strikes Kamchatka Peninsula, Russia",
@@ -215,15 +214,6 @@
               "headline": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
               "body": "A magnitude 5.0 earthquake occurred near the Kamchatka Peninsula in Russia, about 55 km east-northeast of Ossora. The video ...",
               "published_date": "2026-12-20",
-              "outlet": "afarTV on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.h-AyxkfKyCknO_-SeD-kaA"
-            },
-            {
-              "news_id": "2395588074f053b192483bbdd3d5a681",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-5-0-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jJafn?ocid=BingNewsVerp",
-              "headline": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
-              "body": "A magnitude 5.0 earthquake occurred near the Kamchatka Peninsula in Russia. The epicenter was about 55 km east-northeast of ...",
-              "published_date": "2026-12-17",
               "outlet": "afarTV on MSN",
               "image": "https://www.bing.com/th?id=ONUT.h-AyxkfKyCknO_-SeD-kaA"
             }
@@ -261,7 +251,7 @@
       "event_date": "2026-12-16",
       "first_reported_date": "2026-12-16",
       "last_updated_date": "2026-12-17",
-      "days_since_event": 9,
+      "days_since_event": 10,
       "source_count": 1,
       "should_report": true,
       "search_keys": [],
@@ -351,7 +341,7 @@
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
       "last_updated_date": "2026-12-20",
-      "days_since_event": 7,
+      "days_since_event": 8,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -416,23 +406,23 @@
       "logs_total": 0
     },
     {
-      "incident_id": "20261218-ID-EQ",
-      "tree_id": "0f2668713b224205ac2a2b756e66af2a",
-      "canonical_name": "Earthquake M5.9 Ende, Indonesia 2026-12-18",
-      "summary": "",
-      "country": "Indonesia",
-      "iso2": "ID",
-      "lat": -9.4871,
-      "lon": 121.3981,
-      "country_group": "A",
-      "region": "Asia",
-      "incident_type": "Earthquake",
-      "incident_category": "Natural",
-      "is_disease": false,
-      "severity": "MEDIUM",
-      "priority": "MEDIUM",
-      "priority_rank": 2,
-      "pandemic_potential": null,
+      "incident_id": "20261218-DE-DI",
+      "tree_id": "e7658aa0daae42889b1abd286fa1d8a3",
+      "canonical_name": "Mpox Hamburg, Germany 2026-12-18",
+      "summary": "Germany reported five cases of mpox clade Ia in Hamburg and Schleswig-Holstein, marking the first detections of this clade in the country. WHO was notified of the cases and has said additional infections cannot be excluded, while one report links the cases to heterosexual contact.",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.2,
+      "lon": 10.5,
+      "country_group": "C",
+      "region": "Europe",
+      "incident_type": "Disease",
+      "incident_category": "Biological",
+      "is_disease": true,
+      "severity": "HIGH",
+      "priority": "HIGH",
+      "priority_rank": 1,
+      "pandemic_potential": "HIGH",
       "event_status": null,
       "extended_monitoring": false,
       "scope": "country",
@@ -440,94 +430,121 @@
       "region_name": "",
       "monitoring_status": "",
       "tracking_window_days": 0,
-      "disease_name": null,
+      "disease_name": "Mpox",
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
-      "last_updated_date": "2026-12-22",
-      "days_since_event": 7,
-      "source_count": 2,
+      "last_updated_date": "2026-12-19",
+      "days_since_event": 8,
+      "source_count": 1,
       "should_report": true,
       "search_keys": [
-        "Indonesia Earthquake latest 2026",
-        "Indonesia Earthquake 2026"
+        "Mpox Germany update 2026",
+        "Mpox Germany 2026"
       ],
       "sources": {
-        "who_don": 0,
-        "usgs": 2,
+        "who_don": 1,
+        "usgs": 0,
         "gdacs": 0,
         "ercc": 0,
         "healthmap": 0,
-        "news": 2
+        "news": 3
       },
       "source_links": [
         {
-          "type": "USGS",
-          "label": "M 5.9 - 76 km SSW of Ende, Indonesia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
-          "meta": "104.467 km depth",
+          "type": "WHO",
+          "label": "Mpox Hamburg, Germany 2026-12-18",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+          "meta": "",
           "date": "2026-12-18"
-        },
-        {
-          "type": "USGS",
-          "label": "M 5.7 - 252 km SE of Masohi, Indonesia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
-          "meta": "10 km depth",
-          "date": "2026-12-19"
         }
       ],
       "key_links": [
         {
           "kind": "official",
-          "label": "M 5.7 - 252 km SE of Masohi, Indonesia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
-          "source": "USGS",
-          "date": "2026-12-19",
+          "label": "Mpox Hamburg, Germany 2026-12-18",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+          "source": "WHO",
+          "date": "2026-12-18",
           "reason": "Newest official"
         },
         {
           "kind": "news",
-          "label": "Indonesia Earthquake Tsunami Threat to Sri Lanka? No, Coasts Were Declared Safe - Fact Crescendo Sri Lanka English | The leading fact-checking website",
-          "url": "https://srilanka.factcrescendo.com/english/indonesia-savu-sea-earthquake-sri-lanka-tsunami-threat-insight/",
-          "source": "Fact Crescendo Sri Lanka",
-          "date": "2026-12-22",
-          "reason": "News"
+          "label": "Mpox: Five cases in Germany linked to heterosexual contact",
+          "url": "https://www.notizie.it/en/Five-cases-in-Germany-linked-to-heterosexual-contacts/",
+          "source": "Notizie.it",
+          "date": "2026-12-19T05:35:39+00:00",
+          "reason": "Latest log"
         },
         {
-          "kind": "official",
-          "label": "M 5.9 - 76 km SSW of Ende, Indonesia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
-          "source": "USGS",
+          "kind": "news",
+          "label": "Disease Outbreak News: Mpox clade Ia, Germany - Agenparl",
+          "url": "https://agenparl.eu/2026/12/18/disease-outbreak-news-mpox-clade-ia-germany/",
+          "source": "Agenparl",
           "date": "2026-12-18",
-          "reason": "Official record"
+          "reason": "Latest log"
         }
       ],
       "physical": {
-        "max_magnitude": 5.9,
-        "max_depth_km": 10.0,
-        "place": "76 km SSW of Ende, Indonesia",
-        "felt": 2,
-        "sig": 536,
+        "max_magnitude": null,
+        "max_depth_km": null,
+        "place": "",
+        "felt": null,
+        "sig": null,
         "tsunami": false,
         "gdacs_alertlevel": null,
         "gdacs_population": null
       },
       "news": [
         {
-          "headline": "इंडोनेशिया में 5.7 तीव्रता का भूकंप | टीएनपी न्यूज़",
-          "url": "https://tnpnews.in/world/57magnitude-earthquake-indonesia-epicenter-252-km-southeast-masohi-35294",
-          "outlet": "tnpnews",
+          "headline": "Disease Outbreak News: Mpox clade Ia, Germany - Agenparl",
+          "published_date": "2026-12-18"
+        },
+        {
+          "headline": "ВОЗ оценила угрозу вспышки оспы обезьян клады Ia в Германии",
           "published_date": "2026-12-19"
         },
         {
-          "headline": "Indonesia Earthquake Tsunami Threat to Sri Lanka? No, Coasts Were Declared Safe - Fact Crescendo Sri Lanka English | The leading fact-checking website",
-          "url": "https://srilanka.factcrescendo.com/english/indonesia-savu-sea-earthquake-sri-lanka-tsunami-threat-insight/",
-          "outlet": "Fact Crescendo Sri Lanka",
-          "published_date": "2026-12-22"
+          "headline": "Mpox: Five cases in Germany linked to heterosexual contact",
+          "published_date": "2026-12-19T05:35:39+00:00"
         }
       ],
-      "news_total": 2,
-      "logs": [],
-      "logs_total": 0
+      "news_total": 3,
+      "logs": [
+        {
+          "log_date": "2026-12-20",
+          "summary": "Germany reported five cases of mpox clade Ia in Hamburg and Schleswig-Holstein, marking the first detections of this clade in the country. WHO was notified of the cases and has said additional infections cannot be excluded, while one report links the cases to heterosexual contact.",
+          "news": [
+            {
+              "news_id": "f2b8c29f3b0659f7911b025624377582",
+              "url": "https://medvestnik.ru/content/news/voz-ocenila-ugrozu-vspyshki-ospy-obezyan-klady-ia-v-germanii.html",
+              "headline": "ВОЗ оценила угрозу вспышки оспы обезьян клады Ia в Германии",
+              "body": "Власти Германии сообщили о выявлении пяти случаев оспы обезьян вирулентной клады Ia. В ВОЗ не исключают новых случаев заражения.",
+              "published_date": "2026-12-19",
+              "outlet": "Медвестник",
+              "image": "https://www.bing.com/th?id=ONUT.FaqNn9D-DbMgob7fFF43Ag"
+            },
+            {
+              "news_id": "2a69156e0ba5543e8b083fe9e2fb3075",
+              "url": "https://www.notizie.it/en/Five-cases-in-Germany-linked-to-heterosexual-contacts/",
+              "headline": "Mpox: Five cases in Germany linked to heterosexual contact",
+              "body": "Five cases of Mpox clade Ia have been reported in Germany, in Hamburg and Schleswig-Holstein. What is known and what remains ...",
+              "published_date": "2026-12-19T05:35:39+00:00",
+              "outlet": "Notizie.it",
+              "image": "https://www.bing.com/th?id=ONUT.9QMBic2lfeUzepZHm0tzbg"
+            },
+            {
+              "news_id": "c7d36e422a495e03bff5e3f973fb2884",
+              "url": "https://agenparl.eu/2026/12/18/disease-outbreak-news-mpox-clade-ia-germany/",
+              "headline": "Disease Outbreak News: Mpox clade Ia, Germany - Agenparl",
+              "body": "Friday, 18 December 2026 Mpox clade Ia, Germany Situation at a glance On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the State of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany. Symptom onset",
+              "published_date": "2026-12-18",
+              "outlet": "Agenparl",
+              "image": "https://www.bing.com/th?id=ONUT.a8nn1rXncPNYTitKB725Iw"
+            }
+          ]
+        }
+      ],
+      "logs_total": 1
     },
     {
       "incident_id": "20261218-BF-DI",
@@ -558,7 +575,7 @@
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
       "last_updated_date": "2026-12-22",
-      "days_since_event": 7,
+      "days_since_event": 8,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -674,147 +691,6 @@
       "logs_total": 1
     },
     {
-      "incident_id": "20261218-DE-DI",
-      "tree_id": "e7658aa0daae42889b1abd286fa1d8a3",
-      "canonical_name": "Mpox Hamburg, Germany 2026-12-18",
-      "summary": "Germany reported five cases of mpox clade Ia in Hamburg and Schleswig-Holstein, marking the first detections of this clade in the country. WHO was notified of the cases and has said additional infections cannot be excluded, while one report links the cases to heterosexual contact.",
-      "country": "Germany",
-      "iso2": "DE",
-      "lat": 51.2,
-      "lon": 10.5,
-      "country_group": "C",
-      "region": "Europe",
-      "incident_type": "Disease",
-      "incident_category": "Biological",
-      "is_disease": true,
-      "severity": "HIGH",
-      "priority": "HIGH",
-      "priority_rank": 1,
-      "pandemic_potential": "HIGH",
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "country",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": "Mpox",
-      "event_date": "2026-12-18",
-      "first_reported_date": "2026-12-18",
-      "last_updated_date": "2026-12-19",
-      "days_since_event": 7,
-      "source_count": 1,
-      "should_report": true,
-      "search_keys": [
-        "Mpox Germany update 2026",
-        "Mpox Germany 2026"
-      ],
-      "sources": {
-        "who_don": 1,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 3
-      },
-      "source_links": [
-        {
-          "type": "WHO",
-          "label": "Mpox Hamburg, Germany 2026-12-18",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-          "meta": "",
-          "date": "2026-12-18"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "Mpox Hamburg, Germany 2026-12-18",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-          "source": "WHO",
-          "date": "2026-12-18",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "Mpox: Five cases in Germany linked to heterosexual contact",
-          "url": "https://www.notizie.it/en/Five-cases-in-Germany-linked-to-heterosexual-contacts/",
-          "source": "Notizie.it",
-          "date": "2026-12-19T05:35:39+00:00",
-          "reason": "Latest log"
-        },
-        {
-          "kind": "news",
-          "label": "Disease Outbreak News: Mpox clade Ia, Germany - Agenparl",
-          "url": "https://agenparl.eu/2026/12/18/disease-outbreak-news-mpox-clade-ia-germany/",
-          "source": "Agenparl",
-          "date": "2026-12-18",
-          "reason": "Latest log"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Disease Outbreak News: Mpox clade Ia, Germany - Agenparl",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "ВОЗ оценила угрозу вспышки оспы обезьян клады Ia в Германии",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Mpox: Five cases in Germany linked to heterosexual contact",
-          "published_date": "2026-12-19T05:35:39+00:00"
-        }
-      ],
-      "news_total": 3,
-      "logs": [
-        {
-          "log_date": "2026-12-20",
-          "summary": "Germany reported five cases of mpox clade Ia in Hamburg and Schleswig-Holstein, marking the first detections of this clade in the country. WHO was notified of the cases and has said additional infections cannot be excluded, while one report links the cases to heterosexual contact.",
-          "news": [
-            {
-              "news_id": "2a69156e0ba5543e8b083fe9e2fb3075",
-              "url": "https://www.notizie.it/en/Five-cases-in-Germany-linked-to-heterosexual-contacts/",
-              "headline": "Mpox: Five cases in Germany linked to heterosexual contact",
-              "body": "Five cases of Mpox clade Ia have been reported in Germany, in Hamburg and Schleswig-Holstein. What is known and what remains ...",
-              "published_date": "2026-12-19T05:35:39+00:00",
-              "outlet": "Notizie.it",
-              "image": "https://www.bing.com/th?id=ONUT.9QMBic2lfeUzepZHm0tzbg"
-            },
-            {
-              "news_id": "f2b8c29f3b0659f7911b025624377582",
-              "url": "https://medvestnik.ru/content/news/voz-ocenila-ugrozu-vspyshki-ospy-obezyan-klady-ia-v-germanii.html",
-              "headline": "ВОЗ оценила угрозу вспышки оспы обезьян клады Ia в Германии",
-              "body": "Власти Германии сообщили о выявлении пяти случаев оспы обезьян вирулентной клады Ia. В ВОЗ не исключают новых случаев заражения.",
-              "published_date": "2026-12-19",
-              "outlet": "Медвестник",
-              "image": "https://www.bing.com/th?id=ONUT.FaqNn9D-DbMgob7fFF43Ag"
-            },
-            {
-              "news_id": "c7d36e422a495e03bff5e3f973fb2884",
-              "url": "https://agenparl.eu/2026/12/18/disease-outbreak-news-mpox-clade-ia-germany/",
-              "headline": "Disease Outbreak News: Mpox clade Ia, Germany - Agenparl",
-              "body": "Friday, 18 December 2026 Mpox clade Ia, Germany Situation at a glance On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the State of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany. Symptom onset",
-              "published_date": "2026-12-18",
-              "outlet": "Agenparl",
-              "image": "https://www.bing.com/th?id=ONUT.a8nn1rXncPNYTitKB725Iw"
-            }
-          ]
-        }
-      ],
-      "logs_total": 1
-    },
-    {
       "incident_id": "20261219-GT-EQ",
       "tree_id": "1399947b5cfc421fb92fd762c0af1437",
       "canonical_name": "Earthquake M5.5 Champerico, Guatemala 2026-12-19",
@@ -843,7 +719,7 @@
       "event_date": "2026-12-19",
       "first_reported_date": "2026-12-19",
       "last_updated_date": "2026-12-20",
-      "days_since_event": 6,
+      "days_since_event": 7,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -905,19 +781,19 @@
       },
       "news": [
         {
+          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
+          "published_date": "2026-12-19"
+        },
+        {
+          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
+          "published_date": "2026-12-19"
+        },
+        {
           "headline": "Magnitude 5.6 Quake Hits Sea Off Guatemala",
           "published_date": "2026-12-19"
         },
         {
           "headline": "Sismo de magnitud 5,5 se registra frente a Guatemala - teleSUR",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
           "published_date": "2026-12-19"
         },
         {
@@ -940,13 +816,13 @@
           "summary": "Multiple outlets reported a magnitude 5.1–5.6 earthquake near or offshore Champerico, Guatemala, on December 18, 2026, with differing USGS/INSIVUMEH magnitude estimates and reported depths of roughly 35–60 km. Guatemala’s CONRED listed no damage or victims, while authorities maintained monitoring in the seismically active region.",
           "news": [
             {
-              "news_id": "0083222018555735a3ab4440caa5aaa0",
-              "url": "https://www.riotimesonline.com/guatemala-magnitude-5-6-pacific-earthquake-conred-usgs/",
-              "headline": "Magnitude 5.6 Quake Hits Sea Off Guatemala",
-              "body": "Guatemala quake of 18 December: INSIVUMEH says 5.6, USGS 5.5, 56 km off the coast. CONRED lists no damage; what visitors and expats should know.",
+              "news_id": "a1bec3cc87765aa1ab8993910f1b3f92",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K",
+              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
+              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km southeast of the community, with light shaking possibly felt in the area.",
               "published_date": "2026-12-19",
-              "outlet": "The Rio Times",
-              "image": "https://www.bing.com/th?id=ONUT.fGtbTbBJavKCqY9EXuurlg"
+              "outlet": "afarTV",
+              "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUFJ6.img?w=404&h=227&q=60&m=6&f=jpg&u=t"
             },
             {
               "news_id": "ac1887406ed25f0fb9c75c97666d0cf2",
@@ -958,13 +834,22 @@
               "image": "https://www.bing.com/th?id=ONUT.lEZBvsVSnVF8VEdNSaJ9Yg"
             },
             {
-              "news_id": "7a70bfdb16405e05af2dabb1800b1d55",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-53-earthquake-strikes-offshore-guatemala/vi-AA2jUr6g?ocid=BingNewsVerp",
-              "headline": "Magnitude 5.3 earthquake strikes offshore Guatemala",
-              "body": "A magnitude 5.3 earthquake occurred off the coast of Guatemala, southeast of Champerico, at a depth of 60 km. This report ...",
-              "published_date": "2026-12-20",
+              "news_id": "204fd191c9db5ac89cbf922b10596dd5",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K?ocid=BingNewsVerp",
+              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
+              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km ...",
+              "published_date": "2026-12-19",
               "outlet": "afarTV on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.lEZBvsVSnVF8VEdNSaJ9Yg"
+              "image": "https://www.bing.com/th?id=ONUT.NIsitRML7rVNYPXMw1w0OQ"
+            },
+            {
+              "news_id": "0083222018555735a3ab4440caa5aaa0",
+              "url": "https://www.riotimesonline.com/guatemala-magnitude-5-6-pacific-earthquake-conred-usgs/",
+              "headline": "Magnitude 5.6 Quake Hits Sea Off Guatemala",
+              "body": "Guatemala quake of 18 December: INSIVUMEH says 5.6, USGS 5.5, 56 km off the coast. CONRED lists no damage; what visitors and expats should know.",
+              "published_date": "2026-12-19",
+              "outlet": "The Rio Times",
+              "image": "https://www.bing.com/th?id=ONUT.fGtbTbBJavKCqY9EXuurlg"
             },
             {
               "news_id": "d33ee6be8dcc5a069edc6639056fc424",
@@ -976,24 +861,6 @@
               "image": "https://www.bing.com/th?id=ONUT.L3fqNRYW4PTaKrQ03HcLjw"
             },
             {
-              "news_id": "204fd191c9db5ac89cbf922b10596dd5",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K?ocid=BingNewsVerp",
-              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km ...",
-              "published_date": "2026-12-19",
-              "outlet": "afarTV on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.NIsitRML7rVNYPXMw1w0OQ"
-            },
-            {
-              "news_id": "a1bec3cc87765aa1ab8993910f1b3f92",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K",
-              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km southeast of the community, with light shaking possibly felt in the area.",
-              "published_date": "2026-12-19",
-              "outlet": "afarTV",
-              "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUFJ6.img?w=404&h=227&q=60&m=6&f=jpg&u=t"
-            },
-            {
               "news_id": "7246537c3a195e94b3f5d3bde8df7e0d",
               "url": "https://cedarnews.net/newstasks/1304609/m5-2-earthquake-strikes-near-champerico-guatemala/",
               "headline": "M5.3 earthquake strikes near Champerico, Guatemala",
@@ -1001,6 +868,15 @@
               "published_date": "2026-12-19",
               "outlet": "Cedar News",
               "image": "https://www.bing.com/th?id=ONUT.nXcRkWbVKdk2ncIVN2p9kA"
+            },
+            {
+              "news_id": "7a70bfdb16405e05af2dabb1800b1d55",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-53-earthquake-strikes-offshore-guatemala/vi-AA2jUr6g?ocid=BingNewsVerp",
+              "headline": "Magnitude 5.3 earthquake strikes offshore Guatemala",
+              "body": "A magnitude 5.3 earthquake occurred off the coast of Guatemala, southeast of Champerico, at a depth of 60 km. This report ...",
+              "published_date": "2026-12-20",
+              "outlet": "afarTV on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.lEZBvsVSnVF8VEdNSaJ9Yg"
             }
           ]
         }
@@ -1036,7 +912,7 @@
       "event_date": "2026-12-21",
       "first_reported_date": "2026-12-21",
       "last_updated_date": "2026-12-22",
-      "days_since_event": 4,
+      "days_since_event": 5,
       "source_count": 1,
       "should_report": true,
       "search_keys": [],
