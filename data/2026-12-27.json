@@ -1,35 +1,35 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-27",
-  "generated_at": "2026-12-30T08:05:10Z",
+  "generated_at": "2026-12-30T20:20:14Z",
   "as_of": "2026-12-27",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 8,
-    "new_today": 4,
+    "reportable_total": 7,
+    "new_today": 3,
     "critical": 0,
     "high": 1,
-    "medium": 7,
+    "medium": 6,
     "low": 0,
-    "disease_outbreaks": 3,
+    "disease_outbreaks": 2,
     "countries_affected": 5,
-    "news_total": 290,
+    "news_total": 35,
     "max_magnitude": 5.9,
     "by_severity": {
       "CRITICAL": 0,
       "HIGH": 1,
-      "MEDIUM": 7,
+      "MEDIUM": 6,
       "LOW": 0
     },
     "by_type": {
-      "Disease": 3,
-      "Earthquake": 5
+      "Earthquake": 5,
+      "Disease": 2
     },
     "by_region": {
-      "Global": 2,
       "Unknown": 1,
       "Europe": 1,
+      "Global": 1,
       "Americas": 2,
       "Asia": 1,
       "Africa": 1
@@ -83,1260 +83,6 @@
     }
   ],
   "incidents": [
-    {
-      "incident_id": "20240530-XX-DI",
-      "tree_id": "f4579a0976695da8abd83ef84f8e0fb1",
-      "canonical_name": "Dengue Global 2024-05-30",
-      "summary": "Bangladesh registered 259 new dengue hospitalizations in a 24-hour period with no additional deaths, while the government is expanding nationwide healthcare preparedness, including dedicated treatment wards at Khulna Medical College Hospital. In Indonesia, the United Against Dengue alliance reported reaching 8,758 students, volunteers, and households with dengue prevention education.",
-      "country": "",
-      "iso2": "XX",
-      "lat": null,
-      "lon": null,
-      "country_group": "C",
-      "region": "Global",
-      "incident_type": "Disease",
-      "incident_category": "Biological",
-      "is_disease": true,
-      "severity": "MEDIUM",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": null,
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": null,
-      "event_date": "2024-05-30",
-      "first_reported_date": "2024-05-30",
-      "last_updated_date": "2026-12-27",
-      "days_since_event": 944,
-      "source_count": 2,
-      "should_report": true,
-      "search_keys": [
-        "Dengue update 2024"
-      ],
-      "sources": {
-        "who_don": 2,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 255
-      },
-      "source_links": [
-        {
-          "type": "WHO",
-          "label": "Dengue Global 2024-05-30",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON518",
-          "meta": "",
-          "date": "2024-05-30"
-        },
-        {
-          "type": "WHO",
-          "label": "Arboviral Global 2026-12-03",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
-          "meta": "",
-          "date": "2026-12-03"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "Arboviral Global 2026-12-03",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
-          "source": "WHO",
-          "date": "2026-12-03",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "Dengue: 259 more cases registered in 24 hours",
-          "url": "https://www.dhakastream.net/health/dengue-259-more-cases-registered-24-hours-202681",
-          "source": "dhakastream.net",
-          "date": "2026-12-27T18:16:53+00:00",
-          "reason": "Latest log"
-        },
-        {
-          "kind": "news",
-          "label": "Govt gears up healthcare nationwide to tackle dengue situation",
-          "url": "https://www.bssnews.net/news/432129",
-          "source": "Bangladesh Sangbad Sangstha (BSS)",
-          "date": "2026-12-26T17:59:39+00:00",
-          "reason": "Latest log"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Earth (Thailand) Celebrates 5 Years of Fighting Dengue as Title Sponsor of 'Mae Hong Son Cross Country 2026'",
-          "published_date": "2015-11-12"
-        },
-        {
-          "headline": "Dengue vaccine aa medhu beleniveringe medhugai shakkaai vahum!",
-          "published_date": "2024-01-01"
-        },
-        {
-          "headline": "Dengue fever is — unfortunately — having a banner year. Can it be quelled?",
-          "published_date": "2024-07-23T00:00:00+00:00"
-        },
-        {
-          "headline": "Dengue: Surge in US Cases This Year",
-          "published_date": "2026-07-08T14:57:06+00:00"
-        },
-        {
-          "headline": "UN agency authorizes second vaccine against dengue amid outbreaks in the Americas",
-          "published_date": "2026-07-08T14:57:06+00:00"
-        },
-        {
-          "headline": "Two more die of dengue, 306 hospitalised in 24hrs",
-          "published_date": "2026-07-11T03:56:07+00:00"
-        },
-        {
-          "headline": "Two more die of dengue, 391 hospitalised in 24hrs",
-          "published_date": "2026-07-13T03:58:16+00:00"
-        },
-        {
-          "headline": "Sri Lanka expands anti-dengue drive as deaths mount",
-          "published_date": "2026-07-15"
-        },
-        {
-          "headline": "Remote health monitoring: A practical digital solution for dengue burden",
-          "published_date": "2026-07-15T01:15:18+00:00"
-        },
-        {
-          "headline": "Bangladesh floods heighten dengue, cholera risks, says IFRC",
-          "published_date": "2026-07-15T07:15:18+00:00"
-        },
-        {
-          "headline": "Two more die of dengue, 391 hospitalised in 24hrs",
-          "published_date": "2026-07-16T14:45:52+00:00"
-        },
-        {
-          "headline": "Two more die of dengue, 306 hospitalised in 24hrs",
-          "published_date": "2026-07-16T19:53:01+00:00"
-        },
-        {
-          "headline": "This tiny drone doesn't deliver packages. It kills mosquitoes- Moneycontrol.com",
-          "published_date": "2026-07-17"
-        },
-        {
-          "headline": "UKHSA travel illness warning as more than 1,000 cases so far this year",
-          "published_date": "2026-07-18T03:46:52+00:00"
-        },
-        {
-          "headline": "Mosquito Killer Drone This 40 Gram Palm Sized Ai Micro Drone Kills Flying Insects And Could One Day Help Eradicate Mosquitoes",
-          "published_date": "2026-07-19"
-        },
-        {
-          "headline": "India Approves Its First Dengue Vaccine Qdenga How It Works Who Is Eligible And Why It Isnt A Silver Bullet",
-          "published_date": "2026-07-20"
-        },
-        {
-          "headline": "India approves first dengue vaccine Qdenga: Which age group can get the shot that targets all 4 virus sub-types?",
-          "published_date": "2026-07-20"
-        },
-        {
-          "headline": "Qdenga India Approves First Dengue Vaccine For People Aged 4 60 Years",
-          "published_date": "2026-07-20"
-        },
-        {
-          "headline": "Mosquitos galore",
-          "published_date": "2026-07-20"
-        },
-        {
-          "headline": "India Approves First Dengue Vaccine QDENGA For Ages 4-60, No Pre-Vaccination Tests Required",
-          "published_date": "2026-07-20"
-        },
-        {
-          "headline": "Three more die of dengue, 372 hospitalised in 24hrs",
-          "published_date": "2026-07-20T17:07:00+00:00"
-        },
-        {
-          "headline": "550 Dengue Cases In State; AI, Drone Mapping To Aid Prevention",
-          "published_date": "2026-07-21"
-        },
-        {
-          "headline": "Breaking News Live Updates: Delhi records 205 dengue, 58 malaria cases so far this year - The Times of India",
-          "published_date": "2026-07-21"
-        },
-        {
-          "headline": "India approves first dengue vaccine",
-          "published_date": "2026-07-21"
-        },
-        {
-          "headline": "Malaria, dengue, leptospirosis killed 99 people in Mumbai between 2023 and 2025: RTI",
-          "published_date": "2026-07-21"
-        },
-        {
-          "headline": "QDENGA: India’s first approved dengue vaccine",
-          "published_date": "2026-07-21"
-        },
-        {
-          "headline": "India Approves Its First Dengue Vaccine Qdenga How It Works Who Is Eligible And Why It Isnt A Silver Bullet",
-          "published_date": "2026-07-22"
-        },
-        {
-          "headline": "India Gets Its First Dengue Vaccine Who Can Take It Price Effectiveness And Everything You Need To Know",
-          "published_date": "2026-07-22"
-        },
-        {
-          "headline": "Japanese Drugmaker Takedas Qdenga Becomes First Dengue Vaccine Approved In India",
-          "published_date": "2026-07-22"
-        },
-        {
-          "headline": "First native Dengue fever cases recorded in France in 2026",
-          "published_date": "2026-07-22"
-        },
-        {
-          "headline": "MBSJ sees 25% rise in dengue cases",
-          "published_date": "2026-07-23"
-        },
-        {
-          "headline": "Uk Holidaymakers Told To Check This Before Flying",
-          "published_date": "2026-07-23"
-        },
-        {
-          "headline": "Shamli News: मलेरिया-डेंगू के लिए 19 गांव और आठ कॉलोनियां संवेदनशील",
-          "published_date": "2026-07-23"
-        },
-        {
-          "headline": "Fantastis! Beban Ekonomi akibat DBD di Indonesia Nyaris Rp9 Triliun pada 2024",
-          "published_date": "2026-07-24"
-        },
-        {
-          "headline": "Doctors are tracking a jump in dengue as the mosquito that carries it pushes north",
-          "published_date": "2026-07-25"
-        },
-        {
-          "headline": "Doctors are tracking a jump in dengue as the mosquito that carries it pushes north",
-          "published_date": "2026-07-25"
-        },
-        {
-          "headline": "Three more die of dengue, 512 hospitalised in 24hrs",
-          "published_date": "2026-07-25T03:53:13+00:00"
-        },
-        {
-          "headline": "Doctors are tracking a jump in dengue as the mosquito that carries it pushes north",
-          "published_date": "2026-07-26"
-        },
-        {
-          "headline": "Three more die of dengue, 458 hospitalised in 24hrs",
-          "published_date": "2026-07-26T14:11:01+00:00"
-        },
-        {
-          "headline": "US, Sri Lanka partner on dengue control initiative",
-          "published_date": "2026-07-26T19:45:30+00:00"
-        },
-        {
-          "headline": "Dengue virus can infect immune cells meant to fight disease",
-          "published_date": "2026-07-27"
-        },
-        {
-          "headline": "Three more die of dengue, 458 hospitalised in 24hrs",
-          "published_date": "2026-07-27T01:07:00+00:00"
-        },
-        {
-          "headline": "Dengue death toll rises to 50 this year",
-          "published_date": "2026-07-27T19:55:11+00:00"
-        },
-        {
-          "headline": "Tropical Diseases Like Dengue Fever and Chikungunya Are on the Rise in Europe",
-          "published_date": "2026-07-29"
-        },
-        {
-          "headline": "Confirmed case of dengue fever in Hillsborough County prompts response by mosquito control",
-          "published_date": "2026-07-29"
-        },
-        {
-          "headline": "How mosquitoes are conquering the world — in four charts",
-          "published_date": "2026-07-29"
-        },
-        {
-          "headline": "Dengue virus can infect immune cells meant to fight disease",
-          "published_date": "2026-07-29"
-        },
-        {
-          "headline": "Dengue death toll rises to 50 this year",
-          "published_date": "2026-07-29T03:17:00+00:00"
-        },
-        {
-          "headline": "One more dies of dengue, 153 hospitalised in 24hrs",
-          "published_date": "2026-07-29T04:00:26+00:00"
-        },
-        {
-          "headline": "Three more die of dengue, 512 hospitalised in 24hrs",
-          "published_date": "2026-07-29T09:24:01+00:00"
-        },
-        {
-          "headline": "Two more die of dengue, 423 hospitalised in 24hrs",
-          "published_date": "2026-07-30T04:05:25+00:00"
-        },
-        {
-          "headline": "Three more die of dengue, 467 hospitalised in 24hrs",
-          "published_date": "2026-07-30T14:43:43+00:00"
-        },
-        {
-          "headline": "Google wants to release millions of mosquitoes across the US. Here’s why | Discover Wildlife",
-          "published_date": "2026-07-31"
-        },
-        {
-          "headline": "Three more die of dengue, 467 hospitalised in 24hrs",
-          "published_date": "2026-07-31T09:28:13+00:00"
-        },
-        {
-          "headline": "DENV-3 dominates dengue infections this year as experts fear more severe complications",
-          "published_date": "2026-08-02"
-        },
-        {
-          "headline": "Three more die of dengue, 580 hospitalised in 24hrs",
-          "published_date": "2026-08-03T04:41:00+00:00"
-        },
-        {
-          "headline": "Warmer winters are making diseases spread across the globe",
-          "published_date": "2026-08-04"
-        },
-        {
-          "headline": "Insurance company rejects son's dengue hospitalisation claim, mother wins Rs 26,882",
-          "published_date": "2026-08-04"
-        },
-        {
-          "headline": "Three more die of dengue, 580 hospitalised in 24hrs",
-          "published_date": "2026-08-04T05:07:16+00:00"
-        },
-        {
-          "headline": "Dengue fever: Three die as 580 cases recorded in 24 hours",
-          "published_date": "2026-08-04T15:04:33+00:00"
-        },
-        {
-          "headline": "Dengue: 195 cases recorded in 24 hours",
-          "published_date": "2026-08-05T15:06:25+00:00"
-        },
-        {
-          "headline": "Dengue: 471 new cases recorded in 24 hours",
-          "published_date": "2026-08-06T14:51:58+00:00"
-        },
-        {
-          "headline": "Two more die of dengue, 693 hospitalised in 24hrs",
-          "published_date": "2026-08-09T03:24:42+00:00"
-        },
-        {
-          "headline": "Dengue infections cross 20,000",
-          "published_date": "2026-08-10T20:21:00+00:00"
-        },
-        {
-          "headline": "Health officials report 756 fresh cases of dengue infection overnight",
-          "published_date": "2026-08-12T03:33:42+00:00"
-        },
-        {
-          "headline": "Dengue claims two lives as 723 cases recorded in 24 hours",
-          "published_date": "2026-08-13T03:24:16+00:00"
-        },
-        {
-          "headline": "Dengue claims two lives as 639 cases recorded in 24 hours",
-          "published_date": "2026-08-13T15:25:07+00:00"
-        },
-        {
-          "headline": "Two more die of dengue, 671 hospitalised in 24hrs",
-          "published_date": "2026-08-15T04:18:26+00:00"
-        },
-        {
-          "headline": "Three more die of dengue, 805 hospitalised in 24hrs",
-          "published_date": "2026-08-17T03:12:23+00:00"
-        },
-        {
-          "headline": "Dengue claims one life as 870 cases recorded in 24 hours",
-          "published_date": "2026-08-17T16:04:20+00:00"
-        },
-        {
-          "headline": "SynAct Pharma AB: SynAct Pharma progresses first commercial agreement on resomelagon for treatment of dengue in Brazil - term sheet signed",
-          "published_date": "2026-08-19"
-        },
-        {
-          "headline": "Dengue: Two more die as 671 cases recorded in 24 hours",
-          "published_date": "2026-08-19T15:24:38+00:00"
-        },
-        {
-          "headline": "Ho Chi Minh City urged to strengthen disease surveillance, early warning",
-          "published_date": "2026-08-20"
-        },
-        {
-          "headline": "लुम्बिनी प्रदेशमै पाल्पामा डेंगु संक्रमित धेरै, २ महिना नपुग्दै २३१ जनामा संक्रमण",
-          "published_date": "2026-08-20"
-        },
-        {
-          "headline": "Dengue: One dies as 750 cases recorded in 24 hours",
-          "published_date": "2026-08-20T15:25:52+00:00"
-        },
-        {
-          "headline": "How many dengue cases have been reported in Florida? See 2026 cases",
-          "published_date": "2026-08-21"
-        },
-        {
-          "headline": "Warning for Irish holidaymakers due to spread of mosquitos carrying various diseases",
-          "published_date": "2026-08-22"
-        },
-        {
-          "headline": "Delhi reports 1,777 H1N1 cases as Nadda assesses health readiness",
-          "published_date": "2026-08-22"
-        },
-        {
-          "headline": "Dengue: 702 fresh cases of inflection reported overnight",
-          "published_date": "2026-08-22T13:36:45+00:00"
-        },
-        {
-          "headline": "JP Nadda reviews Delhi's preparedness for influenza, dengue and malaria; Health Minister assures readiness",
-          "published_date": "2026-08-23"
-        },
-        {
-          "headline": "A double burden for women in dengue season",
-          "published_date": "2026-08-23"
-        },
-        {
-          "headline": "Dengue claims five more lives in 24hrs",
-          "published_date": "2026-08-23T13:34:06+00:00"
-        },
-        {
-          "headline": "Dengue fever cases rise in Tampa Bay as health officials target mosquitoes",
-          "published_date": "2026-08-25"
-        },
-        {
-          "headline": "Delhi H1N1 outbreak: 2,308 infections reported as dengue cases cross 2,200 - CNBC TV18",
-          "published_date": "2026-08-25"
-        },
-        {
-          "headline": "Three more die of dengue, 994 hospitalised in 24hrs",
-          "published_date": "2026-08-25T04:16:22+00:00"
-        },
-        {
-          "headline": "Three more die of dengue, 994 hospitalised in 24hrs",
-          "published_date": "2026-08-25T15:15:35+00:00"
-        },
-        {
-          "headline": "Haryana dengue cases reach 147 as Gurgaon and Jhajjar report highest numbers",
-          "published_date": "2026-08-26"
-        },
-        {
-          "headline": "Dengue: Death toll 88 as three die in 24 hours",
-          "published_date": "2026-08-26T03:47:47+00:00"
-        },
-        {
-          "headline": "Discrepancy in Delhi dengue data: Health minister and MCD figures clash",
-          "published_date": "2026-08-27"
-        },
-        {
-          "headline": "Are Nepal's Floods Creating a New Public-Health Crisis?",
-          "published_date": "2026-08-27"
-        },
-        {
-          "headline": "550 new dengue cases reported in 24hrs",
-          "published_date": "2026-08-27T11:23:02+00:00"
-        },
-        {
-          "headline": "प्रयागराज के होलागढ़ में ग्राम प्रधान ने कराया दवा छिड़काव: डेंगू व संक्रामक बीमारियों से बचाव के लिए की गई पहल - Barai Harakh(Soraon) News",
-          "published_date": "2026-08-28"
-        },
-        {
-          "headline": "Dengue hospitalisations hit record high with 726 cases in 24 hours",
-          "published_date": "2026-08-29"
-        },
-        {
-          "headline": "Dengue: Two more die as 996 cases recorded in 24 hours",
-          "published_date": "2026-08-29T18:23:56+00:00"
-        },
-        {
-          "headline": "Dengue: 3 deaths, 1,097 cases reported in 24 hours",
-          "published_date": "2026-08-30T18:18:31+00:00"
-        },
-        {
-          "headline": "Three more die of dengue, 1,097 hospitalised in 24hrs",
-          "published_date": "2026-08-30T18:18:31+00:00"
-        },
-        {
-          "headline": "Dengue: Four more die as 1,163 cases recorded in 24 hours",
-          "published_date": "2026-08-30T20:03:57+00:00"
-        },
-        {
-          "headline": "Dengue death toll nears 100",
-          "published_date": "2026-08-30T20:03:57+00:00"
-        },
-        {
-          "headline": "Three more die of dengue, 1,097 hospitalised in 24hrs",
-          "published_date": "2026-08-31T20:03:57+00:00"
-        },
-        {
-          "headline": "Dengue death toll crosses 100 this year",
-          "published_date": "2026-09-01T18:34:53+00:00"
-        },
-        {
-          "headline": "Northeast faces new vector threat as diseases spread to new areas: Health panel",
-          "published_date": "2026-09-02"
-        },
-        {
-          "headline": "Dengue: Five more die as 1,324 cases recorded in 24 hours",
-          "published_date": "2026-09-02T06:08:34+00:00"
-        },
-        {
-          "headline": "Five more die of dengue, 1,110 hospitalised in 24hrs",
-          "published_date": "2026-09-02T18:11:54+00:00"
-        },
-        {
-          "headline": "Four more die of dengue, 1,252 hospitalised in 24hrs",
-          "published_date": "2026-09-02T18:20:38+00:00"
-        },
-        {
-          "headline": "Health officials warn dengue risk persists despite decline in cases - Newswire",
-          "published_date": "2026-09-03"
-        },
-        {
-          "headline": "Dengue: Four more die as 1,252 cases recorded in 24 hours",
-          "published_date": "2026-09-03T18:20:39+00:00"
-        },
-        {
-          "headline": "Demam Berdarah Tak Kenal Musim, Kewaspadaan Perlu Dijaga Sepanjang Tahun",
-          "published_date": "2026-09-06"
-        },
-        {
-          "headline": "ફળ કરતાં પાન મોંઘું: ડેન્ગ્યુમાં અસરકારક પપૈયાના પાનની માગ વધી, એક પાનના રૂ.45થી 50 - Ahmedabad News",
-          "published_date": "2026-09-07"
-        },
-        {
-          "headline": "कुशीनगर के मठसुरजगीर में गंदगी से मच्छरों का प्रकोप बढ़ा: ग्रामीणों ने फॉगिंग और दवा छिड़काव की मांग की, बीमारियों का खतरा - Rampur(Hata) News",
-          "published_date": "2026-09-07"
-        },
-        {
-          "headline": "खानपुर में नालियों-गलियों में गंदगी, ग्रामीण परेशान: मच्छर-मक्खियां पनप रहे, डेंगू-हैजा जैसी बीमारियों का डर; प्रधान ने दिया आश्वासन - Khanpur Phaphund(Auraiya) News",
-          "published_date": "2026-09-07"
-        },
-        {
-          "headline": "Dangerous mosquito-borne virus spreads in one state as officials warn of rising cases",
-          "published_date": "2026-09-08"
-        },
-        {
-          "headline": "Florida Is Confronting Yet Another Surging Viral Threat: Dengue Fever",
-          "published_date": "2026-09-08"
-        },
-        {
-          "headline": "Health officials investigate possible Dengue death",
-          "published_date": "2026-09-09"
-        },
-        {
-          "headline": "With dengue on the rise, Tampa woman battles ‘mosquito breeding ground’ next door",
-          "published_date": "2026-09-09"
-        },
-        {
-          "headline": "CDC updates global travel notice as incurable brain-bleeding virus reaches America",
-          "published_date": "2026-09-09"
-        },
-        {
-          "headline": "Dengue cases nearly double in one week. Here's where",
-          "published_date": "2026-09-09"
-        },
-        {
-          "headline": "Family says 80-year-old Tampa woman died from dengue fever",
-          "published_date": "2026-09-09"
-        },
-        {
-          "headline": "Ctg Dengue tally reaches 2,548 amid intermittent rains",
-          "published_date": "2026-09-09T05:56:16+00:00"
-        },
-        {
-          "headline": "Three more die of dengue, 1,463 hospitalised in 24 hours",
-          "published_date": "2026-09-09T17:47:54+00:00"
-        },
-        {
-          "headline": "Dengue claims six more lives in 24 hours",
-          "published_date": "2026-09-10T17:04:28+00:00"
-        },
-        {
-          "headline": "Family says mom died from dengue fever | 2 SWAT members hurt in shooting | Tampa news compilation",
-          "published_date": "2026-09-11"
-        },
-        {
-          "headline": "पसईपुर केशमपुर में सड़क पर गंदा पानी जमा: नाले न होने से आवागमन मुश्किल, मच्छर-मक्खी पनपे; डेंगू-मलेरिया का खतरा - Bhagaynagar(Auraiya) News",
-          "published_date": "2026-09-12"
-        },
-        {
-          "headline": "Mahendragarh-Narnaul News: जिले में एक और मिला डेंगू मरीज, 11 पहुंची संख्या",
-          "published_date": "2026-09-12"
-        },
-        {
-          "headline": "Special Dengue Eradication Week launched across 62 Divisions - Newswire",
-          "published_date": "2026-09-14"
-        },
-        {
-          "headline": "Aedes Mosquito",
-          "published_date": "2026-09-14T00:00:00+00:00"
-        },
-        {
-          "headline": "Dengue claims eight more lives in 24 hours",
-          "published_date": "2026-09-14T18:26:36+00:00"
-        },
-        {
-          "headline": "कयासपुर गांव में कूड़े के ढेर, बीमारी फैलने का खतरा: ग्रामीणों ने शिकायत की, नालियों में पानी भरने से मच्छर बढ़े; डेंगू का खतरा - Baira Gadhiwa(Fatehpur Sadar) News",
-          "published_date": "2026-09-15"
-        },
-        {
-          "headline": "Dengue‑carrying mosquitoes expand their reach into new territories—including Florida",
-          "published_date": "2026-09-15"
-        },
-        {
-          "headline": "CDC updates global travel notice as incurable brain-bleeding virus reaches America",
-          "published_date": "2026-09-15"
-        },
-        {
-          "headline": "How to spot dengue fever symptoms early",
-          "published_date": "2026-09-15"
-        },
-        {
-          "headline": "Dengue could rise again amid expected rainfall, health officials warn - Newswire",
-          "published_date": "2026-09-15"
-        },
-        {
-          "headline": "How to spot dengue fever symptoms early",
-          "published_date": "2026-09-15"
-        },
-        {
-          "headline": "Dengue claims seven more lives in 24 hours",
-          "published_date": "2026-09-15T17:20:00+00:00"
-        },
-        {
-          "headline": "Dengue-carrying mosquitoes expand their reach into new territories – including Florida",
-          "published_date": "2026-09-16"
-        },
-        {
-          "headline": "Survey: Many Americans not using mosquito repellent properly",
-          "published_date": "2026-09-16"
-        },
-        {
-          "headline": "Dengue cases have fallen by about 70 percent in the parts of Singapore where the government releases mosquitoes on purpose. It breeds 5 million males a week, none of which bite, and the females they mate with lay eggs that never hatch.",
-          "published_date": "2026-09-16"
-        },
-        {
-          "headline": "How to spot dengue fever symptoms early",
-          "published_date": "2026-09-16"
-        },
-        {
-          "headline": "WHO review highlights SynAct’s resomelagon among six dengue drugs for further development",
-          "published_date": "2026-09-16"
-        },
-        {
-          "headline": "Dengue-carrying mosquitoes expand their reach into new territories - including Florida",
-          "published_date": "2026-09-16"
-        },
-        {
-          "headline": "कानपुर के काजीखेड़ा में कूड़े का ढेर: महापौर प्रमिला पांडेय के सफाई मिशन पर सवाल, डेंगू का बढ़ रहा खतरा - Kajikheda News",
-          "published_date": "2026-09-16"
-        },
-        {
-          "headline": "Quick takes: NWS-related border reopening, dengue in Florida, NIH PubMed tool, sprout recall, more polio",
-          "published_date": "2026-09-16"
-        },
-        {
-          "headline": "Dengue Fever Linked to Death of Elderly Woman in Florida Amid Outbreak - SSBCrack News",
-          "published_date": "2026-09-17"
-        },
-        {
-          "headline": "Five more die of dengue, 1,484 hospitalised in 24 hours",
-          "published_date": "2026-09-17T17:23:24+00:00"
-        },
-        {
-          "headline": "First Half: Allen vs. Prosper",
-          "published_date": "2026-09-18"
-        },
-        {
-          "headline": "Dengue Vaccine Boom: Takeda’s 100M-Dose Plan",
-          "published_date": "2026-09-19"
-        },
-        {
-          "headline": "Florida confirms a death from dengue as the state struggles with one of its worst recent outbreaks",
-          "published_date": "2026-09-19"
-        },
-        {
-          "headline": "In Keralam, dengue season follows the monsoon – but El Niño could give doctors a three-month head start",
-          "published_date": "2026-09-19"
-        },
-        {
-          "headline": "Sonipat News: जिले में पांव पसार रहा डेंगू 14 पहुंची मरीजों की संख्या",
-          "published_date": "2026-09-19"
-        },
-        {
-          "headline": "தமிழகத்தில் டெங்கு காய்ச்சல் நிலவரம் என்ன? சுகாதாரத் துறை அமைச்சர் அளித்த அப்டேட்",
-          "published_date": "2026-09-20"
-        },
-        {
-          "headline": "India gets its first Dengue vaccine, here's everything to know",
-          "published_date": "2026-09-20"
-        },
-        {
-          "headline": "डेंगू वार्ड में मच्छरदानी नहीं, खराब शौचालय से दुर्गंध: कुशीनगर मेडिकल कॉलेज में मरीजों के तीमारदारों ने उठाए सवाल; साफ-सफाई की भी शिकायत - padrauna(Kushinagar) News",
-          "published_date": "2026-09-20"
-        },
-        {
-          "headline": "Florida woman dies from dengue amid surge of reported cases statewide",
-          "published_date": "2026-09-20T05:25:05+00:00"
-        },
-        {
-          "headline": "Dengue: Two more die as 1,232 cases recorded in 24 hours",
-          "published_date": "2026-09-20T05:25:05+00:00"
-        },
-        {
-          "headline": "Dengue Fever: தமிழகத்தில் டெங்கு பாதிப்பு குறைகிறது.. அமைச்சர் அருண்ராஜ் சொன்ன முக்கிய தகவல்!",
-          "published_date": "2026-09-21"
-        },
-        {
-          "headline": "How worried should Florida residents, visitors be about dengue?",
-          "published_date": "2026-09-23"
-        },
-        {
-          "headline": "How worried should Florida residents, visitors be about dengue?",
-          "published_date": "2026-09-23"
-        },
-        {
-          "headline": "Five more die of dengue, 1,872 hospitalised in 24 hours",
-          "published_date": "2026-09-23T05:51:48+00:00"
-        },
-        {
-          "headline": "Dengue: Five more die as 1,872 hospitalized in 24 hours",
-          "published_date": "2026-09-23T05:51:48+00:00"
-        },
-        {
-          "headline": "Hillsborough, Pasco and Pinellas counties declare states of emergency to battle dengue fever",
-          "published_date": "2026-09-24"
-        },
-        {
-          "headline": "Pasco County Fighting Off Dengue Fever",
-          "published_date": "2026-09-24"
-        },
-        {
-          "headline": "Dengue Emergency in Tampa Bay: Everything You Need to Know About the Hillsborough, Pasco, and Pinellas Outbreak - News Talk Florida",
-          "published_date": "2026-09-25"
-        },
-        {
-          "headline": "Is this the last year of dengue?: Severe fever keeps changing its form; papaya leaf remedy has no proven benefit - Gujarat News",
-          "published_date": "2026-09-28"
-        },
-        {
-          "headline": "Dengue claims eight more lives in 24 hours",
-          "published_date": "2026-09-28T20:03:56+00:00"
-        },
-        {
-          "headline": "Even As Dengue Cases Witness A Sharp Dip In Jammu Kashmir, Doda District Sees A Surge",
-          "published_date": "2026-09-29"
-        },
-        {
-          "headline": "Dengue surge becomes Florida's largest outbreak on record",
-          "published_date": "2026-09-30"
-        },
-        {
-          "headline": "प्रयागराज के यूसुफपुर जिल्ला में गंदगी का अंबार: सोरांव ब्लॉक में एक महीने से नहीं आए सफाईकर्मी, बीमारियों का बढ़ा खतरा - Saiwtha(Soraon) News",
-          "published_date": "2026-10-01"
-        },
-        {
-          "headline": "अयोध्या में गिरिजा कुंड मार्ग पर नाले से गंदगी: डेंगू-मलेरिया का खतरा, घरों में घुस रहा पानी, पंप भी बेअसर - Janaura News",
-          "published_date": "2026-10-01"
-        },
-        {
-          "headline": "एटा में संचारी रोग नियंत्रण के लिए निकली जागरूकता रैली: डॉक्टरों ने डेंगू, मलेरिया से बचाव के तरीके बताए, 31 अक्टूबर तक चलेगा अभियान - Sakit(Etah) News",
-          "published_date": "2026-10-01"
-        },
-        {
-          "headline": "झांसी में प्राइमरी स्कूल के पास खुली नालियों से गंदगी: वार्ड 54 के लोग परेशान, मच्छर पनपने से बच्चों को डेंगू का खतरा - Primary School News",
-          "published_date": "2026-10-02"
-        },
-        {
-          "headline": "फैजुल्लागंज की गणेश विहार कॉलोनी में कमर तक पानी भरा: लोग पलायन को मजबूर, डेंगू-टाइफाइड का खतरा बढ़ा; प्रशासन पर लापरवाही का आरोप - Ghaila News",
-          "published_date": "2026-10-02"
-        },
-        {
-          "headline": "Surge of 'breakbone fever' becomes Florida's largest outbreak on record",
-          "published_date": "2026-10-02"
-        },
-        {
-          "headline": "Dengue claims 6 more lives in 24 hours, 1,608 hospitalised",
-          "published_date": "2026-10-03"
-        },
-        {
-          "headline": "Florida's dengue outbreak is now the largest in the continental US in decades",
-          "published_date": "2026-10-03"
-        },
-        {
-          "headline": "Map shows states where dengue fever cases have risen after Florida outbreak",
-          "published_date": "2026-10-04"
-        },
-        {
-          "headline": "Florida's dengue outbreak is now the largest in the continental US in decades",
-          "published_date": "2026-10-04"
-        },
-        {
-          "headline": "कटरा नील में चोक नालियां बनीं मुसीबत: सड़क पर जमा गंदा पानी, कूड़ा और गंदगी से जलनिकासी प्रभावित - Katra Neel News",
-          "published_date": "2026-10-04"
-        },
-        {
-          "headline": "वजीरगंज के सोहन नगर में जगह-जगह गंदगी का अंबार: कई दिनों से नहीं हुई सफाई, डेंगू के खतरे के बीच लोगों ने की जल्द एक्शन की मांग - Wazirganj(Bisauli) News",
-          "published_date": "2026-10-04"
-        },
-        {
-          "headline": "मैगलगंज के बाईकुआ में दूषित पानी भरा, ग्रामीण परेशान: मच्छरों का प्रकोप बढ़ा, डेंगू-मलेरिया का खतरा; प्रधान ने सफाई का दिया भरोसा - Maigal Ganj(MOHAMMDI) News",
-          "published_date": "2026-10-04"
-        },
-        {
-          "headline": "Dengue: Six more die, 2,089 hospitalized in 24 hours",
-          "published_date": "2026-10-04T17:09:57+00:00"
-        },
-        {
-          "headline": "Dengue claims six more lives in 24 hours",
-          "published_date": "2026-10-04T17:09:57+00:00"
-        },
-        {
-          "headline": "Florida Dengue Outbreak Hits Record 252 Cases as Tampa Bay Emergencies Continue - North American Community Hub",
-          "published_date": "2026-10-05"
-        },
-        {
-          "headline": "विधिपुर में मच्छरों के लिए फॉगिंग अभियान: बरसात के बाद बढ़ी बीमारियों से बचाव के लिए गांवों में कराया छिड़काव - Vidhipur(Bharthana) News",
-          "published_date": "2026-10-05"
-        },
-        {
-          "headline": "मदरसे के पास कूड़ा डालने से लोग परेशान: नपा कर्मचारियों पर कूड़ा फेंकने का आरोप, बदबू और बीमारी का खतरा बढ़ा - Gulami Ka Pura News",
-          "published_date": "2026-10-05"
-        },
-        {
-          "headline": "Quebrantahuesos: la historia olvidada del Dengue en México",
-          "published_date": "2026-10-05T06:13:47+00:00"
-        },
-        {
-          "headline": "भाईपुर-बहादुरपुर चौराहे पर जमा गंदा पानी: राहगीरों को परेशानी, डेंगू-मलेरिया जैसी बीमारियों का खतरा बढ़ा, लोगों ने की सफाई की मांग - Lathiya SAHIJANI(Chunar) News",
-          "published_date": "2026-10-06"
-        },
-        {
-          "headline": "Dengue cases surge in Chittagong, 21 deaths recorded this year",
-          "published_date": "2026-10-06T06:49:40+00:00"
-        },
-        {
-          "headline": "विशिष्ट कुंड डूडा कॉलोनी में सड़क पर जमा गंदा पानी: स्थानीय लोगों को आवागमन में परेशानी, डेंगू-मलेरिया का खतरा बढ़ा - Duda Colony News",
-          "published_date": "2026-10-07"
-        },
-        {
-          "headline": "Hillsborough to get dengue fever update",
-          "published_date": "2026-10-07"
-        },
-        {
-          "headline": "मीरजापुर में संचारी रोग से बचाव को घर-घर अभियान चला: चील्ह के डिंगूरपट्टी में स्वास्थ्य टीम ने दी डेंगू-मलेरिया से बचने की जानकारी - Balliparwa(Mirzapur) News",
-          "published_date": "2026-10-07"
-        },
-        {
-          "headline": "Record-breaking dengue fever outbreak strikes Florida: What to know?",
-          "published_date": "2026-10-07"
-        },
-        {
-          "headline": "Hillsborough approves more helicopters, product spray to fight Dengue Fever",
-          "published_date": "2026-10-08"
-        },
-        {
-          "headline": "रायबरेली के मझिलहा स्कूल में बच्चों को किया जागरूक: बच्चों को बताए डेंगू-मलेरिया से बचाव के तरीके - Dih (Raebareli) News",
-          "published_date": "2026-10-10"
-        },
-        {
-          "headline": "लुधियानी गांव में डेंगू और बुखार का बढ़ा प्रकोप: ग्रामीण बोले- सफाई नहीं, निजी इलाज को मजबूर; प्रधान ने आरोपों को नकारा - Mahewa(Etawah) News",
-          "published_date": "2026-10-11"
-        },
-        {
-          "headline": "गढ़ीवा में बच्चों को डेंगू से बचाव की होम्योपैथिक दवा: फतेहपुर में स्वास्थ्य जागरूकता अभियान चलाकर बच्चों को साफ-सफाई और संक्रामक बीमारियों से बचाव के तरीके बताए गए - Sangaon(Fatehpur Sadar) News",
-          "published_date": "2026-10-11"
-        },
-        {
-          "headline": "Tampa Bay dengue outbreak prompts expanded mosquito spraying after heavy rains",
-          "published_date": "2026-10-12"
-        },
-        {
-          "headline": "शक्कर मिल खलवा में गंदगी का अंबार: शिकायत के बाद भी नहीं हुई सफाई, डेंगू-मलेरिया का खतरा बढ़ा - Lakshmipurwa News",
-          "published_date": "2026-10-16"
-        },
-        {
-          "headline": "CHP Warns of Rising Dengue and Chikungunya Cases Amidst Continued Mosquito Breeding Conditions",
-          "published_date": "2026-10-16"
-        },
-        {
-          "headline": "A dengue vaccine is now available for travelers. Here's what you need to know",
-          "published_date": "2026-10-16"
-        },
-        {
-          "headline": "मैगलगंज के हरनहा गांव में दूषित पानी भरा: मच्छरों का प्रकोप बढ़ा, डेंगू-मलेरिया का खतरा; प्रधान ने जल्द सफाई का दिया आश्वासन - Maigal Ganj(MOHAMMDI) News",
-          "published_date": "2026-10-16"
-        },
-        {
-          "headline": "7 die of dengue, 1,872 hospitalised in 24 hours",
-          "published_date": "2026-10-17T15:57:34+00:00"
-        },
-        {
-          "headline": "Dengue claims seven more lives in 24 hours",
-          "published_date": "2026-10-20T18:05:31+00:00"
-        },
-        {
-          "headline": "Four more die from dengue; 1,512 hospitalised in 24 hours",
-          "published_date": "2026-10-23T17:40:30+00:00"
-        },
-        {
-          "headline": "Ghaziabad News: अब 600 रुपये में ही होगी निजी लैब में डेंगू की एलाइजा जांच",
-          "published_date": "2026-10-24"
-        },
-        {
-          "headline": "Dengue: 3 more die, 1,299 hospitalized in 24hrs",
-          "published_date": "2026-10-24T05:17:28+00:00"
-        },
-        {
-          "headline": "Dengue claims six more lives in 24 hours",
-          "published_date": "2026-10-24T16:38:38+00:00"
-        },
-        {
-          "headline": "Dengue claims six more lives, toll rises to 377",
-          "published_date": "2026-10-25T05:26:44+00:00"
-        },
-        {
-          "headline": "हरियाणा में महीने में दोगुने से ज्यादा हुए डेंगू केस: आंकडा पहुंचा 774, लापरवाही पर 53 हजार से ज्यादा को नोटिस हरियाणा में - Haryana News",
-          "published_date": "2026-10-26"
-        },
-        {
-          "headline": "Haryana News: हरियाणा में डेंगू का डर, 1.12 लाख घरों में मिला लारवा, 53 हजार लोगों को नोटिस जारी",
-          "published_date": "2026-10-26"
-        },
-        {
-          "headline": "Dengue claims seven more lives in 24 hours",
-          "published_date": "2026-10-26T05:57:00+00:00"
-        },
-        {
-          "headline": "Dengue claims five more lives, toll rises to 389",
-          "published_date": "2026-10-26T19:33:26+00:00"
-        },
-        {
-          "headline": "Dengue surge raises questions over government preparedness",
-          "published_date": "2026-10-27T05:49:56+00:00"
-        },
-        {
-          "headline": "Dengue claims 9 more lives, toll rises to 409",
-          "published_date": "2026-10-27T19:11:04+00:00"
-        },
-        {
-          "headline": "Hong Kong Reports New Cases of Dengue and Chikungunya; Public Urged to Prevent Mosquito Breeding",
-          "published_date": "2026-10-30"
-        },
-        {
-          "headline": "Dengue claims 7 more lives as toll crosses 450",
-          "published_date": "2026-11-03T20:20:43+00:00"
-        },
-        {
-          "headline": "Dengue Vaccine in India, First Shot Expected in 2027 - Times Bull",
-          "published_date": "2026-11-04"
-        },
-        {
-          "headline": "WHO reports 'fragile' progress as 63 countries eliminate at least 1 neglected tropical disease",
-          "published_date": "2026-11-05T07:21:53+00:00"
-        },
-        {
-          "headline": "Dengue claims three more lives, 1,674 hospitalised in 24 hours",
-          "published_date": "2026-11-08T06:37:13+00:00"
-        },
-        {
-          "headline": "Metro Ministry Holiday Tents & Dengue Update",
-          "published_date": "2026-11-09"
-        },
-        {
-          "headline": "Dengue claims 3 more lives as death toll climbs to 461",
-          "published_date": "2026-11-09T07:13:26+00:00"
-        },
-        {
-          "headline": "डेंगू : एक सप्ताह में 13 फीसदी घटे मामले",
-          "published_date": "2026-11-10"
-        },
-        {
-          "headline": "El Nino Diprediksi Berlanjut hingga 2027, DBD dan Malaria Jadi Ancaman Serius",
-          "published_date": "2026-11-10"
-        },
-        {
-          "headline": "Dinkes Kota Malang Waspadai Lonjakan DBD saat Musim Hujan, 2026 Tembus 500 Kasus",
-          "published_date": "2026-11-11T18:43:05+00:00"
-        },
-        {
-          "headline": "Florida Is Facing Its Worst Dengue Outbreak in Decades, With at Least 524 Locally Acquired Cases. Here's What to Know",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "Dengue Cases",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "Ghaziabad News: डेंगू के मरीजों की संख्या 100 पहुंची, मलेरिया के 29 मामले मिले",
-          "published_date": "2026-11-12"
-        },
-        {
-          "headline": "Florida dengue cases rise to more than 600 with most in Hillsborough County",
-          "published_date": "2026-11-15"
-        },
-        {
-          "headline": "Dengue claims 8 more lives, toll rises to 491",
-          "published_date": "2026-11-15T07:07:21+00:00"
-        },
-        {
-          "headline": "Dengue toll inches towards 500 as eight more succumb in a day",
-          "published_date": "2026-11-16T05:26:26+00:00"
-        },
-        {
-          "headline": "Dengue death toll nears 500 this year",
-          "published_date": "2026-11-16T05:26:26+00:00"
-        },
-        {
-          "headline": "Sudan Dengue Outbreak Documents 13,371 Cases Across Ten States During",
-          "published_date": "2026-11-17"
-        },
-        {
-          "headline": "Dengue death toll crosses 500 | The Asian Age Online, Bangladesh",
-          "published_date": "2026-11-17"
-        },
-        {
-          "headline": "Dengue death toll crosses 500 this year",
-          "published_date": "2026-11-17T08:27:23+00:00"
-        },
-        {
-          "headline": "Dengue toll crosses 500-mark as 3 more die",
-          "published_date": "2026-11-17T08:27:23+00:00"
-        },
-        {
-          "headline": "Dengue claims 2 more lives, toll rises to 510",
-          "published_date": "2026-11-19T21:07:06+00:00"
-        },
-        {
-          "headline": "Perubahan Cuaca Ekstrem Picu Peningkatan Risiko Dengue",
-          "published_date": "2026-11-20"
-        },
-        {
-          "headline": "Scientists report strong new evidence that specially bred mosquitoes can fend off dengue",
-          "published_date": "2026-11-22T07:25:57+00:00"
-        },
-        {
-          "headline": "Dengue plan exists, but implementation lags",
-          "published_date": "2026-11-22T07:25:57+00:00"
-        },
-        {
-          "headline": "Dengue claims 3 more lives, toll rises to 516",
-          "published_date": "2026-11-22T07:25:57+00:00"
-        },
-        {
-          "headline": "Dengue more widespread than previously thought",
-          "published_date": "2026-11-23"
-        },
-        {
-          "headline": "Global dengue cases rise 34-fold in three decades",
-          "published_date": "2026-11-24T00:25:33+00:00"
-        },
-        {
-          "headline": "Dengue claims 2 more lives, toll rises to 520",
-          "published_date": "2026-11-24T10:22:28+00:00"
-        },
-        {
-          "headline": "Dengue toll rises to 530 as three more die",
-          "published_date": "2026-11-25T20:36:55+00:00"
-        },
-        {
-          "headline": "Dengue toll rises to 527 as one more dies",
-          "published_date": "2026-11-25T21:57:25+00:00"
-        },
-        {
-          "headline": "Dengue claims 2 more lives, toll rises to 526",
-          "published_date": "2026-11-26T08:54:36+00:00"
-        },
-        {
-          "headline": "CHP Reports New Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites and Breeding",
-          "published_date": "2026-11-27"
-        },
-        {
-          "headline": "Dengue toll rises to 532 as two more die",
-          "published_date": "2026-11-29T20:53:46+00:00"
-        },
-        {
-          "headline": "PAHO Warns of Possible Dengue, Chikungunya Surge in 2027",
-          "published_date": "2026-12-10"
-        },
-        {
-          "headline": "From drought to dengue: WHO warns of El Niño's growing health threat to southern India",
-          "published_date": "2026-12-22"
-        },
-        {
-          "headline": "Dengue claims 2 more lives, death toll reaches 564",
-          "published_date": "2026-12-22T19:38:38+00:00"
-        },
-        {
-          "headline": "Brazil Wolbachia Trial Reports 69% Fewer Dengue Infections",
-          "published_date": "2026-12-23"
-        },
-        {
-          "headline": "Espírito Santo Dengue Cases Pass 20,000",
-          "published_date": "2026-12-24"
-        },
-        {
-          "headline": "Dengue: 263 new cases registered in 24 hours",
-          "published_date": "2026-12-24T22:55:41+00:00"
-        },
-        {
-          "headline": "UAD Jangkau 8.758 Siswa dan Rumah Tangga Cegah DBD",
-          "published_date": "2026-12-25"
-        },
-        {
-          "headline": "Govt gears up healthcare nationwide to tackle dengue situation",
-          "published_date": "2026-12-26T17:59:39+00:00"
-        },
-        {
-          "headline": "Dengue: 259 more cases registered in 24 hours",
-          "published_date": "2026-12-27T18:16:53+00:00"
-        }
-      ],
-      "news_total": 255,
-      "logs": [
-        {
-          "log_date": "2026-07-08",
-          "summary": "The World Health Organization authorized a second dengue vaccine as outbreaks continue in the Americas. The US CDC issued an alert about increased dengue risk in the United States. In the Americas, nearly 10.4 million suspected dengue cases were reported to WHO by early July 2024.",
-          "news": [
-            {
-              "news_id": "e503ebb6fcdb5c678fa3cc7dcb115da8",
-              "url": "https://www.medscape.com/viewarticle/dengue-surge-us-cases-this-year-2024a1000bzw",
-              "headline": "Dengue: Surge in US Cases This Year",
-              "body": "Federal health officials with the US Centers for Disease Control and Prevention (CDC) have issued an alert, warning health professionals and the public about an increased risk for dengue virus ...",
-              "published_date": "2026-07-08T14:57:06+00:00",
-              "outlet": "Medscape",
-              "image": ""
-            },
-            {
-              "news_id": "e3557f7e1358509cbde59ef9f9b948eb",
-              "url": "https://www.npr.org/sections/goats-and-soda/2024/07/23/g-s1-12674/dengue-mosquitoes-climate-virus-americas",
-              "headline": "Dengue fever is — unfortunately — having a banner year. Can it be quelled?",
-              "body": "In the Americas alone, almost 10.4 million suspected cases of dengue, a mosquito-borne viral disease, were reported to the World Health Organization in 2024 as of the first week of July, an increase ...",
-              "published_date": "2024-07-23T00:00:00+00:00",
-              "outlet": "NPR",
-              "image": ""
-            },
-            {
-              "news_id": "7e19082e3a5f5ef599ebac390d6edf7c",
-              "url": "https://medicalxpress.com/news/2024-05-agency-authorizes-vaccine-dengue-outbreaks.html",
-              "headline": "UN agency authorizes second vaccine against dengue amid outbreaks in the Americas",
-              "body": "A health worker fumigates for mosquitoes inside a home to help mitigate the spread of dengue in the Las Penitas area of Talara, Peru, Friday, March 1, 2024.The World Health Organization on Wednesday, ...",
-              "published_date": "2026-07-08T14:57:06+00:00",
-              "outlet": "Medical Xpress",
-              "image": ""
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-22",
-          "summary": "Florida's reported dengue cases have risen to 624, with 468 concentrated in Hillsborough County and 109 in Pinellas County. In Bangladesh, two more dengue deaths were reported, bringing the country's toll to 564, along with 269 new hospitalizations in the 24 hours ending at 8 am. Separately, the WHO warned that El Niño is increasing the health threat of dengue to southern India, urging early action to prevent climate hazards from escalating into public health emergencies.",
-          "news": [
-            {
-              "news_id": "545fe1fdbb9250d0913ae304a8612f2b",
-              "url": "https://baynews9.com/fl/tampa/news/2026/11/15/florida-dengue-cases-rise-to-more-than-600-with-most-in-hillsborough-county",
-              "headline": "Florida dengue cases rise to more than 600 with most in Hillsborough County",
-              "body": "Of the 624 reported cases in Florida, 468 are in Hillsborough County. Pinellas County has the next highest total, with 109 cases.",
-              "published_date": "2026-11-15",
-              "outlet": "Bay News 9",
-              "image": ""
-            },
-            {
-              "news_id": "bc9669557bfe50ac888f5bad72d4ff7c",
-              "url": "https://thesouthfirst.com/health/from-drought-to-dengue-who-warns-of-el-ninos-growing-health-threat-to-southern-india/",
-              "headline": "From drought to dengue: WHO warns of El Niño's growing health threat to southern India",
-              "body": "Early action offers the greatest opportunity to reduce mortality, morbidity and health-system disruption by preventing climate hazards from escalating into public health emergencies.",
-              "published_date": "2026-12-22",
-              "outlet": "The South First",
-              "image": "https://www.bing.com/th?id=ONUT.Ssd1ZeQm7kgvNE43sXVbHg"
-            },
-            {
-              "news_id": "537ad0f29bac5a37990b27c03b0ecb5e",
-              "url": "https://www.dhakastream.net/health/dengue-claims-2-more-lives-death-toll-reaches-564-202537",
-              "headline": "Dengue claims 2 more lives, death toll reaches 564",
-              "body": "Two more people have died of dengue, while 269 new patients have been hospitalised across the country in the 24 hours until 8 ...",
-              "published_date": "2026-12-22T19:38:38+00:00",
-              "outlet": "dhakastream.net",
-              "image": "https://www.bing.com/th?id=ONUT.qp0LIiq0sgdrWZ_Bu3X4NA"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-24",
-          "summary": "PAHO warned of a possible increase in dengue and chikungunya cases across the Americas in 2027, linked to El Niño conditions. Preliminary results from the EVITA trial in Belo Horizonte, Brazil, reported roughly 69% fewer dengue infections among children over four years using Wolbachia mosquitoes. Espírito Santo, Brazil, has surpassed 20,000 probable dengue cases this year with six confirmed deaths, and officials expect a marked rise after the holidays.",
-          "news": [
-            {
-              "news_id": "9a05b1b948275b92b1a46ba749e2491c",
-              "url": "https://www.telesurenglish.net/paho-dengue-chikungunya-surge-in-2027/",
-              "headline": "PAHO Warns of Possible Dengue, Chikungunya Surge in 2027",
-              "body": "The Pan American Health Organization (PAHO) has warned of a possible increase in dengue and chikungunya cases across the Americas in 2027 as El Niño",
-              "published_date": "2026-12-10",
-              "outlet": "teleSUR English",
-              "image": ""
-            },
-            {
-              "news_id": "8a8a31e58b885daba273d75513e8886c",
-              "url": "https://azat.tv/en/wolbachia-mosquito-trial-brazil-results/",
-              "headline": "Brazil Wolbachia Trial Reports 69% Fewer Dengue Infections",
-              "body": "Preliminary EVITA trial results from Belo Horizonte report 68.5% efficacy against dengue infection in children over four years.",
-              "published_date": "2026-12-23",
-              "outlet": "azat.tv",
-              "image": "https://www.bing.com/th?id=ONUT.LxkCCTDz1-vV0W_15rRtFA"
-            },
-            {
-              "news_id": "0eeca43b9f0157c793dde30a38364a70",
-              "url": "https://www.riotimesonline.com/espirito-santo-dengue-cases-deaths-holiday-warning/",
-              "headline": "Espírito Santo Dengue Cases Pass 20,000",
-              "body": "Espírito Santo has passed 20,000 probable dengue cases this year with six deaths confirmed, and officials expect a marked rise after the holidays.",
-              "published_date": "2026-12-24",
-              "outlet": "The Rio Times",
-              "image": "https://www.bing.com/th?id=ONUT.qqMxJWdhthsPtQuMp8Jhsg"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-27",
-          "summary": "Bangladesh registered 259 new dengue hospitalizations in a 24-hour period with no additional deaths, while the government is expanding nationwide healthcare preparedness, including dedicated treatment wards at Khulna Medical College Hospital. In Indonesia, the United Against Dengue alliance reported reaching 8,758 students, volunteers, and households with dengue prevention education.",
-          "news": [
-            {
-              "news_id": "38da01fa5a325727a856574807217122",
-              "url": "https://investor.id/lifestyle/467203/uad-jangkau-8758-siswa-dan-rumah-tangga-cegah-dbd",
-              "headline": "UAD Jangkau 8.758 Siswa dan Rumah Tangga Cegah DBD",
-              "body": "United Against Dengue (UAD) telah menjangkau 8.758 siswa sekolah, relawan, dan rumah tangga untuk edukasi pencegahan demam berdarah dengue (DBD). Aliansi ini hadir sebagai respons atas tingginya beban epidemiologi dan ekonomi akibat dengue di kawasan Asia Pasifik, khususnya Indonesia dan Malaysia.",
-              "published_date": "2026-12-25",
-              "outlet": "Investor Daily",
-              "image": "https://www.bing.com/th?id=ONUT.NKpkgMvCR1D3dE5iSiAQQw"
-            },
-            {
-              "news_id": "ab1edacd2a83509d919187be89970a28",
-              "url": "https://www.bssnews.net/news/432129",
-              "headline": "Govt gears up healthcare nationwide to tackle dengue situation",
-              "body": "At Khulna Medical College Hospital, dengue patients are receiving treatment in four wards and adjacent verandahs. The KCC has ...",
-              "published_date": "2026-12-26T17:59:39+00:00",
-              "outlet": "Bangladesh Sangbad Sangstha (BSS)",
-              "image": "https://www.bing.com/th?id=ONUT.sekGNXHEhy9OXsUtZKEzLQ"
-            },
-            {
-              "news_id": "36e9a13ced335204827805841c8da21b",
-              "url": "https://www.dhakastream.net/health/dengue-259-more-cases-registered-24-hours-202681",
-              "headline": "Dengue: 259 more cases registered in 24 hours",
-              "body": "No new deaths from dengue fever were reported, while 259 new patients have been admitted to hospitals across the country in ...",
-              "published_date": "2026-12-27T18:16:53+00:00",
-              "outlet": "dhakastream.net",
-              "image": "https://www.bing.com/th?id=ONUT.hoqlTqpGhGMopfXZgQ1l0w"
-            }
-          ]
-        }
-      ],
-      "logs_total": 64
-    },
     {
       "incident_id": "20261130-XX-EQ",
       "tree_id": "83eb0f157db24d2191e62f6893fa99e1",
@@ -1565,15 +311,6 @@
           "summary": "News reports describe earthquakes on Russia's Kamchatka Peninsula near Ossora, including a magnitude 5.0 event roughly 55 km east-northeast of the locality and a magnitude 5.4 event about 54 km east-northeast of Ossora dated December 18. No damage or casualty information is provided, and the reported magnitudes and dates differ from the M5.7 figure, so the items may reflect revised magnitude estimates or a separate nearby event.",
           "news": [
             {
-              "news_id": "2395588074f053b192483bbdd3d5a681",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-5-0-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jJafn?ocid=BingNewsVerp",
-              "headline": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
-              "body": "A magnitude 5.0 earthquake occurred near the Kamchatka Peninsula in Russia. The epicenter was about 55 km east-northeast of ...",
-              "published_date": "2026-12-17",
-              "outlet": "afarTV on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.h-AyxkfKyCknO_-SeD-kaA"
-            },
-            {
               "news_id": "63666cbbd2bc5bda9707094bb6006565",
               "url": "https://www.msn.com/en-us/news/other/m54-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jPLaL?ocid=BingNewsVerp",
               "headline": "M5.4 earthquake strikes Kamchatka Peninsula, Russia",
@@ -1588,6 +325,15 @@
               "headline": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
               "body": "A magnitude 5.0 earthquake occurred near the Kamchatka Peninsula in Russia, about 55 km east-northeast of Ossora. The video ...",
               "published_date": "2026-12-20",
+              "outlet": "afarTV on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.h-AyxkfKyCknO_-SeD-kaA"
+            },
+            {
+              "news_id": "2395588074f053b192483bbdd3d5a681",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-5-0-earthquake-strikes-kamchatka-peninsula-russia/vi-AA2jJafn?ocid=BingNewsVerp",
+              "headline": "Magnitude 5.0 earthquake strikes Kamchatka Peninsula, Russia",
+              "body": "A magnitude 5.0 earthquake occurred near the Kamchatka Peninsula in Russia. The epicenter was about 55 km east-northeast of ...",
+              "published_date": "2026-12-17",
               "outlet": "afarTV on MSN",
               "image": "https://www.bing.com/th?id=ONUT.h-AyxkfKyCknO_-SeD-kaA"
             }
@@ -1694,11 +440,11 @@
           "published_date": "2026-12-23T18:21:32+00:00"
         },
         {
-          "headline": "COVID’s ‘Perijove’ Variant Detected In 30 Countries, WHO Issues Vaccine Advisory | Outlook India",
+          "headline": "WORLD IN BRIEF: Uganda backs Museveni’s son for 2031 race, Kenya ends Ebola outbreak, Ukraine, Russia begin Christmas truce and other stories - Businessday NG",
           "published_date": "2026-12-24"
         },
         {
-          "headline": "WORLD IN BRIEF: Uganda backs Museveni’s son for 2031 race, Kenya ends Ebola outbreak, Ukraine, Russia begin Christmas truce and other stories - Businessday NG",
+          "headline": "COVID’s ‘Perijove’ Variant Detected In 30 Countries, WHO Issues Vaccine Advisory | Outlook India",
           "published_date": "2026-12-24"
         },
         {
@@ -1712,15 +458,6 @@
           "log_date": "2026-12-23",
           "summary": "China confirmed three cases of MERS-CoV infection and one death, and WHO issued an update on the event. WHO also said current COVID-19 vaccines still provide good protection against severe disease and death following a review. A separate NPR roundup listed measles, AI and robots, and unspent HIV money among the top global health stories of 2026.",
           "news": [
-            {
-              "news_id": "269ab01b0e4d58f6bbc336d8e12ec34f",
-              "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-              "headline": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-              "body": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
-              "published_date": "2026-12-18",
-              "outlet": "NPR",
-              "image": "https://www.bing.com/th?id=ONUT.I2JPImOXUCtRGuY22dcvGg"
-            },
             {
               "news_id": "15b601f73a6d57f3b96c7ce0cd84c4ff",
               "url": "https://www.msn.com/en-in/science/microbiology/china-reports-3-mers-coronavirus-cases-one-death-who-issues-update/ar-AA2k378Y?ocid=BingNewsVerp",
@@ -1738,6 +475,15 @@
               "published_date": "2026-12-23T18:21:32+00:00",
               "outlet": "AFP · via Yahoo News",
               "image": "https://s.yimg.com/fz/api/res/1.2/78IK54KN64FM.Nq_9BWq_g--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/afp.com/f6d991ad85914273251273152c5c463d.jpg_up.jpg"
+            },
+            {
+              "news_id": "269ab01b0e4d58f6bbc336d8e12ec34f",
+              "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
+              "headline": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+              "body": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
+              "published_date": "2026-12-18",
+              "outlet": "NPR",
+              "image": "https://www.bing.com/th?id=ONUT.I2JPImOXUCtRGuY22dcvGg"
             }
           ]
         },
@@ -1745,15 +491,6 @@
           "log_date": "2026-12-24",
           "summary": "WHO reported that the PJ.2.1 “Perijove” COVID-19 variant has been detected in more than 30 countries, including the United States, and issued a vaccine advisory. The agency said existing vaccines still protect against severe disease and death.",
           "news": [
-            {
-              "news_id": "4f01ce11371b5dd182c901fd33d64da9",
-              "url": "https://www.outlookindia.com/international/covids-perijove-variant-detected-in-30-countries-who-issues-vaccine-advisory",
-              "headline": "COVID’s ‘Perijove’ Variant Detected In 30 Countries, WHO Issues Vaccine Advisory | Outlook India",
-              "body": "WHO says the PJ.2.1 or Perijove COVID-19 variant is spreading in more than 30 countries, including the US, but existing vaccines still protect against severe disease and death.",
-              "published_date": "2026-12-24",
-              "outlet": "Outlook India",
-              "image": "https://www.bing.com/th?id=ONUT.sySFYhnJfMXedpd7GkmOnQ"
-            },
             {
               "news_id": "5efec92661725545ae1b5c79199dd746",
               "url": "https://businessday.ng/africa/article/world-in-brief-uganda-backs-musevenis-son-for-2031-race-kenya-ends-ebola-outbreak-ukraine-russia-begin-christmas-truce-and-other-stories/",
@@ -1771,6 +508,15 @@
               "published_date": "2026-12-23",
               "outlet": "United Press International · via Yahoo News",
               "image": "https://media.zenfs.com/en/united_press_international_articles_356/23ae249073fbed6a39e0ba880514bf37.jpg_up.jpg"
+            },
+            {
+              "news_id": "4f01ce11371b5dd182c901fd33d64da9",
+              "url": "https://www.outlookindia.com/international/covids-perijove-variant-detected-in-30-countries-who-issues-vaccine-advisory",
+              "headline": "COVID’s ‘Perijove’ Variant Detected In 30 Countries, WHO Issues Vaccine Advisory | Outlook India",
+              "body": "WHO says the PJ.2.1 or Perijove COVID-19 variant is spreading in more than 30 countries, including the US, but existing vaccines still protect against severe disease and death.",
+              "published_date": "2026-12-24",
+              "outlet": "Outlook India",
+              "image": "https://www.bing.com/th?id=ONUT.sySFYhnJfMXedpd7GkmOnQ"
             }
           ]
         }
@@ -2022,13 +768,13 @@
           "summary": "A fact-check article reported that a strong earthquake struck Indonesia’s Savu Sea on December 18, 2026, prompting tsunami concerns in Sri Lanka, but Sri Lankan coasts were declared safe and no tsunami threat was confirmed. Other selected reports describe separate M5.5 earthquakes in Sulawesi/Minahasa and an M5.7 earthquake near Masohi, not the Ende incident.",
           "news": [
             {
-              "news_id": "4262f78fe4f158d5935c912897cdd3b4",
-              "url": "https://tnpnews.in/world/57magnitude-earthquake-indonesia-epicenter-252-km-southeast-masohi-35294",
-              "headline": "इंडोनेशिया में 5.7 तीव्रता का भूकंप | टीएनपी न्यूज़",
-              "body": "इंडोनेशिया में शनिवार को 5.7 तीव्रता का भूकंप दर्ज किया गया। अमेरिकी भूवैज्ञानिक सर्वेक्षण (USGS) के अनुसार, भूकंप का केंद्र इंडोनेशिया के मासोही शहर से लगभग 252 किलोमीटर दक्षिण-पूर्व में था।",
-              "published_date": "2026-12-19",
-              "outlet": "tnpnews",
-              "image": "https://www.bing.com/th?id=ONUT.ZpYz6w9iNfA95Ugq8XWlZw"
+              "news_id": "b951bc9c6cb55518bd455aee56d6194d",
+              "url": "https://www.b92.net/info/svet/296844/zemljotres-jacine-55-stepeni-pogodio-indonezanski-region-sulavesi/vest",
+              "headline": "Snažan zemljotres pogodio Indoneziju: 5,5 stepeni MAPA",
+              "body": "Zemljotres jačine 5,5 stepeni po Rihterovoj skali pogodio je danas region Sulavesi u Indoneziji, saopštio je Evropsko-mediteranski seizmološki centar (EMSC).",
+              "published_date": "2026-12-25",
+              "outlet": "B92",
+              "image": "https://www.bing.com/th?id=ONUT.aXzmDimk7LR5KuyShvde6A"
             },
             {
               "news_id": "b1907a8faf105a69b47b4eb4813ed623",
@@ -2040,15 +786,6 @@
               "image": "https://www.bing.com/th?id=ONUT.bIIBPAPXaA8tsInWUildww"
             },
             {
-              "news_id": "e4feb85eaad65927ae3afbe1ef567efd",
-              "url": "https://www.reuters.com/business/environment/magnitude-55-earthquake-strikes-minahasa-sulawesi-indonesia-2026-12-25/",
-              "headline": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia",
-              "body": "A magnitude 5.5 earthquake struck the Sulawesi region in Indonesia on Saturday, the European-Mediterranean Seismological Centre (EMSC) said.",
-              "published_date": "2026-12-21T06:23:25+00:00",
-              "outlet": "Reuters",
-              "image": ""
-            },
-            {
               "news_id": "0cc3850267fc55cda30598e6b0ce151d",
               "url": "https://www.mag24.gr/indonisia-seismos-55-richter-stin-periochi-tou-soulaouezi/",
               "headline": "Ινδονησία: Σεισμός 5,5 Ρίχτερ στην περιοχή του Σουλαουέζι",
@@ -2058,22 +795,13 @@
               "image": "https://www.bing.com/th?id=ONUT.4dxPYG50_n_hsC-3gHLJEg"
             },
             {
-              "news_id": "01b4ddb4437e51958b1f4626025e0ac2",
-              "url": "https://srilanka.factcrescendo.com/english/indonesia-savu-sea-earthquake-sri-lanka-tsunami-threat-insight/",
-              "headline": "Indonesia Earthquake Tsunami Threat to Sri Lanka? No, Coasts Were Declared Safe - Fact Crescendo Sri Lanka English | The leading fact-checking website",
-              "body": "Subscribe to our WhatsApp Channel For anyone in Sri Lanka who remembers December 2004, the words “earthquake” and “Indonesia” in the same headline are enough to cause alarm. So when a strong quake struck Indonesia’s Savu Sea at 12.36 p.m. Sri Lanka time on December 18, 2026, people wanted one answer: was a tsunami coming? […]",
-              "published_date": "2026-12-22",
-              "outlet": "Fact Crescendo Sri Lanka",
-              "image": "https://www.bing.com/th?id=ONUT.MnqWlX7fVfU1rkX1pC0Yvg"
-            },
-            {
-              "news_id": "9475878cda225d2d8f62408366b025b9",
-              "url": "https://ultimasnoticias.com.ve/mundo/un-terremoto-de-magnitud-5-5-sacude-indonesia/",
-              "headline": "Un terremoto de magnitud 5.5 sacude Indonesia",
-              "body": "Un terremoto de magnitud 5.5 se ha producido este viernes en las cercanías de la costa de la isla de Célebes, en el centro de Indonesia. Según informó el Servicio Geológico de Estados Unidos (USGS), ...",
-              "published_date": "2026-12-20T06:23:25+00:00",
-              "outlet": "Ultimas Noticias",
-              "image": ""
+              "news_id": "4262f78fe4f158d5935c912897cdd3b4",
+              "url": "https://tnpnews.in/world/57magnitude-earthquake-indonesia-epicenter-252-km-southeast-masohi-35294",
+              "headline": "इंडोनेशिया में 5.7 तीव्रता का भूकंप | टीएनपी न्यूज़",
+              "body": "इंडोनेशिया में शनिवार को 5.7 तीव्रता का भूकंप दर्ज किया गया। अमेरिकी भूवैज्ञानिक सर्वेक्षण (USGS) के अनुसार, भूकंप का केंद्र इंडोनेशिया के मासोही शहर से लगभग 252 किलोमीटर दक्षिण-पूर्व में था।",
+              "published_date": "2026-12-19",
+              "outlet": "tnpnews",
+              "image": "https://www.bing.com/th?id=ONUT.ZpYz6w9iNfA95Ugq8XWlZw"
             },
             {
               "news_id": "1573bb49d69a53819c66f2ed68795c8f",
@@ -2085,13 +813,31 @@
               "image": "https://www.bing.com/th?id=ONUT.YyBWN-QOtPhFwcMAb-aJtQ"
             },
             {
-              "news_id": "b951bc9c6cb55518bd455aee56d6194d",
-              "url": "https://www.b92.net/info/svet/296844/zemljotres-jacine-55-stepeni-pogodio-indonezanski-region-sulavesi/vest",
-              "headline": "Snažan zemljotres pogodio Indoneziju: 5,5 stepeni MAPA",
-              "body": "Zemljotres jačine 5,5 stepeni po Rihterovoj skali pogodio je danas region Sulavesi u Indoneziji, saopštio je Evropsko-mediteranski seizmološki centar (EMSC).",
-              "published_date": "2026-12-25",
-              "outlet": "B92",
-              "image": "https://www.bing.com/th?id=ONUT.aXzmDimk7LR5KuyShvde6A"
+              "news_id": "01b4ddb4437e51958b1f4626025e0ac2",
+              "url": "https://srilanka.factcrescendo.com/english/indonesia-savu-sea-earthquake-sri-lanka-tsunami-threat-insight/",
+              "headline": "Indonesia Earthquake Tsunami Threat to Sri Lanka? No, Coasts Were Declared Safe - Fact Crescendo Sri Lanka English | The leading fact-checking website",
+              "body": "Subscribe to our WhatsApp Channel For anyone in Sri Lanka who remembers December 2004, the words “earthquake” and “Indonesia” in the same headline are enough to cause alarm. So when a strong quake struck Indonesia’s Savu Sea at 12.36 p.m. Sri Lanka time on December 18, 2026, people wanted one answer: was a tsunami coming? […]",
+              "published_date": "2026-12-22",
+              "outlet": "Fact Crescendo Sri Lanka",
+              "image": "https://www.bing.com/th?id=ONUT.MnqWlX7fVfU1rkX1pC0Yvg"
+            },
+            {
+              "news_id": "e4feb85eaad65927ae3afbe1ef567efd",
+              "url": "https://www.reuters.com/business/environment/magnitude-55-earthquake-strikes-minahasa-sulawesi-indonesia-2026-12-25/",
+              "headline": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia",
+              "body": "A magnitude 5.5 earthquake struck the Sulawesi region in Indonesia on Saturday, the European-Mediterranean Seismological Centre (EMSC) said.",
+              "published_date": "2026-12-21T06:23:25+00:00",
+              "outlet": "Reuters",
+              "image": ""
+            },
+            {
+              "news_id": "9475878cda225d2d8f62408366b025b9",
+              "url": "https://ultimasnoticias.com.ve/mundo/un-terremoto-de-magnitud-5-5-sacude-indonesia/",
+              "headline": "Un terremoto de magnitud 5.5 sacude Indonesia",
+              "body": "Un terremoto de magnitud 5.5 se ha producido este viernes en las cercanías de la costa de la isla de Célebes, en el centro de Indonesia. Según informó el Servicio Geológico de Estados Unidos (USGS), ...",
+              "published_date": "2026-12-20T06:23:25+00:00",
+              "outlet": "Ultimas Noticias",
+              "image": ""
             }
           ]
         }
@@ -2337,19 +1083,19 @@
       },
       "news": [
         {
-          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-          "published_date": "2026-12-19"
-        },
-        {
           "headline": "Magnitude 5.6 Quake Hits Sea Off Guatemala",
           "published_date": "2026-12-19"
         },
         {
           "headline": "Sismo de magnitud 5,5 se registra frente a Guatemala - teleSUR",
+          "published_date": "2026-12-19"
+        },
+        {
+          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
+          "published_date": "2026-12-19"
+        },
+        {
+          "headline": "Magnitude 5.1 earthquake strikes Guatemala",
           "published_date": "2026-12-19"
         },
         {
@@ -2372,13 +1118,13 @@
           "summary": "Multiple outlets reported a magnitude 5.1–5.6 earthquake near or offshore Champerico, Guatemala, on December 18, 2026, with differing USGS/INSIVUMEH magnitude estimates and reported depths of roughly 35–60 km. Guatemala’s CONRED listed no damage or victims, while authorities maintained monitoring in the seismically active region.",
           "news": [
             {
-              "news_id": "a1bec3cc87765aa1ab8993910f1b3f92",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K",
-              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km southeast of the community, with light shaking possibly felt in the area.",
+              "news_id": "0083222018555735a3ab4440caa5aaa0",
+              "url": "https://www.riotimesonline.com/guatemala-magnitude-5-6-pacific-earthquake-conred-usgs/",
+              "headline": "Magnitude 5.6 Quake Hits Sea Off Guatemala",
+              "body": "Guatemala quake of 18 December: INSIVUMEH says 5.6, USGS 5.5, 56 km off the coast. CONRED lists no damage; what visitors and expats should know.",
               "published_date": "2026-12-19",
-              "outlet": "afarTV",
-              "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUFJ6.img?w=404&h=227&q=60&m=6&f=jpg&u=t"
+              "outlet": "The Rio Times",
+              "image": "https://www.bing.com/th?id=ONUT.fGtbTbBJavKCqY9EXuurlg"
             },
             {
               "news_id": "ac1887406ed25f0fb9c75c97666d0cf2",
@@ -2390,22 +1136,13 @@
               "image": "https://www.bing.com/th?id=ONUT.lEZBvsVSnVF8VEdNSaJ9Yg"
             },
             {
-              "news_id": "204fd191c9db5ac89cbf922b10596dd5",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K?ocid=BingNewsVerp",
-              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
-              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km ...",
-              "published_date": "2026-12-19",
+              "news_id": "7a70bfdb16405e05af2dabb1800b1d55",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-53-earthquake-strikes-offshore-guatemala/vi-AA2jUr6g?ocid=BingNewsVerp",
+              "headline": "Magnitude 5.3 earthquake strikes offshore Guatemala",
+              "body": "A magnitude 5.3 earthquake occurred off the coast of Guatemala, southeast of Champerico, at a depth of 60 km. This report ...",
+              "published_date": "2026-12-20",
               "outlet": "afarTV on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.NIsitRML7rVNYPXMw1w0OQ"
-            },
-            {
-              "news_id": "0083222018555735a3ab4440caa5aaa0",
-              "url": "https://www.riotimesonline.com/guatemala-magnitude-5-6-pacific-earthquake-conred-usgs/",
-              "headline": "Magnitude 5.6 Quake Hits Sea Off Guatemala",
-              "body": "Guatemala quake of 18 December: INSIVUMEH says 5.6, USGS 5.5, 56 km off the coast. CONRED lists no damage; what visitors and expats should know.",
-              "published_date": "2026-12-19",
-              "outlet": "The Rio Times",
-              "image": "https://www.bing.com/th?id=ONUT.fGtbTbBJavKCqY9EXuurlg"
+              "image": "https://www.bing.com/th?id=ONUT.lEZBvsVSnVF8VEdNSaJ9Yg"
             },
             {
               "news_id": "d33ee6be8dcc5a069edc6639056fc424",
@@ -2417,6 +1154,24 @@
               "image": "https://www.bing.com/th?id=ONUT.L3fqNRYW4PTaKrQ03HcLjw"
             },
             {
+              "news_id": "204fd191c9db5ac89cbf922b10596dd5",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K?ocid=BingNewsVerp",
+              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
+              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km ...",
+              "published_date": "2026-12-19",
+              "outlet": "afarTV on MSN",
+              "image": "https://www.bing.com/th?id=ONUT.NIsitRML7rVNYPXMw1w0OQ"
+            },
+            {
+              "news_id": "a1bec3cc87765aa1ab8993910f1b3f92",
+              "url": "https://www.msn.com/en-us/news/other/magnitude-5-1-earthquake-strikes-guatemala/vi-AA2jUt7K",
+              "headline": "Magnitude 5.1 earthquake strikes Guatemala",
+              "body": "A magnitude 5.1 earthquake occurred near Champerico, Guatemala, on December 18, 2026. The epicenter was located about 25 km southeast of the community, with light shaking possibly felt in the area.",
+              "published_date": "2026-12-19",
+              "outlet": "afarTV",
+              "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUFJ6.img?w=404&h=227&q=60&m=6&f=jpg&u=t"
+            },
+            {
               "news_id": "7246537c3a195e94b3f5d3bde8df7e0d",
               "url": "https://cedarnews.net/newstasks/1304609/m5-2-earthquake-strikes-near-champerico-guatemala/",
               "headline": "M5.3 earthquake strikes near Champerico, Guatemala",
@@ -2424,15 +1179,6 @@
               "published_date": "2026-12-19",
               "outlet": "Cedar News",
               "image": "https://www.bing.com/th?id=ONUT.nXcRkWbVKdk2ncIVN2p9kA"
-            },
-            {
-              "news_id": "7a70bfdb16405e05af2dabb1800b1d55",
-              "url": "https://www.msn.com/en-us/news/other/magnitude-53-earthquake-strikes-offshore-guatemala/vi-AA2jUr6g?ocid=BingNewsVerp",
-              "headline": "Magnitude 5.3 earthquake strikes offshore Guatemala",
-              "body": "A magnitude 5.3 earthquake occurred off the coast of Guatemala, southeast of Champerico, at a depth of 60 km. This report ...",
-              "published_date": "2026-12-20",
-              "outlet": "afarTV on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.lEZBvsVSnVF8VEdNSaJ9Yg"
             }
           ]
         }
