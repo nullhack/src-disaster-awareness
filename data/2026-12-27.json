@@ -1,29 +1,29 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-27",
-  "generated_at": "2026-12-30T20:20:14Z",
+  "generated_at": "2026-12-31T08:06:46Z",
   "as_of": "2026-12-27",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 7,
-    "new_today": 3,
+    "reportable_total": 6,
+    "new_today": 2,
     "critical": 0,
     "high": 1,
-    "medium": 6,
+    "medium": 5,
     "low": 0,
     "disease_outbreaks": 2,
-    "countries_affected": 5,
-    "news_total": 35,
-    "max_magnitude": 5.9,
+    "countries_affected": 4,
+    "news_total": 25,
+    "max_magnitude": 5.7,
     "by_severity": {
       "CRITICAL": 0,
       "HIGH": 1,
-      "MEDIUM": 6,
+      "MEDIUM": 5,
       "LOW": 0
     },
     "by_type": {
-      "Earthquake": 5,
+      "Earthquake": 4,
       "Disease": 2
     },
     "by_region": {
@@ -31,7 +31,6 @@
       "Europe": 1,
       "Global": 1,
       "Americas": 2,
-      "Asia": 1,
       "Africa": 1
     }
   },
@@ -52,15 +51,6 @@
       "iso2": "US",
       "region": "Americas",
       "country_group": "C",
-      "max_severity": "MEDIUM"
-    },
-    {
-      "country": "Indonesia",
-      "count": 1,
-      "max_sev_rank": 2,
-      "iso2": "ID",
-      "region": "Asia",
-      "country_group": "A",
       "max_severity": "MEDIUM"
     },
     {
@@ -112,7 +102,7 @@
       "event_date": "2026-11-30",
       "first_reported_date": "2026-11-30",
       "last_updated_date": "2026-12-27",
-      "days_since_event": 30,
+      "days_since_event": 31,
       "source_count": 3,
       "should_report": true,
       "search_keys": [],
@@ -230,7 +220,7 @@
       "event_date": "2026-12-14",
       "first_reported_date": "2026-12-14",
       "last_updated_date": "2026-12-20",
-      "days_since_event": 16,
+      "days_since_event": 17,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -371,7 +361,7 @@
       "event_date": "2026-12-15",
       "first_reported_date": "2026-12-15",
       "last_updated_date": "2026-12-27",
-      "days_since_event": 15,
+      "days_since_event": 16,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -552,7 +542,7 @@
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
       "last_updated_date": "2026-12-20",
-      "days_since_event": 12,
+      "days_since_event": 13,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -617,234 +607,6 @@
       "logs_total": 0
     },
     {
-      "incident_id": "20261218-ID-EQ",
-      "tree_id": "0f2668713b224205ac2a2b756e66af2a",
-      "canonical_name": "Earthquake M5.9 Ende, Indonesia 2026-12-18",
-      "summary": "A fact-check article reported that a strong earthquake struck Indonesia’s Savu Sea on December 18, 2026, prompting tsunami concerns in Sri Lanka, but Sri Lankan coasts were declared safe and no tsunami threat was confirmed. Other selected reports describe separate M5.5 earthquakes in Sulawesi/Minahasa and an M5.7 earthquake near Masohi, not the Ende incident.",
-      "country": "Indonesia",
-      "iso2": "ID",
-      "lat": -9.4871,
-      "lon": 121.3981,
-      "country_group": "A",
-      "region": "Asia",
-      "incident_type": "Earthquake",
-      "incident_category": "Natural",
-      "is_disease": false,
-      "severity": "MEDIUM",
-      "priority": "MEDIUM",
-      "priority_rank": 2,
-      "pandemic_potential": null,
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "country",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": null,
-      "event_date": "2026-12-18",
-      "first_reported_date": "2026-12-18",
-      "last_updated_date": "2026-12-27",
-      "days_since_event": 12,
-      "source_count": 3,
-      "should_report": true,
-      "search_keys": [
-        "Indonesia Earthquake latest 2026",
-        "Indonesia Earthquake 2026"
-      ],
-      "sources": {
-        "who_don": 0,
-        "usgs": 3,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 10
-      },
-      "source_links": [
-        {
-          "type": "USGS",
-          "label": "M 5.9 - 76 km SSW of Ende, Indonesia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
-          "meta": "104.467 km depth",
-          "date": "2026-12-18"
-        },
-        {
-          "type": "USGS",
-          "label": "M 5.7 - 252 km SE of Masohi, Indonesia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
-          "meta": "10 km depth",
-          "date": "2026-12-19"
-        },
-        {
-          "type": "USGS",
-          "label": "M 5.5 - 199 km N of Palu, Indonesia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
-          "meta": "35 km depth",
-          "date": "2026-12-25"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "M 5.5 - 199 km N of Palu, Indonesia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
-          "source": "USGS",
-          "date": "2026-12-25",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "5.5-magnitude earthquake hits Indonesia",
-          "url": "https://www.observerbd.com/news/616218",
-          "source": "The Daily Observer",
-          "date": "2026-12-26T06:23:25+00:00",
-          "reason": "Latest log"
-        },
-        {
-          "kind": "news",
-          "label": "5.5 magnitude earthquake strikes Indonesia's Sulawesi island - Newswire",
-          "url": "https://www.newswire.lk/2026/12/26/5-5-magnitude-earthquake-strikes-indonesias-sulawesi-island/",
-          "source": "Newswire",
-          "date": "2026-12-26",
-          "reason": "Latest log"
-        }
-      ],
-      "physical": {
-        "max_magnitude": 5.9,
-        "max_depth_km": 10.0,
-        "place": "76 km SSW of Ende, Indonesia",
-        "felt": 2,
-        "sig": 536,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "इंडोनेशिया में 5.7 तीव्रता का भूकंप | टीएनपी न्यूज़",
-          "published_date": "2026-12-19"
-        },
-        {
-          "headline": "Ινδονησία: Σεισμός 5,5 Ρίχτερ στην περιοχή του Σουλαουέζι",
-          "published_date": "2026-12-20T06:23:25+00:00"
-        },
-        {
-          "headline": "Un terremoto de magnitud 5.5 sacude Indonesia",
-          "published_date": "2026-12-20T06:23:25+00:00"
-        },
-        {
-          "headline": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia",
-          "published_date": "2026-12-21T06:23:25+00:00"
-        },
-        {
-          "headline": "Indonesia Earthquake Tsunami Threat to Sri Lanka? No, Coasts Were Declared Safe - Fact Crescendo Sri Lanka English | The leading fact-checking website",
-          "published_date": "2026-12-22"
-        },
-        {
-          "headline": "Snažan zemljotres pogodio Indoneziju: 5,5 stepeni MAPA",
-          "published_date": "2026-12-25"
-        },
-        {
-          "headline": "Силен земјотрес ја погоди Индонезија: Магнитуда 5,5 степени",
-          "published_date": "2026-12-26"
-        },
-        {
-          "headline": "5.5 magnitude earthquake strikes Indonesia's Sulawesi island - Newswire",
-          "published_date": "2026-12-26"
-        },
-        {
-          "headline": "5.5-magnitude earthquake hits Indonesia",
-          "published_date": "2026-12-26T06:23:25+00:00"
-        },
-        {
-          "headline": "Moderate earthquake measuring 5.5 magnitude hits Banda Sea, Indonesia: MetMalaysia",
-          "published_date": "2026-12-27T18:11:30+00:00"
-        }
-      ],
-      "news_total": 10,
-      "logs": [
-        {
-          "log_date": "2026-12-26",
-          "summary": "A fact-check article reported that a strong earthquake struck Indonesia’s Savu Sea on December 18, 2026, prompting tsunami concerns in Sri Lanka, but Sri Lankan coasts were declared safe and no tsunami threat was confirmed. Other selected reports describe separate M5.5 earthquakes in Sulawesi/Minahasa and an M5.7 earthquake near Masohi, not the Ende incident.",
-          "news": [
-            {
-              "news_id": "b951bc9c6cb55518bd455aee56d6194d",
-              "url": "https://www.b92.net/info/svet/296844/zemljotres-jacine-55-stepeni-pogodio-indonezanski-region-sulavesi/vest",
-              "headline": "Snažan zemljotres pogodio Indoneziju: 5,5 stepeni MAPA",
-              "body": "Zemljotres jačine 5,5 stepeni po Rihterovoj skali pogodio je danas region Sulavesi u Indoneziji, saopštio je Evropsko-mediteranski seizmološki centar (EMSC).",
-              "published_date": "2026-12-25",
-              "outlet": "B92",
-              "image": "https://www.bing.com/th?id=ONUT.aXzmDimk7LR5KuyShvde6A"
-            },
-            {
-              "news_id": "b1907a8faf105a69b47b4eb4813ed623",
-              "url": "https://www.observerbd.com/news/616218",
-              "headline": "5.5-magnitude earthquake hits Indonesia",
-              "body": "A 5.5-magnitude earthquake struck the Minahasa region of Indonesia’s Sulawesi Island early Saturday morning.The ...",
-              "published_date": "2026-12-26T06:23:25+00:00",
-              "outlet": "The Daily Observer",
-              "image": "https://www.bing.com/th?id=ONUT.bIIBPAPXaA8tsInWUildww"
-            },
-            {
-              "news_id": "0cc3850267fc55cda30598e6b0ce151d",
-              "url": "https://www.mag24.gr/indonisia-seismos-55-richter-stin-periochi-tou-soulaouezi/",
-              "headline": "Ινδονησία: Σεισμός 5,5 Ρίχτερ στην περιοχή του Σουλαουέζι",
-              "body": "Σεισμός μεγέθους 5,5 βαθμών της κλίμακας Ρίχτερ σημειώθηκε τα ξημερώματα του Σαββάτου στην περιοχή του ...",
-              "published_date": "2026-12-20T06:23:25+00:00",
-              "outlet": "mag24",
-              "image": "https://www.bing.com/th?id=ONUT.4dxPYG50_n_hsC-3gHLJEg"
-            },
-            {
-              "news_id": "4262f78fe4f158d5935c912897cdd3b4",
-              "url": "https://tnpnews.in/world/57magnitude-earthquake-indonesia-epicenter-252-km-southeast-masohi-35294",
-              "headline": "इंडोनेशिया में 5.7 तीव्रता का भूकंप | टीएनपी न्यूज़",
-              "body": "इंडोनेशिया में शनिवार को 5.7 तीव्रता का भूकंप दर्ज किया गया। अमेरिकी भूवैज्ञानिक सर्वेक्षण (USGS) के अनुसार, भूकंप का केंद्र इंडोनेशिया के मासोही शहर से लगभग 252 किलोमीटर दक्षिण-पूर्व में था।",
-              "published_date": "2026-12-19",
-              "outlet": "tnpnews",
-              "image": "https://www.bing.com/th?id=ONUT.ZpYz6w9iNfA95Ugq8XWlZw"
-            },
-            {
-              "news_id": "1573bb49d69a53819c66f2ed68795c8f",
-              "url": "https://www.newswire.lk/2026/12/26/5-5-magnitude-earthquake-strikes-indonesias-sulawesi-island/",
-              "headline": "5.5 magnitude earthquake strikes Indonesia's Sulawesi island - Newswire",
-              "body": "5.5 magnitude earthquake strikes Indonesia's Sulawesi island News - Newswire",
-              "published_date": "2026-12-26",
-              "outlet": "Newswire",
-              "image": "https://www.bing.com/th?id=ONUT.YyBWN-QOtPhFwcMAb-aJtQ"
-            },
-            {
-              "news_id": "01b4ddb4437e51958b1f4626025e0ac2",
-              "url": "https://srilanka.factcrescendo.com/english/indonesia-savu-sea-earthquake-sri-lanka-tsunami-threat-insight/",
-              "headline": "Indonesia Earthquake Tsunami Threat to Sri Lanka? No, Coasts Were Declared Safe - Fact Crescendo Sri Lanka English | The leading fact-checking website",
-              "body": "Subscribe to our WhatsApp Channel For anyone in Sri Lanka who remembers December 2004, the words “earthquake” and “Indonesia” in the same headline are enough to cause alarm. So when a strong quake struck Indonesia’s Savu Sea at 12.36 p.m. Sri Lanka time on December 18, 2026, people wanted one answer: was a tsunami coming? […]",
-              "published_date": "2026-12-22",
-              "outlet": "Fact Crescendo Sri Lanka",
-              "image": "https://www.bing.com/th?id=ONUT.MnqWlX7fVfU1rkX1pC0Yvg"
-            },
-            {
-              "news_id": "e4feb85eaad65927ae3afbe1ef567efd",
-              "url": "https://www.reuters.com/business/environment/magnitude-55-earthquake-strikes-minahasa-sulawesi-indonesia-2026-12-25/",
-              "headline": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia",
-              "body": "A magnitude 5.5 earthquake struck the Sulawesi region in Indonesia on Saturday, the European-Mediterranean Seismological Centre (EMSC) said.",
-              "published_date": "2026-12-21T06:23:25+00:00",
-              "outlet": "Reuters",
-              "image": ""
-            },
-            {
-              "news_id": "9475878cda225d2d8f62408366b025b9",
-              "url": "https://ultimasnoticias.com.ve/mundo/un-terremoto-de-magnitud-5-5-sacude-indonesia/",
-              "headline": "Un terremoto de magnitud 5.5 sacude Indonesia",
-              "body": "Un terremoto de magnitud 5.5 se ha producido este viernes en las cercanías de la costa de la isla de Célebes, en el centro de Indonesia. Según informó el Servicio Geológico de Estados Unidos (USGS), ...",
-              "published_date": "2026-12-20T06:23:25+00:00",
-              "outlet": "Ultimas Noticias",
-              "image": ""
-            }
-          ]
-        }
-      ],
-      "logs_total": 1
-    },
-    {
       "incident_id": "20261218-BF-DI",
       "tree_id": "a9acb56027da497cbfdecf03e8ebf3e3",
       "canonical_name": "Yellow fever Burkina Faso 2026-12-18",
@@ -873,7 +635,7 @@
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
       "last_updated_date": "2026-12-26",
-      "days_since_event": 12,
+      "days_since_event": 13,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -1021,7 +783,7 @@
       "event_date": "2026-12-19",
       "first_reported_date": "2026-12-19",
       "last_updated_date": "2026-12-20",
-      "days_since_event": 11,
+      "days_since_event": 12,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
