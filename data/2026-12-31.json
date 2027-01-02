@@ -1,52 +1,41 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-31",
-  "generated_at": "2027-01-01T20:56:46Z",
+  "generated_at": "2027-01-02T07:56:25Z",
   "as_of": "2026-12-31",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 11,
-    "new_today": 4,
+    "reportable_total": 9,
+    "new_today": 3,
     "critical": 1,
     "high": 6,
-    "medium": 3,
-    "low": 1,
-    "disease_outbreaks": 5,
-    "countries_affected": 9,
-    "news_total": 1575,
+    "medium": 2,
+    "low": 0,
+    "disease_outbreaks": 4,
+    "countries_affected": 8,
+    "news_total": 1518,
     "max_magnitude": 7.1,
     "by_severity": {
       "CRITICAL": 1,
       "HIGH": 6,
-      "MEDIUM": 3,
-      "LOW": 1
+      "MEDIUM": 2,
+      "LOW": 0
     },
     "by_type": {
-      "Disease": 5,
-      "Monsoon": 1,
+      "Disease": 4,
       "Earthquake": 5
     },
     "by_region": {
       "Africa": 2,
-      "Asia": 4,
       "Unknown": 1,
-      "Global": 1,
       "Europe": 1,
+      "Asia": 3,
       "Oceania": 1,
       "Americas": 1
     }
   },
   "by_country": [
-    {
-      "country": "Malaysia",
-      "count": 1,
-      "max_sev_rank": 1,
-      "iso2": "MY",
-      "region": "Asia",
-      "country_group": "A",
-      "max_severity": "LOW"
-    },
     {
       "country": "Burkina Faso",
       "count": 1,
@@ -150,7 +139,7 @@
       "event_date": "2025-09-05",
       "first_reported_date": "2025-09-05",
       "last_updated_date": "2026-12-31",
-      "days_since_event": 483,
+      "days_since_event": 484,
       "source_count": 23,
       "should_report": true,
       "search_keys": [
@@ -6142,417 +6131,6 @@
       "logs_total": 114
     },
     {
-      "incident_id": "20261023-MY-MS",
-      "tree_id": "85a1b2c3d4e5f60718293a4b5c6d7e8f",
-      "canonical_name": "Northeast Monsoon — Malaysia",
-      "summary": "A barge carrying 311 containers broke free from its tug and ran aground on a beach near Mersing, Johor, during monsoon weather. In Terengganu, the floods have ended and all evacuees have been allowed to return home.",
-      "country": "Malaysia",
-      "iso2": "MY",
-      "lat": 4.2,
-      "lon": 109.7,
-      "country_group": "A",
-      "region": "Asia",
-      "incident_type": "Monsoon",
-      "incident_category": "Natural",
-      "is_disease": false,
-      "severity": "LOW",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": null,
-      "event_status": "monitoring",
-      "extended_monitoring": true,
-      "scope": "country",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "monitoring",
-      "tracking_window_days": 365,
-      "disease_name": null,
-      "event_date": "2026-10-23",
-      "first_reported_date": "2026-10-23",
-      "last_updated_date": "2026-12-31",
-      "days_since_event": 70,
-      "source_count": 1,
-      "should_report": false,
-      "search_keys": [
-        "Malaysia Monsoon latest 2026",
-        "Malaysia Monsoon 2026"
-      ],
-      "sources": {
-        "who_don": 0,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 50
-      },
-      "source_links": [],
-      "key_links": [
-        {
-          "kind": "news",
-          "label": "Nadma channels funds ahead of northeast monsoon",
-          "url": "https://www.thestar.com.my/news/nation/2026/12/31/nadma-channels-funds-ahead-of-northeast-monsoon",
-          "source": "The Star",
-          "date": "2026-12-31",
-          "reason": "Latest log"
-        },
-        {
-          "kind": "news",
-          "label": "Malaysia floods force thousands to evacuate as monsoon rains continue",
-          "url": "https://ilkha.com/english/world/malaysia-floods-force-thousands-to-evacuate-as-monsoon-rains-continue-585566",
-          "source": "İLKHA",
-          "date": "2026-12-30T07:05:43+00:00",
-          "reason": "Related article"
-        },
-        {
-          "kind": "news",
-          "label": "NADMA Channels Disaster Response Funds Ahead Of Northeast Monsoon",
-          "url": "https://www.bernama.com/en/region/news.php?id=2653290",
-          "source": "BERNAMA",
-          "date": "2026-12-30",
-          "reason": "Related article"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "The Sun Malaysia | Latest Trending News",
-          "published_date": "2025-09-01"
-        },
-        {
-          "headline": "Start of Northeast Monsoon expected on Oct 27, MetMalaysia says",
-          "published_date": "2026-10-23"
-        },
-        {
-          "headline": "274 SPM Candidates In N. Sembilan At Risk Of Disaster Amid Northeast Monsoon",
-          "published_date": "2026-11-23"
-        },
-        {
-          "headline": "Monsoon Risks: JAKOA Advises NGOs Against Visiting Orang Asli Villages",
-          "published_date": "2026-11-24"
-        },
-        {
-          "headline": "JBPM Steps Up Monitoring At Four Locations Ahead Of Nov 26-27 High Tide",
-          "published_date": "2026-11-24T23:03:13+00:00"
-        },
-        {
-          "headline": "UniSZA Activates Flood Operations Room To Assist Affected Students, Staff",
-          "published_date": "2026-11-24T23:03:13+00:00"
-        },
-        {
-          "headline": "UMK Proposes Underground Water Retention System To Curb Recurring Floods In Taman Bendahara",
-          "published_date": "2026-11-25"
-        },
-        {
-          "headline": "PBT diminta bersihkan longkang kerap sepanjang monsun, 1,445 lokasi panas banjir dikenal pasti",
-          "published_date": "2026-11-26"
-        },
-        {
-          "headline": "572 flood hotspots under close watch in Pahang, says MB",
-          "published_date": "2026-11-27"
-        },
-        {
-          "headline": "Fish Supply Remains Adequate Despite Northeast Monsoon, High Tides - LKIM",
-          "published_date": "2026-11-28"
-        },
-        {
-          "headline": "Don't wait for chest-deep floodwaters to evacuate, APM warns public",
-          "published_date": "2026-11-28"
-        },
-        {
-          "headline": "Enough fish supply despite northeast monsoon, high tides — LKIM",
-          "published_date": "2026-11-28"
-        },
-        {
-          "headline": "Collapsed drain sparks erosion, flood worries in PJ",
-          "published_date": "2026-11-30"
-        },
-        {
-          "headline": "MBSA steps up monsoon readiness with mitigation, monitoring",
-          "published_date": "2026-11-30"
-        },
-        {
-          "headline": "Selangor residents train as first responders",
-          "published_date": "2026-11-30"
-        },
-        {
-          "headline": "Johor identifies 337 flood hotspots ahead of Northeast Monsoon, says state top cop",
-          "published_date": "2026-12-01"
-        },
-        {
-          "headline": "关丹、北根和云冰预计于12月19日至21日发生洪水",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "State governments told not to wash their hands of flood issues, says Zahid",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "Government Agencies Urged To Strengthen Monsoon Preparedness, Cybersecurity Measures | Sarawak Tribune",
-          "published_date": "2026-12-20"
-        },
-        {
-          "headline": "El Nino raises water fears in Malaysia",
-          "published_date": "2026-12-23"
-        },
-        {
-          "headline": "MetMalaysia On Alert For Severe Thunderstorms | Sarawak Tribune",
-          "published_date": "2026-12-24"
-        },
-        {
-          "headline": "Coca-Cola Bottlers Malaysia Partners With Yayasan Ikhlas To Strengthen Flood Preparedness",
-          "published_date": "2026-12-24"
-        },
-        {
-          "headline": "MBKS estimates RM5 mln needed for comprehensive flood study in Kuching South",
-          "published_date": "2026-12-24"
-        },
-        {
-          "headline": "MAF, Security Agencies On Standby For Possible Kelantan Floods",
-          "published_date": "2026-12-26"
-        },
-        {
-          "headline": "Danger, Severe-Level Continuous Rain Warnings For Pahang, Terengganu",
-          "published_date": "2026-12-26"
-        },
-        {
-          "headline": "Malaysian authorities issue adverse weather warning",
-          "published_date": "2026-12-26"
-        },
-        {
-          "headline": "Armed Forces ready to assist Kelantan residents if floods hit, says Defence Force chief",
-          "published_date": "2026-12-26"
-        },
-        {
-          "headline": "Danger-level continuous rain warning issued for Pahang until Dec 27",
-          "published_date": "2026-12-26"
-        },
-        {
-          "headline": "Flash floods: Urban infrastructure capacity needs to be reassessed, says expert",
-          "published_date": "2026-12-27"
-        },
-        {
-          "headline": "Nearly 1,300 landslides since 2021, over 1,500 slopes at critical risk: Fire Dept sounds alarm as monsoon rains intensify",
-          "published_date": "2026-12-27"
-        },
-        {
-          "headline": "Dense development, unstable slopes threaten urban residents' safety",
-          "published_date": "2026-12-27"
-        },
-        {
-          "headline": "Landslides, Climate Uncertainty Demand Heightened Preparedness",
-          "published_date": "2026-12-27"
-        },
-        {
-          "headline": "Malaysia Records 1,293 Landslides in Five Years",
-          "published_date": "2026-12-27"
-        },
-        {
-          "headline": "2026 In Review: Selangor Faces Flood Challenges, Steps Up Mitigation Measures",
-          "published_date": "2026-12-28"
-        },
-        {
-          "headline": "Malaysia’s landslide warning system has a last-mile problem — Mohd Talha Anees",
-          "published_date": "2026-12-28"
-        },
-        {
-          "headline": "MetMalaysia: Klang Valley at rising risk of landslides",
-          "published_date": "2026-12-28"
-        },
-        {
-          "headline": "Malaysia Floods: 7,989 People in 51 Relief Centres",
-          "published_date": "2026-12-28"
-        },
-        {
-          "headline": "Container barge runs aground at Johor beach amid rough weather",
-          "published_date": "2026-12-28"
-        },
-        {
-          "headline": "Flood evacuees surge in Malaysia",
-          "published_date": "2026-12-28"
-        },
-        {
-          "headline": "Container barge runs aground at Mersing’s Air Papan Beach amid rough seas",
-          "published_date": "2026-12-28"
-        },
-        {
-          "headline": "Flood-hit Residents Take Cautious Approach To Home Clean-up",
-          "published_date": "2026-12-29T20:27:14+00:00"
-        },
-        {
-          "headline": "No infectious disease outbreaks reported at flood evacuation centres - MOH",
-          "published_date": "2026-12-30"
-        },
-        {
-          "headline": "Floodwaters displace thousands",
-          "published_date": "2026-12-30"
-        },
-        {
-          "headline": "NADMA Channels Disaster Response Funds Ahead Of Northeast Monsoon",
-          "published_date": "2026-12-30"
-        },
-        {
-          "headline": "5,482 flood victims screened nationwide, no disease outbreaks reported, says Health Ministry",
-          "published_date": "2026-12-30"
-        },
-        {
-          "headline": "Flood evacuees fall nationwide, but numbers rise in parts of Terengganu and Pahang",
-          "published_date": "2026-12-30"
-        },
-        {
-          "headline": "Malaysia floods force thousands to evacuate as monsoon rains continue",
-          "published_date": "2026-12-30T07:05:43+00:00"
-        },
-        {
-          "headline": "A barge carrying 311 containers ran aground on a beach near Mersing in Johor",
-          "published_date": "2026-12-31"
-        },
-        {
-          "headline": "Floods In Terengganu Over, All Evacuees Allowed To Return Home",
-          "published_date": "2026-12-31"
-        },
-        {
-          "headline": "Nadma channels funds ahead of northeast monsoon",
-          "published_date": "2026-12-31"
-        }
-      ],
-      "news_total": 50,
-      "logs": [
-        {
-          "log_date": "2026-10-23",
-          "summary": "Malaysia's 2026/2027 Northeast Monsoon season is expected to begin on 27 October 2026, with elevated flood risk through the season.",
-          "news": [
-            {
-              "news_id": "bf841ee6e9475189a3d73a2b5a73775e",
-              "url": "https://www.thestar.com.my/news/nation/2026/10/23/start-of-northeast-monsoon-expected-on-oct-27-metmalaysia-says",
-              "headline": "Start of Northeast Monsoon expected on Oct 27, MetMalaysia says",
-              "body": "PETALING JAYA: The 2026/2027 Northeast Monsoon season is expected to start next Tuesday (Oct 27), says the Malaysian Meteorological Department (MetMalaysia).",
-              "published_date": "2026-10-23",
-              "outlet": "MANUAL",
-              "image": ""
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-29",
-          "summary": "Flood-hit residents in Kampung Guchil 4, Kampung Guchil 5 and Kampung Ngangoh in Kelantan are taking a cautious approach as they return home to begin cleaning up their properties, according to Bernama.",
-          "news": [
-            {
-              "news_id": "48f69b414bdc503582bdb5f309307f8d",
-              "url": "https://www.bernama.com/en/region/news.php?id=2652972",
-              "headline": "Flood-hit Residents Take Cautious Approach To Home Clean-up",
-              "body": "For some flood-hit residents in Kampung Guchil 4, Kampung Guchil 5 and Kampung Ngangoh here, returning home does not mean ...",
-              "published_date": "2026-12-29T20:27:14+00:00",
-              "outlet": "BERNAMA",
-              "image": "https://www.bing.com/th?id=ONUT.H1zzkaezXB1kCy5mRmmLaQ"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-30",
-          "summary": "Malaysia’s Health Ministry reported that 5,482 flood victims have undergone health screenings at temporary relief centres nationwide, with no disease outbreaks reported; inspections for vector breeding sites at 55 evacuation centres found two premises positive. Nearly 5,900 people remained at relief centres in Terengganu, Pahang and Kelantan as monsoon rains continued to displace thousands.\nFlood evacuees across Terengganu, Pahang, Johor and Perak fell to 4,027 from 5,846 the previous evening, although numbers rose in parts of Terengganu and Pahang. NADMA also channelled disaster response funds ahead of the Northeast Monsoon.",
-          "news": [
-            {
-              "news_id": "8cdd6555f349520f95e4ff09b7379750",
-              "url": "https://www.msn.com/en-my/news/other/no-infectious-disease-outbreaks-reported-at-flood-evacuation-centres-moh/ar-AA2kAm9j?ocid=BingNewsVerp",
-              "headline": "No infectious disease outbreaks reported at flood evacuation centres - MOH",
-              "body": "However, the ministry said inspections for vector breeding sites at 55 evacuation centres found two premises positive for ...",
-              "published_date": "2026-12-30",
-              "outlet": "Sinar Daily on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.UFHrhvEbQQCPbOY8-nFlQQ"
-            },
-            {
-              "news_id": "cdf93582ce975e7191cb77725a701477",
-              "url": "https://www.msn.com/en-my/news/national/floodwaters-displace-thousands/ar-AA2kzFF8?ocid=BingNewsVerp",
-              "headline": "Floodwaters displace thousands",
-              "body": "PETALING JAYA: Nearly 5,900 people remained at temporary relief centres in Terengganu, Pahang and Kelantan on Monday morning, ...",
-              "published_date": "2026-12-30",
-              "outlet": "The Star on MSN",
-              "image": "https://www.bing.com/th?id=ORMS.22247ed9ef55a182abea1a4314940dac"
-            },
-            {
-              "news_id": "f35be1dfaf7b5e71a123a873daf73b0f",
-              "url": "https://www.bernama.com/en/region/news.php?id=2653290",
-              "headline": "NADMA Channels Disaster Response Funds Ahead Of Northeast Monsoon",
-              "body": "NADMA, floods, high tides, heavy rainfall, Meor Is",
-              "published_date": "2026-12-30",
-              "outlet": "BERNAMA",
-              "image": "https://www.bing.com/th?id=ONUT.evnYZzlkTnHvqLdf73vWpg"
-            },
-            {
-              "news_id": "1de4c5d3798d5cb99e16d029ac618a94",
-              "url": "https://ilkha.com/english/world/malaysia-floods-force-thousands-to-evacuate-as-monsoon-rains-continue-585566",
-              "headline": "Malaysia floods force thousands to evacuate as monsoon rains continue",
-              "body": "Flooding triggered by persistent monsoon rains has displaced thousands across several Malaysian states, with authorities ...",
-              "published_date": "2026-12-30T07:05:43+00:00",
-              "outlet": "İLKHA",
-              "image": "https://www.bing.com/th?id=ONUT.VrZjFE7nA5Ja2TBi6pr_MA"
-            },
-            {
-              "news_id": "016ffc076412538d8e7a86817770d633",
-              "url": "https://www.msn.com/en-my/news/national/5482-flood-victims-screened-nationwide-no-disease-outbreaks-reported-says-health-ministry/ar-AA2kAejP?ocid=BingNewsVerp",
-              "headline": "5,482 flood victims screened nationwide, no disease outbreaks reported, says Health Ministry",
-              "body": "PETALING JAYA: A total of 5,482 flood victims have undergone health screenings at temporary relief centres (PPS) nationwide, ...",
-              "published_date": "2026-12-30",
-              "outlet": "The Star on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.oPhyUZPAAFRrh52vYzNbTw"
-            },
-            {
-              "news_id": "1671b0bd341a575db852309897cb83d6",
-              "url": "https://thesun.my/news/flood-evacuees-in-four-states-drop-to-4027-as-waters-recede/",
-              "headline": "Flood evacuees fall nationwide, but numbers rise in parts of Terengganu and Pahang",
-              "body": "The number of flood evacuees in Terengganu, Pahang, Johor and Perak fell to 4,027 this morning from 5,846 yesterday evening.",
-              "published_date": "2026-12-30",
-              "outlet": "theSun",
-              "image": "https://www.bing.com/th?id=ONUT.EnNFUn-_oU_JXNnFitAwkw"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-31",
-          "summary": "A barge carrying 311 containers broke free from its tug and ran aground on a beach near Mersing, Johor, during monsoon weather. In Terengganu, the floods have ended and all evacuees have been allowed to return home.",
-          "news": [
-            {
-              "news_id": "51f89e68f3f35c378abe6e438d25e484",
-              "url": "https://www.ecoportal.net/en/barge-carrying-311-containers-ran-aground/51712/",
-              "headline": "A barge carrying 311 containers ran aground on a beach near Mersing in Johor",
-              "body": "A loaded barge carrying 311 containers broke free from its tug and ran aground on a beach near Mersing, Johor, during monsoon weather.",
-              "published_date": "2026-12-31",
-              "outlet": "EcoPortal.net",
-              "image": "https://www.bing.com/th?id=ONUT.FhoFLBzoEqLKs4NZQt0xkQ"
-            },
-            {
-              "news_id": "dd3d63ec41c75befa7be8748ac591416",
-              "url": "https://www.bernama.com/en/region/news.php?id=2653694",
-              "headline": "Floods In Terengganu Over, All Evacuees Allowed To Return Home",
-              "body": "floods, monsoon, secretariat, PPS, closed",
-              "published_date": "2026-12-31",
-              "outlet": "BERNAMA",
-              "image": "https://www.bing.com/th?id=ONUT.sJfRIvGPRg2Jip4khe2hhw"
-            },
-            {
-              "news_id": "daef5c47f9945555bd7b76f8a1814433",
-              "url": "https://www.thestar.com.my/news/nation/2026/12/31/nadma-channels-funds-ahead-of-northeast-monsoon",
-              "headline": "Nadma channels funds ahead of northeast monsoon",
-              "body": "MERSING: Funds have been allocated to state governments ahead of the northeast monsoon to support district-level disaster response operations.",
-              "published_date": "2026-12-31",
-              "outlet": "The Star",
-              "image": "https://www.bing.com/th?id=ONUT.DuSSfK3Csr5f34lnlZB-tA"
-            }
-          ]
-        }
-      ],
-      "logs_total": 16
-    },
-    {
       "incident_id": "20261130-XX-EQ",
       "tree_id": "83eb0f157db24d2191e62f6893fa99e1",
       "canonical_name": "Earthquake M5.5 Ocean 2026-11-30",
@@ -6581,7 +6159,7 @@
       "event_date": "2026-11-30",
       "first_reported_date": "2026-11-30",
       "last_updated_date": "2026-12-27",
-      "days_since_event": 32,
+      "days_since_event": 33,
       "source_count": 3,
       "should_report": true,
       "search_keys": [],
@@ -6671,187 +6249,6 @@
       "logs_total": 0
     },
     {
-      "incident_id": "20261215-XX-DI",
-      "tree_id": "a787f0cb552a457cb66caa9ea57dd39a",
-      "canonical_name": "WHO’s Global 2026-12-15",
-      "summary": "WHO reported that the PJ.2.1 “Perijove” COVID-19 variant has been detected in more than 30 countries, including the United States, and issued a vaccine advisory. The agency said existing vaccines still protect against severe disease and death.",
-      "country": "",
-      "iso2": "XX",
-      "lat": null,
-      "lon": null,
-      "country_group": "C",
-      "region": "Global",
-      "incident_type": "Disease",
-      "incident_category": "Biological",
-      "is_disease": true,
-      "severity": "MEDIUM",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": null,
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": null,
-      "event_date": "2026-12-15",
-      "first_reported_date": "2026-12-15",
-      "last_updated_date": "2026-12-27",
-      "days_since_event": 17,
-      "source_count": 1,
-      "should_report": false,
-      "search_keys": [
-        "WHO’s update 2026"
-      ],
-      "sources": {
-        "who_don": 1,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 7
-      },
-      "source_links": [
-        {
-          "type": "WHO",
-          "label": "WHO’s Global 2026-12-15",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-          "meta": "",
-          "date": "2026-12-15"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "WHO’s Global 2026-12-15",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-          "source": "WHO",
-          "date": "2026-12-15",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-          "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-          "source": "NPR",
-          "date": "2026-12-18",
-          "reason": "Related article"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "China reports 3 MERS coronavirus cases, one death; WHO issues update",
-          "published_date": "2026-12-22"
-        },
-        {
-          "headline": "World 2026 in review: Nations grapple with AI, protests",
-          "published_date": "2026-12-23"
-        },
-        {
-          "headline": "WHO says Covid jabs still effective",
-          "published_date": "2026-12-23T18:21:32+00:00"
-        },
-        {
-          "headline": "COVID’s ‘Perijove’ Variant Detected In 30 Countries, WHO Issues Vaccine Advisory | Outlook India",
-          "published_date": "2026-12-24"
-        },
-        {
-          "headline": "WORLD IN BRIEF: Uganda backs Museveni’s son for 2031 race, Kenya ends Ebola outbreak, Ukraine, Russia begin Christmas truce and other stories - Businessday NG",
-          "published_date": "2026-12-24"
-        },
-        {
-          "headline": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-          "published_date": "2026-12-27"
-        }
-      ],
-      "news_total": 7,
-      "logs": [
-        {
-          "log_date": "2026-12-23",
-          "summary": "China confirmed three cases of MERS-CoV infection and one death, and WHO issued an update on the event. WHO also said current COVID-19 vaccines still provide good protection against severe disease and death following a review. A separate NPR roundup listed measles, AI and robots, and unspent HIV money among the top global health stories of 2026.",
-          "news": [
-            {
-              "news_id": "269ab01b0e4d58f6bbc336d8e12ec34f",
-              "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-              "headline": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-              "body": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
-              "published_date": "2026-12-18",
-              "outlet": "NPR",
-              "image": "https://www.bing.com/th?id=ONUT.I2JPImOXUCtRGuY22dcvGg"
-            },
-            {
-              "news_id": "9c97fc64084a57c4abd669a97c0d2564",
-              "url": "https://rd.search.yahoo.com/_ylt=A2RQuBE7HyxrxAIAkPLQtDMD;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEwBHZ0aWQDBHNlYwNzcg--/RV=2/RE=1799263292/RO=10/RU=https://www.yahoo.com/news/science/articles/says-covid-jabs-still-effective-181346328.html?fr=sycsrp_catchall/RK=0/RS=gdLm_HF0DDdA9teeGbq94cmt0aU-",
-              "headline": "WHO says Covid jabs still effective",
-              "body": "Current Covid-19 vaccines still provide good protection against severe disease and death, the World Health Organization said Wednesday following a review...",
-              "published_date": "2026-12-23T18:21:32+00:00",
-              "outlet": "AFP · via Yahoo News",
-              "image": "https://s.yimg.com/fz/api/res/1.2/78IK54KN64FM.Nq_9BWq_g--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/afp.com/f6d991ad85914273251273152c5c463d.jpg_up.jpg"
-            },
-            {
-              "news_id": "15b601f73a6d57f3b96c7ce0cd84c4ff",
-              "url": "https://www.msn.com/en-in/science/microbiology/china-reports-3-mers-coronavirus-cases-one-death-who-issues-update/ar-AA2k378Y?ocid=BingNewsVerp",
-              "headline": "China reports 3 MERS coronavirus cases, one death; WHO issues update",
-              "body": "India, Dec. 21 -- China has confirmed three cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, ...",
-              "published_date": "2026-12-22",
-              "outlet": "Indiablooms on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.beytgT0R5pbQpMSbu4_jww"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-24",
-          "summary": "WHO reported that the PJ.2.1 “Perijove” COVID-19 variant has been detected in more than 30 countries, including the United States, and issued a vaccine advisory. The agency said existing vaccines still protect against severe disease and death.",
-          "news": [
-            {
-              "news_id": "4f01ce11371b5dd182c901fd33d64da9",
-              "url": "https://www.outlookindia.com/international/covids-perijove-variant-detected-in-30-countries-who-issues-vaccine-advisory",
-              "headline": "COVID’s ‘Perijove’ Variant Detected In 30 Countries, WHO Issues Vaccine Advisory | Outlook India",
-              "body": "WHO says the PJ.2.1 or Perijove COVID-19 variant is spreading in more than 30 countries, including the US, but existing vaccines still protect against severe disease and death.",
-              "published_date": "2026-12-24",
-              "outlet": "Outlook India",
-              "image": "https://www.bing.com/th?id=ONUT.sySFYhnJfMXedpd7GkmOnQ"
-            },
-            {
-              "news_id": "5efec92661725545ae1b5c79199dd746",
-              "url": "https://businessday.ng/africa/article/world-in-brief-uganda-backs-musevenis-son-for-2031-race-kenya-ends-ebola-outbreak-ukraine-russia-begin-christmas-truce-and-other-stories/",
-              "headline": "WORLD IN BRIEF: Uganda backs Museveni’s son for 2031 race, Kenya ends Ebola outbreak, Ukraine, Russia begin Christmas truce and other stories - Businessday NG",
-              "body": "A two-day Christmas ceasefire between Ukraine and Russia has begun, following a wave of Russian air strikes that killed at...",
-              "published_date": "2026-12-24",
-              "outlet": "Business Day",
-              "image": "https://www.bing.com/th?id=ONUT.DGkVeeOL6qkcZqgyjtfNJg"
-            },
-            {
-              "news_id": "da5de11abbea5166a3a2825de7500a58",
-              "url": "https://www.yahoo.com/news/world/articles/world-2026-review-nations-grapple-150442157.html",
-              "headline": "World 2026 in review: Nations grapple with AI, protests",
-              "body": "The top stories in the world in 2026 including the international efforts to rein in AI, an Ebola outbreak, elections and protests in Iran.",
-              "published_date": "2026-12-23",
-              "outlet": "United Press International · via Yahoo News",
-              "image": "https://media.zenfs.com/en/united_press_international_articles_356/23ae249073fbed6a39e0ba880514bf37.jpg_up.jpg"
-            }
-          ]
-        }
-      ],
-      "logs_total": 2
-    },
-    {
       "incident_id": "20261218-DE-DI",
       "tree_id": "e7658aa0daae42889b1abd286fa1d8a3",
       "canonical_name": "Mpox Hamburg, Germany 2026-12-18",
@@ -6880,7 +6277,7 @@
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
       "last_updated_date": "2026-12-28",
-      "days_since_event": 14,
+      "days_since_event": 15,
       "source_count": 1,
       "should_report": true,
       "search_keys": [
@@ -7025,7 +6422,7 @@
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
       "last_updated_date": "2026-12-26",
-      "days_since_event": 14,
+      "days_since_event": 15,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -7173,7 +6570,7 @@
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
       "last_updated_date": "2026-12-30",
-      "days_since_event": 14,
+      "days_since_event": 15,
       "source_count": 1,
       "should_report": true,
       "search_keys": [
@@ -8337,7 +7734,7 @@
       "event_date": "2026-12-19",
       "first_reported_date": "2026-12-19",
       "last_updated_date": "2026-12-29",
-      "days_since_event": 13,
+      "days_since_event": 14,
       "source_count": 2,
       "should_report": true,
       "search_keys": [
@@ -8850,7 +8247,7 @@
       "event_date": "2026-12-19",
       "first_reported_date": "2026-12-19",
       "last_updated_date": "2026-12-31",
-      "days_since_event": 13,
+      "days_since_event": 14,
       "source_count": 1,
       "should_report": true,
       "search_keys": [
@@ -9353,7 +8750,7 @@
       "event_date": "2026-12-27",
       "first_reported_date": "2026-12-27",
       "last_updated_date": "2026-12-29",
-      "days_since_event": 5,
+      "days_since_event": 6,
       "source_count": 1,
       "should_report": true,
       "search_keys": [
@@ -9460,7 +8857,7 @@
       "event_date": "2026-12-30",
       "first_reported_date": "2026-12-30",
       "last_updated_date": "2026-12-31",
-      "days_since_event": 2,
+      "days_since_event": 3,
       "source_count": 1,
       "should_report": true,
       "search_keys": [

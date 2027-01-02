@@ -1,35 +1,34 @@
 {
   "schema_version": "1.6",
   "report_date": "2026-12-27",
-  "generated_at": "2027-01-01T20:56:46Z",
+  "generated_at": "2027-01-02T07:56:25Z",
   "as_of": "2026-12-27",
   "tracking_window_days": 7,
   "min_severity": "LOW",
   "summary": {
-    "reportable_total": 6,
-    "new_today": 2,
+    "reportable_total": 5,
+    "new_today": 1,
     "critical": 0,
     "high": 1,
-    "medium": 5,
+    "medium": 4,
     "low": 0,
-    "disease_outbreaks": 2,
+    "disease_outbreaks": 1,
     "countries_affected": 4,
-    "news_total": 25,
+    "news_total": 18,
     "max_magnitude": 5.7,
     "by_severity": {
       "CRITICAL": 0,
       "HIGH": 1,
-      "MEDIUM": 5,
+      "MEDIUM": 4,
       "LOW": 0
     },
     "by_type": {
       "Earthquake": 4,
-      "Disease": 2
+      "Disease": 1
     },
     "by_region": {
       "Unknown": 1,
       "Europe": 1,
-      "Global": 1,
       "Americas": 2,
       "Africa": 1
     }
@@ -102,7 +101,7 @@
       "event_date": "2026-11-30",
       "first_reported_date": "2026-11-30",
       "last_updated_date": "2026-12-27",
-      "days_since_event": 32,
+      "days_since_event": 33,
       "source_count": 3,
       "should_report": true,
       "search_keys": [],
@@ -220,7 +219,7 @@
       "event_date": "2026-12-14",
       "first_reported_date": "2026-12-14",
       "last_updated_date": "2026-12-20",
-      "days_since_event": 18,
+      "days_since_event": 19,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -333,187 +332,6 @@
       "logs_total": 1
     },
     {
-      "incident_id": "20261215-XX-DI",
-      "tree_id": "a787f0cb552a457cb66caa9ea57dd39a",
-      "canonical_name": "WHO’s Global 2026-12-15",
-      "summary": "WHO reported that the PJ.2.1 “Perijove” COVID-19 variant has been detected in more than 30 countries, including the United States, and issued a vaccine advisory. The agency said existing vaccines still protect against severe disease and death.",
-      "country": "",
-      "iso2": "XX",
-      "lat": null,
-      "lon": null,
-      "country_group": "C",
-      "region": "Global",
-      "incident_type": "Disease",
-      "incident_category": "Biological",
-      "is_disease": true,
-      "severity": "MEDIUM",
-      "priority": "LOW",
-      "priority_rank": 3,
-      "pandemic_potential": null,
-      "event_status": null,
-      "extended_monitoring": false,
-      "scope": "",
-      "region_code": "",
-      "region_name": "",
-      "monitoring_status": "",
-      "tracking_window_days": 0,
-      "disease_name": null,
-      "event_date": "2026-12-15",
-      "first_reported_date": "2026-12-15",
-      "last_updated_date": "2026-12-27",
-      "days_since_event": 17,
-      "source_count": 1,
-      "should_report": false,
-      "search_keys": [
-        "WHO’s update 2026"
-      ],
-      "sources": {
-        "who_don": 1,
-        "usgs": 0,
-        "gdacs": 0,
-        "ercc": 0,
-        "healthmap": 0,
-        "news": 7
-      },
-      "source_links": [
-        {
-          "type": "WHO",
-          "label": "WHO’s Global 2026-12-15",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-          "meta": "",
-          "date": "2026-12-15"
-        }
-      ],
-      "key_links": [
-        {
-          "kind": "official",
-          "label": "WHO’s Global 2026-12-15",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-          "source": "WHO",
-          "date": "2026-12-15",
-          "reason": "Newest official"
-        },
-        {
-          "kind": "news",
-          "label": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-          "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-          "source": "NPR",
-          "date": "2026-12-18",
-          "reason": "Related article"
-        }
-      ],
-      "physical": {
-        "max_magnitude": null,
-        "max_depth_km": null,
-        "place": "",
-        "felt": null,
-        "sig": null,
-        "tsunami": false,
-        "gdacs_alertlevel": null,
-        "gdacs_population": null
-      },
-      "news": [
-        {
-          "headline": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-          "published_date": "2026-12-18"
-        },
-        {
-          "headline": "China reports 3 MERS coronavirus cases, one death; WHO issues update",
-          "published_date": "2026-12-22"
-        },
-        {
-          "headline": "World 2026 in review: Nations grapple with AI, protests",
-          "published_date": "2026-12-23"
-        },
-        {
-          "headline": "WHO says Covid jabs still effective",
-          "published_date": "2026-12-23T18:21:32+00:00"
-        },
-        {
-          "headline": "COVID’s ‘Perijove’ Variant Detected In 30 Countries, WHO Issues Vaccine Advisory | Outlook India",
-          "published_date": "2026-12-24"
-        },
-        {
-          "headline": "WORLD IN BRIEF: Uganda backs Museveni’s son for 2031 race, Kenya ends Ebola outbreak, Ukraine, Russia begin Christmas truce and other stories - Businessday NG",
-          "published_date": "2026-12-24"
-        },
-        {
-          "headline": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-          "published_date": "2026-12-27"
-        }
-      ],
-      "news_total": 7,
-      "logs": [
-        {
-          "log_date": "2026-12-23",
-          "summary": "China confirmed three cases of MERS-CoV infection and one death, and WHO issued an update on the event. WHO also said current COVID-19 vaccines still provide good protection against severe disease and death following a review. A separate NPR roundup listed measles, AI and robots, and unspent HIV money among the top global health stories of 2026.",
-          "news": [
-            {
-              "news_id": "269ab01b0e4d58f6bbc336d8e12ec34f",
-              "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-              "headline": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-              "body": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
-              "published_date": "2026-12-18",
-              "outlet": "NPR",
-              "image": "https://www.bing.com/th?id=ONUT.I2JPImOXUCtRGuY22dcvGg"
-            },
-            {
-              "news_id": "9c97fc64084a57c4abd669a97c0d2564",
-              "url": "https://rd.search.yahoo.com/_ylt=A2RQuBE7HyxrxAIAkPLQtDMD;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEwBHZ0aWQDBHNlYwNzcg--/RV=2/RE=1799263292/RO=10/RU=https://www.yahoo.com/news/science/articles/says-covid-jabs-still-effective-181346328.html?fr=sycsrp_catchall/RK=0/RS=gdLm_HF0DDdA9teeGbq94cmt0aU-",
-              "headline": "WHO says Covid jabs still effective",
-              "body": "Current Covid-19 vaccines still provide good protection against severe disease and death, the World Health Organization said Wednesday following a review...",
-              "published_date": "2026-12-23T18:21:32+00:00",
-              "outlet": "AFP · via Yahoo News",
-              "image": "https://s.yimg.com/fz/api/res/1.2/78IK54KN64FM.Nq_9BWq_g--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0xMDY7cHhvZmY9MDtweW9mZj0wO3E9ODA7c209MTt3PTE2MA--/https://media.zenfs.com/en/afp.com/f6d991ad85914273251273152c5c463d.jpg_up.jpg"
-            },
-            {
-              "news_id": "15b601f73a6d57f3b96c7ce0cd84c4ff",
-              "url": "https://www.msn.com/en-in/science/microbiology/china-reports-3-mers-coronavirus-cases-one-death-who-issues-update/ar-AA2k378Y?ocid=BingNewsVerp",
-              "headline": "China reports 3 MERS coronavirus cases, one death; WHO issues update",
-              "body": "India, Dec. 21 -- China has confirmed three cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, ...",
-              "published_date": "2026-12-22",
-              "outlet": "Indiablooms on MSN",
-              "image": "https://www.bing.com/th?id=ONUT.beytgT0R5pbQpMSbu4_jww"
-            }
-          ]
-        },
-        {
-          "log_date": "2026-12-24",
-          "summary": "WHO reported that the PJ.2.1 “Perijove” COVID-19 variant has been detected in more than 30 countries, including the United States, and issued a vaccine advisory. The agency said existing vaccines still protect against severe disease and death.",
-          "news": [
-            {
-              "news_id": "4f01ce11371b5dd182c901fd33d64da9",
-              "url": "https://www.outlookindia.com/international/covids-perijove-variant-detected-in-30-countries-who-issues-vaccine-advisory",
-              "headline": "COVID’s ‘Perijove’ Variant Detected In 30 Countries, WHO Issues Vaccine Advisory | Outlook India",
-              "body": "WHO says the PJ.2.1 or Perijove COVID-19 variant is spreading in more than 30 countries, including the US, but existing vaccines still protect against severe disease and death.",
-              "published_date": "2026-12-24",
-              "outlet": "Outlook India",
-              "image": "https://www.bing.com/th?id=ONUT.sySFYhnJfMXedpd7GkmOnQ"
-            },
-            {
-              "news_id": "5efec92661725545ae1b5c79199dd746",
-              "url": "https://businessday.ng/africa/article/world-in-brief-uganda-backs-musevenis-son-for-2031-race-kenya-ends-ebola-outbreak-ukraine-russia-begin-christmas-truce-and-other-stories/",
-              "headline": "WORLD IN BRIEF: Uganda backs Museveni’s son for 2031 race, Kenya ends Ebola outbreak, Ukraine, Russia begin Christmas truce and other stories - Businessday NG",
-              "body": "A two-day Christmas ceasefire between Ukraine and Russia has begun, following a wave of Russian air strikes that killed at...",
-              "published_date": "2026-12-24",
-              "outlet": "Business Day",
-              "image": "https://www.bing.com/th?id=ONUT.DGkVeeOL6qkcZqgyjtfNJg"
-            },
-            {
-              "news_id": "da5de11abbea5166a3a2825de7500a58",
-              "url": "https://www.yahoo.com/news/world/articles/world-2026-review-nations-grapple-150442157.html",
-              "headline": "World 2026 in review: Nations grapple with AI, protests",
-              "body": "The top stories in the world in 2026 including the international efforts to rein in AI, an Ebola outbreak, elections and protests in Iran.",
-              "published_date": "2026-12-23",
-              "outlet": "United Press International · via Yahoo News",
-              "image": "https://media.zenfs.com/en/united_press_international_articles_356/23ae249073fbed6a39e0ba880514bf37.jpg_up.jpg"
-            }
-          ]
-        }
-      ],
-      "logs_total": 2
-    },
-    {
       "incident_id": "20261218-US-EQ",
       "tree_id": "ca43a63a06e141aab9ba20bab7859d5c",
       "canonical_name": "Earthquake M5.6 Saipan, United States 2026-12-18",
@@ -542,7 +360,7 @@
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
       "last_updated_date": "2026-12-20",
-      "days_since_event": 14,
+      "days_since_event": 15,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -635,7 +453,7 @@
       "event_date": "2026-12-18",
       "first_reported_date": "2026-12-18",
       "last_updated_date": "2026-12-26",
-      "days_since_event": 14,
+      "days_since_event": 15,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
@@ -783,7 +601,7 @@
       "event_date": "2026-12-19",
       "first_reported_date": "2026-12-19",
       "last_updated_date": "2026-12-20",
-      "days_since_event": 13,
+      "days_since_event": 14,
       "source_count": 1,
       "should_report": false,
       "search_keys": [
